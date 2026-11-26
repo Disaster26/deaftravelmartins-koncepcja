@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
 <title>Biuro podróży dla Głuchych i Słabosłyszących | DEAF TRAVEL MARTIN'S</title>
-<meta name="description" content="Wycieczki własne z tłumaczem PJM i oferty touroperatorów w jednym miejscu. Pierwsze w Polsce biuro podróży dla osób Głuchych i Słabosłyszących, Warszawa.">
+<meta name="description" content="Wycieczki własne z tłumaczem PJM i wakacje na zamówienie u touroperatorów. Pierwsze w Polsce biuro podróży dla osób Głuchych i Słabosłyszących, Warszawa.">
 <meta name="theme-color" content="#1B1357">
 <link rel="preload" href="fonts/montserrat-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/figtree-rdzen.woff2" as="font" type="font/woff2" crossorigin>
@@ -50,7 +50,7 @@ p{margin:0 0 1em}
 .logo svg{width:58px;height:46px}
 .logo span{font:700 .78rem/1.15 Montserrat,sans-serif;letter-spacing:.08em;color:var(--granat)}
 .menu{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0}
-.menu a{display:block;padding:10px 12px;color:var(--tekst);text-decoration:none;font:600 .95rem/1 Montserrat,sans-serif;border-radius:8px}
+.menu a{display:block;padding:10px 9px;color:var(--tekst);text-decoration:none;font:600 .92rem/1 Montserrat,sans-serif;border-radius:8px;white-space:nowrap}
 .menu a:hover{background:var(--szary)}
 .menu a[aria-current]{color:var(--czerwien-t)}
 .dost{display:flex;gap:6px;flex:none}
@@ -58,7 +58,7 @@ p{margin:0 0 1em}
 .dost button[aria-pressed="true"]{background:var(--granat);color:#fff}
 .burger{display:none;margin-left:auto;width:48px;height:44px;border:0;background:transparent;cursor:pointer;padding:10px}
 .burger i{display:block;height:3px;background:var(--granat);margin:5px 0;border-radius:2px}
-@media (max-width:1080px){
+@media (max-width:1300px){
  .menu{display:none;position:absolute;left:0;right:0;top:68px;background:#fff;flex-direction:column;padding:10px 16px 18px;border-bottom:1px solid var(--linia);box-shadow:0 14px 30px rgba(20,18,60,.12)}
  .menu.otw{display:flex}
  .menu a{padding:15px 10px;font-size:1.05rem}
@@ -171,7 +171,7 @@ section{padding:clamp(64px,8vw,110px) 0;overflow-x:clip}
 .wyslano{display:none;margin-top:12px;font-weight:600;color:var(--granat)}
 @media (max-width:900px){.wycieczka{grid-template-columns:1fr;gap:36px}.program li{grid-template-columns:72px 1fr}}
 
-/* wyszukiwarka makieta */
+/* wyniki (rezerwa) */
 .szukaj{background:#fff;border-radius:20px;padding:18px;display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr auto;gap:12px;align-items:end;color:var(--tekst)}
 .szukaj .pole{margin:0}
 .szukaj .pole label{font-size:.85rem;color:var(--tekst2)}
@@ -188,6 +188,19 @@ section{padding:clamp(64px,8vw,110px) 0;overflow-x:clip}
 .kroki-mx li::before{content:"";width:14px;height:8px;border:2px solid var(--czerwien);border-radius:50%;transform:rotate(-20deg)}
 @media (max-width:980px){.szukaj{grid-template-columns:1fr 1fr}.szukaj .pole:first-child{grid-column:1/-1}.szukaj .btn{grid-column:1/-1}.wyniki{grid-template-columns:1fr}.wynik:nth-child(n+2){display:none}}
 
+/* wakacje na zamówienie */
+.zam{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.zam .kroki-mx{flex-direction:column;gap:12px}
+.zam-opis>p{color:#dcdaf0;font-size:1.1rem;margin-top:16px}
+.zam-form{color:var(--tekst);background:#fff}
+.zam-form h3{margin-bottom:14px}
+.trzy{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.wiek{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.wiek[hidden]{display:none}
+@media (max-width:980px){.zam{grid-template-columns:1fr;gap:30px}}
+@media (max-width:560px){.trzy{grid-template-columns:1fr 1fr}.trzy .pole:last-child{grid-column:1/-1}.wiek{grid-template-columns:1fr 1fr}.zam-form{padding:20px 16px}}
+.toast{position:fixed;left:50%;top:84px;transform:translateX(-50%);z-index:70;width:min(92vw,460px);background:var(--granat);color:#fff;padding:14px 18px;border-radius:12px;font-size:.95rem;box-shadow:0 10px 30px rgba(18,12,61,.3)}
+.toast[hidden]{display:none}
 /* dostępność */
 .dostepnosc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 .cechy{margin:0;padding:0;list-style:none;display:grid;gap:0;border-top:1px solid var(--linia)}
@@ -278,9 +291,10 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
   </a>
   <ul class="menu" id="menu">
    <li><a href="#wlasne">Wycieczki własne</a></li>
-   <li><a href="#wyszukiwarka">Wyszukiwarka ofert</a></li>
+   <li><a href="#na-zamowienie">Wakacje na zamówienie</a></li>
    <li><a href="#dostepnosc">PJM i dostępność</a></li>
    <li><a href="#uslugi">Usługi</a></li>
+   <li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li>
    <li><a href="#o-mnie">O mnie</a></li>
    <li><a href="#kontakt">Kontakt</a></li>
   </ul>
@@ -302,10 +316,10 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
  <div class="wrap">
   <div>
    <h1>Biuro podróży dla Głuchych i Słabosłyszących</h1>
-   <p class="lead">Wycieczki własne z tłumaczem PJM przez całą podróż i oferty największych touroperatorów w jednym miejscu. Wszystko, co ważne, zobaczysz tu w języku migowym i przeczytasz.</p>
+   <p class="lead">Wycieczki własne z tłumaczem PJM przez całą podróż i wakacje u touroperatorów dobrane pod Ciebie. Wszystko, co ważne, zobaczysz tu w języku migowym i przeczytasz.</p>
    <div class="cta">
     <a class="btn btn-czerw" href="#wlasne">Zobacz wycieczki własne</a>
-    <a class="btn btn-obrys" href="#wyszukiwarka">Szukaj wczasów</a>
+    <a class="btn btn-obrys" href="#na-zamowienie">Wakacje na zamówienie</a>
    </div>
    <ul class="fakty">
     <li>Tłumacz PJM 24/7 przy wycieczkach własnych</li>
@@ -328,7 +342,7 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
   <div class="intro">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
    <h2>Dwie drogi do tej samej podróży</h2>
-   <p>Pojechać ze mną i grupą, w której wszyscy migają, albo wybrać wczasy z katalogu touroperatora i zarezerwować je samemu. Obie drogi są na jednej stronie, a pomoc w PJM jest przy każdej.</p>
+   <p>Pojechać ze mną i grupą, w której wszyscy migają, albo opisać wymarzone wczasy, a ja wyszukam je u touroperatorów. Obie drogi są na jednej stronie, a pomoc w PJM jest przy każdej.</p>
   </div>
   <div class="drogi">
    <a class="droga" href="#wlasne">
@@ -340,13 +354,13 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
      <span class="btn btn-jasny">Przeglądaj wycieczki</span>
     </span>
    </a>
-   <a class="droga" href="#wyszukiwarka">
+   <a class="droga" href="#na-zamowienie">
     <img src="img/navagio-960.webp" srcset="img/navagio-960.webp 960w, img/navagio-1440.webp 1440w" sizes="(max-width: 860px) 100vw, 50vw" width="1440" height="960" alt="Zatoka z jachtami u wybrzeży Grecji" loading="lazy" style="object-position:55% 60%">
     <span class="tresc">
-     <h3>Oferty touroperatorów</h3>
-     <p>Wczasy, last minute i wycieczki objazdowe czołowych biur podróży, z aktualnymi cenami.</p>
-     <ul><li>wyszukiwarka MerlinX na stronie</li><li>ceny i dostępność aktualizowane same</li><li>rezerwacja online albo z moją pomocą</li></ul>
-     <span class="btn btn-jasny">Otwórz wyszukiwarkę</span>
+     <h3>Wakacje na zamówienie</h3>
+     <p>Wczasy, last minute i wycieczki objazdowe czołowych touroperatorów, dobrane do Twoich potrzeb.</p>
+     <ul><li>kierunek, termin, budżet w jednym formularzu</li><li>ofertę przygotowuję osobiście</li><li>potwierdzenie zapytania od razu na e-mail</li></ul>
+     <span class="btn btn-jasny">Wypełnij zapytanie</span>
     </span>
    </a>
   </div>
@@ -358,15 +372,15 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
   <div class="intro">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
    <h2>Wycieczki własne z tłumaczem PJM</h2>
-   <p>Każdą wycieczkę dodaje Pan sam w panelu: zdjęcia, program, terminy, ceny i film w PJM. Nowa oferta od razu pojawia się tutaj i ma własną podstronę z formularzem zgłoszenia.</p>
+   <p>Każdą wycieczkę dodaje Pan sam w panelu: zdjęcia, program, terminy, ceny, liczbę miejsc i film w PJM. Nowa oferta od razu pojawia się tutaj i ma własną podstronę z formularzem zgłoszenia.</p>
   </div>
   <div class="nawig"><button type="button" data-kier="-1" aria-label="Poprzednie wycieczki">&#8249;</button><button type="button" data-kier="1" aria-label="Następne wycieczki">&#8250;</button></div>
   <div class="pasek" id="pasek">
-   <article class="karta"><div class="fot"><img src="img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/hamburg-640.webp" width="640" height="360" alt="Kanał w Hamburgu o zachodzie słońca" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Hamburg</h3><p>Portowe miasto, Speicherstadt i kanały. Dobry pomysł na kilka dni.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/lodowce-640.webp" width="640" height="360" alt="Ponton z turystami przy górze lodowej" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Północ i lodowce</h3><p>Rejs między lodowcami dla tych, którzy chcą zobaczyć coś zupełnie innego.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/londyn-640.webp" width="640" height="427" alt="Czerwony autobus w centrum Londynu" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Londyn</h3><p>Miasto na weekend albo dłużej: muzea, punkty widokowe, spacery.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Miejsca</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Miejsca</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/hamburg-640.webp" width="640" height="360" alt="Kanał w Hamburgu o zachodzie słońca" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Hamburg</h3><p>Portowe miasto, Speicherstadt i kanały. Dobry pomysł na kilka dni.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Miejsca</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/lodowce-640.webp" width="640" height="360" alt="Ponton z turystami przy górze lodowej" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Północ i lodowce</h3><p>Rejs między lodowcami dla tych, którzy chcą zobaczyć coś zupełnie innego.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Miejsca</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/londyn-640.webp" width="640" height="427" alt="Czerwony autobus w centrum Londynu" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Londyn</h3><p>Miasto na weekend albo dłużej: muzea, punkty widokowe, spacery.</p><dl><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Miejsca</dt><dd>z panelu</dd><dt>Film</dt><dd>opis w PJM</dd></dl><a class="btn btn-granat" href="#karta">Program i terminy</a></div></article>
   </div>
   <p class="adn"><b>Przykładowe karty</b> na zdjęciach z obecnej strony. Nazwy, programy, terminy i ceny wpisuje Pan w panelu, a karty układają się same.</p>
  </div>
@@ -376,7 +390,7 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
  <div class="wrap">
   <div class="intro">
    <h2>Tak wygląda podstrona wycieczki</h2>
-   <p>Najpierw film w PJM, potem program, terminy z cenami i wolnymi miejscami, a obok formularz zgłoszenia. Uczestnik niczego nie musi dopytywać przez telefon.</p>
+   <p>Najpierw film w PJM, potem program, terminy z cenami i wolnymi miejscami, a obok formularz zgłoszenia. Każde zgłoszenie przychodzi do Pana e-mailem i zapisuje się w panelu na liście uczestników tej wycieczki.</p>
   </div>
   <div class="wycieczka">
    <div class="glowna">
@@ -420,27 +434,51 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
  </div>
 </section>
 
-<section id="wyszukiwarka" class="ciemne">
- <div class="wrap">
-  <div class="intro">
+<section id="na-zamowienie" class="ciemne">
+ <div class="wrap zam">
+  <div class="zam-opis">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
-   <h2>Wczasy u touroperatorów</h2>
-   <p>Wyszukiwarka ofert z systemu MerlinX: wybierasz kierunek, termin i liczbę osób, porównujesz hotele i rezerwujesz online. Ceny i wolne miejsca są zawsze aktualne, bo przychodzą prosto z systemu.</p>
+   <h2>Wakacje na zamówienie</h2>
+   <p>Napisz, dokąd i kiedy chcesz jechać, z kim i za ile. Przejrzę oferty touroperatorów i przygotuję dla Ciebie propozycje, z wyjaśnieniem w PJM, jeśli tego potrzebujesz.</p>
+   <ul class="kroki-mx">
+    <li>wypełniasz formularz</li>
+    <li>od razu dostajesz potwierdzenie na e-mail</li>
+    <li>przygotowuję ofertę i odpisuję wybraną drogą</li>
+   </ul>
+   <p class="adn"><b>Na przyszłość:</b> strona jest przygotowana tak, żeby w tym miejscu można było później dołączyć wyszukiwarkę ofert MerlinX, bez przebudowy strony.</p>
   </div>
-  <form class="szukaj" onsubmit="return false" aria-label="Wyszukiwarka ofert (makieta)">
-   <div class="pole"><label for="s-gdzie">Dokąd</label><input id="s-gdzie" value="Grecja"></div>
-   <div class="pole"><label for="s-skad">Wylot z</label><input id="s-skad" value="Warszawa"></div>
-   <div class="pole"><label for="s-kiedy">Termin</label><input id="s-kiedy" value="czerwiec 2027"></div>
-   <div class="pole"><label for="s-kto">Podróżni</label><input id="s-kto" value="2 dorosłych"></div>
-   <button class="btn btn-czerw" type="submit">Szukaj</button>
+  <form class="formularz zam-form" id="zapytanie" novalidate>
+   <h3>Zapytanie o wakacje</h3>
+   <div class="dwa">
+    <div class="pole"><label for="w-gdzie">Kierunek</label><input id="w-gdzie" placeholder="np. Grecja, Egipt, bez znaczenia"></div>
+    <div class="pole"><label for="w-lot">Lotnisko wylotu</label><select id="w-lot"><option>Warszawa Chopin</option><option>Warszawa Modlin</option><option>Katowice</option><option>Kraków</option><option>Gdańsk</option><option>Wrocław</option><option>Poznań</option><option>Rzeszów</option><option>Łódź</option><option>bez znaczenia</option></select></div>
+   </div>
+   <div class="trzy">
+    <div class="pole"><label for="w-od">Wylot od</label><input id="w-od" type="date"></div>
+    <div class="pole"><label for="w-do">Powrót do</label><input id="w-do" type="date"></div>
+    <div class="pole"><label for="w-dl">Długość pobytu</label><select id="w-dl"><option>3-5 nocy</option><option selected>7 nocy</option><option>10-11 nocy</option><option>14 nocy</option><option>inna</option></select></div>
+   </div>
+   <div class="trzy">
+    <div class="pole"><label for="w-dor">Dorośli</label><select id="w-dor"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+    <div class="pole"><label for="w-dz">Dzieci</label><select id="w-dz"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option></select></div>
+    <div class="pole"><label for="w-bud">Budżet</label><input id="w-bud" placeholder="np. 6000 zł za wszystkich"></div>
+   </div>
+   <div class="wiek" id="wiek" hidden></div>
+   <div class="dwa">
+    <div class="pole"><label for="w-std">Standard hotelu</label><select id="w-std"><option>bez znaczenia</option><option>3 gwiazdki</option><option>4 gwiazdki</option><option>5 gwiazdek</option></select></div>
+    <div class="pole"><label for="w-wyz">Wyżywienie</label><select id="w-wyz"><option>bez znaczenia</option><option>bez wyżywienia</option><option>śniadania</option><option>śniadania i obiadokolacje</option><option>pełne wyżywienie</option><option>all inclusive</option></select></div>
+   </div>
+   <div class="pole"><label for="w-ocz">Dodatkowe oczekiwania</label><textarea id="w-ocz" rows="3" placeholder="np. blisko plaży, pokój rodzinny, tłumacz PJM na miejscu"></textarea></div>
+   <div class="dwa">
+    <div class="pole"><label for="w-imie">Imię i nazwisko</label><input id="w-imie" autocomplete="name"></div>
+    <div class="pole"><label for="w-mail">E-mail</label><input id="w-mail" type="email" autocomplete="email"></div>
+   </div>
+   <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend>
+    <label><input type="radio" name="k3" checked> e-mail</label><label><input type="radio" name="k3"> WhatsApp</label><label><input type="radio" name="k3"> SMS</label><label><input type="radio" name="k3"> wideorozmowa w PJM</label>
+   </fieldset>
+   <button class="btn btn-czerw" type="submit">Wyślij zapytanie</button>
+   <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie zapytanie trafi na Pana skrzynkę e-mail, a klient od razu dostanie automatyczne potwierdzenie przyjęcia zapytania.</p>
   </form>
-  <div class="wyniki" aria-label="Przykładowe wyniki (makieta)">
-   <div class="wynik"><img src="img/grecja-640.webp" width="640" height="426" alt="" loading="lazy"><div class="w"><h3>Hotel z wyników MerlinX</h3><small>Kreta · 7 nocy · all inclusive · touroperator</small><div class="cena"><span>cena z systemu</span><b>Rezerwuj</b></div></div></div>
-   <div class="wynik"><img src="img/hallstatt-640.webp" width="640" height="366" alt="" loading="lazy"><div class="w"><h3>Hotel z wyników MerlinX</h3><small>Rodos · 7 nocy · śniadania · touroperator</small><div class="cena"><span>cena z systemu</span><b>Rezerwuj</b></div></div></div>
-   <div class="wynik"><img src="img/londyn-640.webp" width="640" height="427" alt="" loading="lazy"><div class="w"><h3>Hotel z wyników MerlinX</h3><small>Zakynthos · 10 nocy · touroperator</small><div class="cena"><span>cena z systemu</span><b>Rezerwuj</b></div></div></div>
-  </div>
-  <ul class="kroki-mx"><li>wyniki i filtry</li><li>szczegóły oferty</li><li>rezerwacja online</li><li>potwierdzenie</li></ul>
-  <p class="adn"><b>Makieta.</b> Na docelowej stronie w tym miejscu działa oficjalna wyszukiwarka MerlinX osadzona na Pana koncie agenta. Oferty, ceny, dostępność i rezerwacje obsługuje system MerlinX, a wygląd dopasowujemy do strony. Obok zostaje przycisk „Zapytaj w PJM”.</p>
  </div>
 </section>
 
@@ -539,7 +577,7 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
    </div>
    <div>
     <h3>Podróże</h3>
-    <ul><li><a href="#wlasne">Wycieczki własne</a></li><li><a href="#wyszukiwarka">Wyszukiwarka ofert</a></li><li><a href="#uslugi">Parkingi i transport</a></li></ul>
+    <ul><li><a href="#wlasne">Wycieczki własne</a></li><li><a href="#na-zamowienie">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="#uslugi">Parkingi i transport</a></li></ul>
    </div>
    <div>
     <h3>Kontakt</h3>
@@ -553,6 +591,7 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
  </div>
 </footer>
 
+<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
 <div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
 <script>
 (function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();
@@ -569,6 +608,10 @@ html.kontrast .karta,html.kontrast .usluga,html.kontrast .pole input,html.kontra
  m.querySelectorAll('a').forEach(function(a){a.onclick=function(){m.classList.remove('otw');bg.setAttribute('aria-expanded','false')}});
  d.querySelectorAll('.pjm').forEach(function(p){p.onclick=function(){p.classList.toggle('gra-on')}});
  d.querySelectorAll('form.formularz').forEach(function(f){f.onsubmit=function(e){e.preventDefault();f.querySelector('.wyslano').style.display='block'}});
+ var to=d.getElementById('toast'),tt;
+ d.querySelectorAll('.ubezp').forEach(function(a){a.onclick=function(e){e.preventDefault();m.classList.remove('otw');to.hidden=false;clearTimeout(tt);tt=setTimeout(function(){to.hidden=true},4500)}});
+ var dz=d.getElementById('w-dz'),wk=d.getElementById('wiek');
+ dz.onchange=function(){var n=+dz.value;wk.innerHTML='';wk.hidden=!n;for(var i=1;i<=n;i++){var o='<option value="">wybierz</option>';for(var w=0;w<=17;w++)o+='<option>'+(w<1?'poniżej 1 roku':w+(w==1?' rok':(w<5?' lata':' lat')))+'</option>';wk.insertAdjacentHTML('beforeend','<div class="pole"><label for="w-wiek'+i+'">Wiek dziecka '+i+'</label><select id="w-wiek'+i+'">'+o+'</select></div>')}};
  var pas=d.getElementById('pasek');
  d.querySelectorAll('.nawig button').forEach(function(b){b.onclick=function(){pas.scrollBy({left:(+b.dataset.kier)*320,behavior:'smooth'})}});
  var x0,s0,ciag=false,ruch=0;
