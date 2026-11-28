@@ -425,6 +425,20 @@ a.dok:hover{border-color:var(--granat);transform:translateY(-2px)}
 .haslo{font:700 clamp(1.3rem,2.4vw,1.8rem)/1.35 Montserrat,sans-serif;color:var(--granat);max-width:34ch;margin:0}
 html.kontrast .dok,html.kontrast .spis-r{background:#fff;border-color:#000}
 
+/* zaufanie - wg szkicu klienta */
+.zauf{border:1px solid var(--linia);border-radius:22px;padding:clamp(26px,4vw,44px) clamp(18px,4vw,48px);background:#fff;box-shadow:0 10px 30px rgba(20,18,60,.06)}
+.zauf h2{text-align:center;font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 30px}
+.zauf ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:30px 24px}
+.zauf li{text-align:center}
+.zauf .ik{display:inline-flex;width:62px;height:62px;border-radius:50%;align-items:center;justify-content:center;border:2px solid var(--czerwien-t);color:var(--czerwien-t);margin-bottom:12px;background:#fff}
+.zauf .ik svg{width:30px;height:30px}
+.zauf b{display:block;font:700 1.05rem/1.3 Montserrat,sans-serif;color:var(--granat)}
+.zauf small{display:block;color:var(--tekst2);font-size:.95rem;margin-top:4px}
+.zauf .wiecej{text-align:center;margin-top:28px}
+@media (max-width:760px){.zauf ul{grid-template-columns:1fr 1fr}}
+@media (max-width:420px){.zauf ul{gap:24px 12px}.zauf b{font-size:.95rem}}
+html.kontrast .zauf{border-color:#000}
+
 </style>
 <style>
 .wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
@@ -487,6 +501,16 @@ html.kontrast .dok,html.kontrast .spis-r{background:#fff;border-color:#000}
     <span class="napis"><b>Powitanie w PJM</b><small>Marcin Hołownia · film z napisami</small></span>
     <span class="info">Tu odtworzy się Pana film powitalny w PJM, z napisami po polsku. Film ładuje się dopiero po kliknięciu, więc strona dalej działa szybko.</span>
    </button>
+  </div>
+ </div>
+</section>
+
+<section id="zaufanie" style="padding-bottom:0">
+ <div class="wrap">
+  <div class="zauf">
+   <h2>Dlaczego warto nam zaufać?</h2>
+   <ul><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Bezpieczeństwo</b><small>Zarejestrowany organizator turystyki</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12m0-6.5V4.5a1.5 1.5 0 0 1 3 0V12m0-6a1.5 1.5 0 0 1 3 0v7m0-4.5a1.5 1.5 0 0 1 3 0V15c0 3.5-2.8 6-6.3 6H13c-2.2 0-3.5-.9-4.8-2.6L5 14a1.5 1.5 0 0 1 2.3-1.9L8 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Obsługa w PJM</b><small>Podróżowanie bez barier</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><b>Cały świat</b><small>Międzynarodowi partnerzy</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5L4 11l1.5-1.5 7 .5 3.5-3.5c1-1 2.8-1.6 3.4-1s0 2.4-1 3.4L15 12.4l.5 7L14 21l-2.5-6.5-3 3 .3 2.2L7.6 21l-1.3-2.8L3.5 17l1.3-1.2 2.2.3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><b>Wycieczki własne</b><small>Autorskie programy podróży</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19.5c.6-3.3 2.7-5.3 5.5-5.3s4.9 2 5.5 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.8 14.4c2.5 0 4.2 1.7 4.7 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><b>Indywidualna obsługa</b><small>Oferty dopasowane do Ciebie</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><b>Zaufanie</b><small>Wsparcie na każdym etapie podróży</small></li></ul>
+   <p class="wiecej"><a class="btn btn-granat" href="o-firmie/">Więcej o firmie</a></p>
   </div>
  </div>
 </section>
