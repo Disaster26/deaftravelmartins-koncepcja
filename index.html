@@ -363,6 +363,27 @@ a.usluga:hover{border-color:var(--granat);transform:translateY(-2px)}
 html.kontrast .ph{background:#000}
 html.kontrast .kafel,html.kontrast .opinia{border-color:#000}
 html.kontrast .tekst p,html.kontrast .tekst li,html.kontrast .kafel p,html.kontrast .faq details p,html.kontrast .wpis p{color:#000}
+/* statusy ofert */
+.status{display:inline-flex;align-items:center;gap:7px;font:700 .8rem/1.2 Montserrat,sans-serif;border-radius:999px;padding:6px 12px 6px 10px;border:1px solid transparent;align-self:flex-start}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;flex:none}
+.status small{font:600 .78rem/1.2 Figtree,sans-serif;opacity:.9}
+.st-przygotowanie{background:#eceafb;color:#3a2f9a;border-color:#d3cff3}
+.st-dostepna{background:#e3f4e8;color:#17602c;border-color:#bfe3ca}
+.st-ostatnie{background:#fff0dc;color:#8a4300;border-color:#f6d3a6}
+.st-wyprzedana{background:#fde6e6;color:#a01818;border-color:#f4c2c2}
+.st-zrealizowana{background:#eceef2;color:#454b58;border-color:#d7dae2}
+.karta .status{margin-bottom:10px}
+.ph .status{margin-bottom:14px}
+.karta.archiwalna img{filter:grayscale(.55)}
+.wolne.malo{background:#fff0dc;color:#8a4300}
+.wolne.brak{background:#fde6e6;color:#a01818}
+.legenda{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.formularz .info-st{background:#fff;border-left:4px solid var(--czerwien-t);border-radius:10px;padding:12px 14px;font-size:.95rem;color:var(--tekst2);margin:10px 0 16px}
+.archiwum-box{background:var(--szary);border-radius:18px;padding:26px}
+.archiwum-box h3{margin-bottom:8px}
+.archiwum-box p{color:var(--tekst2)}
+.archiwum-box .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+html.kontrast .status{background:#fff;color:#000;border-color:#000}
 
 </style>
 <style>
@@ -469,11 +490,10 @@ html.kontrast .tekst p,html.kontrast .tekst li,html.kontrast .kafel p,html.kontr
   </div>
   <div class="nawig"><button type="button" data-kier="-1" aria-label="Poprzednie wycieczki">&#8249;</button><button type="button" data-kier="1" aria-label="Następne wycieczki">&#8250;</button></div>
   <div class="pasek" id="pasek">
-   <article class="karta"><div class="fot"><img src="img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Długość</dt><dd>8 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/grecja/">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Długość</dt><dd>5 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/austria-hallstatt/">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/hamburg-640.webp" width="640" height="360" alt="Kanał w Hamburgu o zachodzie słońca" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Hamburg</h3><p>Portowe miasto, Speicherstadt i kanały. Dobry pomysł na kilka dni.</p><dl><dt>Długość</dt><dd>4 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/hamburg/">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/lodowce-640.webp" width="640" height="360" alt="Ponton z turystami przy górze lodowej" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Północ i lodowce</h3><p>Rejs między lodowcami dla tych, którzy chcą zobaczyć coś zupełnie innego.</p><dl><dt>Długość</dt><dd>7 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/polnoc-i-lodowce/">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/londyn-640.webp" width="640" height="427" alt="Czerwony autobus w centrum Londynu" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><h3>Londyn</h3><p>Miasto na weekend albo dłużej: muzea, punkty widokowe, spacery.</p><dl><dt>Długość</dt><dd>4 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/londyn/">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-dostepna">Dostępna <small>- rezerwacja otwarta</small></span><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Długość</dt><dd>8 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/grecja/">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-ostatnie">Ostatnie wolne miejsca</span><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Długość</dt><dd>5 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>np. 2 z 16</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/austria-hallstatt/">Zgłoś się, zostały ostatnie</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/hamburg-640.webp" width="640" height="360" alt="Kanał w Hamburgu o zachodzie słońca" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-przygotowanie">W przygotowaniu <small>- wkrótce w sprzedaży</small></span><h3>Hamburg</h3><p>Portowe miasto, Speicherstadt i kanały. Dobry pomysł na kilka dni.</p><dl><dt>Długość</dt><dd>4 dni</dd><dt>Termin</dt><dd>planowany, z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>sprzedaż wkrótce</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/hamburg/#powiadom">Powiadom mnie o starcie</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/lodowce-640.webp" width="640" height="360" alt="Ponton z turystami przy górze lodowej" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-wyprzedana">Wyprzedana <small>- lista rezerwowa</small></span><h3>Północ i lodowce</h3><p>Rejs między lodowcami dla tych, którzy chcą zobaczyć coś zupełnie innego.</p><dl><dt>Długość</dt><dd>7 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>brak, lista rezerwowa</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/polnoc-i-lodowce/#rezerwowa">Zapisz na listę rezerwową</a></div></article>
   </div>
   <p class="adn"><b>Przykładowe karty</b> na zdjęciach z obecnej strony. Nazwy, programy, terminy i ceny wpisuje Pan w panelu, a karty układają się same. <a href="wycieczki-wlasne/">Wszystkie wycieczki własne &#8250;</a></p>
  </div>
