@@ -7,6 +7,8 @@
 <title>Polityka prywatności | DEAF TRAVEL MARTIN'S</title>
 <meta name="description" content="Polityka prywatności i plików cookies strony DEAF TRAVEL MARTIN'S: administrator danych, cele przetwarzania, prawa osób, których dane dotyczą.">
 <meta name="theme-color" content="#1B1357">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/montserrat-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/figtree-rdzen.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -385,6 +387,43 @@ html.kontrast .tekst p,html.kontrast .tekst li,html.kontrast .kafel p,html.kontr
 .archiwum-box p{color:var(--tekst2)}
 .archiwum-box .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 html.kontrast .status{background:#fff;color:#000;border-color:#000}
+/* logo klienta */
+.logo img{height:50px;width:auto;display:block}
+@media (max-width:520px){.logo img{height:44px}}
+.logo-stopka{display:block;width:150px;height:auto;margin:0 0 18px}
+.soc{display:flex;gap:10px;margin-top:14px;padding:0;list-style:none}
+.soc a{display:inline-flex;width:40px;height:40px;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.35);border-radius:50%;color:#fff}
+.soc a:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.soc svg{width:20px;height:20px}
+/* regulamin */
+.spis-r{background:var(--szary);border-radius:18px;padding:22px 26px;margin:0 0 34px}
+.spis-r b{font-family:Montserrat,sans-serif;color:var(--granat)}
+.spis-r ol{list-style:none;padding:0;margin:12px 0 0;columns:2;column-gap:32px}
+.spis-r li{margin:0 0 8px;break-inside:avoid}
+.spis-r a{color:var(--granat);text-decoration:none;border-bottom:1px solid var(--linia)}
+@media (max-width:700px){.spis-r ol{columns:1}}
+.prawne h2{scroll-margin-top:90px}
+.prawne .nr-r{color:var(--czerwien-t);margin-right:4px}
+.prawne ol ol,.prawne li ul{margin:8px 0 4px}
+.prawne ul.bez{list-style:none;padding-left:.4em}
+.prawne li{overflow-wrap:anywhere}
+/* dokumenty */
+.dok{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--linia);border-radius:18px;padding:22px;text-decoration:none;color:inherit;transition:border-color .2s,transform .2s}
+a.dok:hover{border-color:var(--granat);transform:translateY(-2px)}
+.dok .ik{flex:none;width:46px;height:56px;border-radius:8px;background:var(--granat);color:#fff;font:700 .78rem/56px Montserrat,sans-serif;text-align:center}
+.dok h3{margin:0 0 6px;font-size:1.05rem}
+.dok p{margin:0;color:var(--tekst2);font-size:.95rem}
+.dok .pob{display:inline-block;margin-top:10px;color:var(--czerwien-t);font-weight:700}
+/* o mnie / o firmie */
+.podpis-mh{margin-top:26px;padding-top:20px;border-top:1px solid var(--linia)}
+.podpis-mh b{display:block;font:700 1.15rem/1.3 Montserrat,sans-serif;color:var(--granat)}
+.podpis-mh ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.podpis-mh li{font-size:.85rem;background:var(--szary);border-radius:999px;padding:5px 11px;color:var(--granat);font-weight:600}
+.omnie.odwr{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.omnie.odwr .fot{order:2}
+@media (max-width:900px){.omnie.odwr .fot{order:0}}
+.haslo{font:700 clamp(1.3rem,2.4vw,1.8rem)/1.35 Montserrat,sans-serif;color:var(--granat);max-width:34ch;margin:0}
+html.kontrast .dok,html.kontrast .spis-r{background:#fff;border-color:#000}
 
 </style>
 <style>
@@ -406,11 +445,11 @@ html.kontrast .status{background:#fff;color:#000;border-color:#000}
 <header class="top">
  <div class="wrap">
   <a class="logo" href="../" aria-label="DEAF TRAVEL MARTIN'S - strona główna">
-   <svg viewBox="0 0 116 92" aria-hidden="true"><path d="M20 30 C34 8 78 0 100 10 C114 17 110 34 96 46" fill="none" stroke="#EE0D0D" stroke-width="4" stroke-linecap="round"/><path d="M14 58 C12 74 24 86 46 86" fill="none" stroke="#EE0D0D" stroke-width="4" stroke-linecap="round"/><text x="58" y="60" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-weight="700" font-size="34" fill="#1B1357">DTM</text><g transform="translate(88 78) rotate(-32)"><path d="M-12 -1.6H8C11 -1.6 13 -.8 13 0S11 1.6 8 1.6H-12ZM-2 -1.5L-8 -11H-5L4 -1.5ZM-2 1.5L-8 11H-5L4 1.5ZM-11 -1.5L-14 -6H-12L-7 -1.5ZM-11 1.5L-14 6H-12L-7 1.5Z" fill="#1B1357"/></g></svg>
+   <img src="../img/logo-dtm-sygnet-160.png" width="160" height="169" alt="">
    <span>DEAF TRAVEL<br>MARTIN’S</span>
   </a>
   <ul class="menu" id="menu">
-   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li><li><a href="../baterie-do-aparatow-sluchowych/">Baterie do aparatów słuchowych</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
+   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../regulamin/">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
   </ul>
   <div class="dost" role="group" aria-label="Ustawienia czytelności">
    <button type="button" id="b-duzy" aria-pressed="false" title="Większy tekst">A+</button>
@@ -455,9 +494,10 @@ html.kontrast .status{background:#fff;color:#000;border-color:#000}
  <div class="wrap">
   <div class="kol">
    <div>
-    <h3>DEAF TRAVEL MARTIN’S</h3>
+    <img class="logo-stopka" src="../img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
     <p>Biuro podróży dla Głuchych i Słabosłyszących.<br>Organizator turystyki, rejestr nr 3021.<br>al. Jana Pawła II 27 (budynek Atrium)<br>00-867 Warszawa</p>
     <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
+    <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
    </div>
    <div>
     <h3>Podróże</h3>
@@ -465,11 +505,11 @@ html.kontrast .status{background:#fff;color:#000;border-color:#000}
    </div>
    <div>
     <h3>Usługi</h3>
-    <ul><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li><li><a href="../baterie-do-aparatow-sluchowych/">Baterie do aparatów</a></li></ul>
+    <ul><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul>
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li><li><a href="https://www.facebook.com/deaftravelmartins/" rel="noopener">Facebook</a> · <a href="https://www.instagram.com/deaftravelmartins/" rel="noopener">Instagram</a></li></ul>
+    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
    </div>
   </div>
   <div class="dol">
