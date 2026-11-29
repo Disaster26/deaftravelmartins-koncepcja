@@ -438,6 +438,46 @@ html.kontrast .dok,html.kontrast .spis-r{background:#fff;border-color:#000}
 @media (max-width:760px){.zauf ul{grid-template-columns:1fr 1fr}}
 @media (max-width:420px){.zauf ul{gap:24px 12px}.zauf b{font-size:.95rem}}
 html.kontrast .zauf{border-color:#000}
+/* filmy YouTube: miniatura, odtwarzacz dopiero po kliknieciu */
+.pjm.yt img{aspect-ratio:16/9;opacity:1}
+.pjm.yt .napis{padding-top:40px}
+.yt-ramka{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000}
+.yt-ramka iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pjm-ramka-o .yt-ramka,.opinia .yt-ramka{border-radius:0}
+/* biura podrozy */
+.partnerzy{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.partnerzy li{background:#fff;border:1px solid var(--linia);border-radius:16px;min-height:118px;display:grid;place-items:center;padding:18px 20px}
+.partnerzy img{display:block;max-width:100%;max-height:74px;width:auto;height:auto;object-fit:contain}
+@media (max-width:420px){.partnerzy{grid-template-columns:1fr 1fr;gap:12px}.partnerzy li{min-height:100px;padding:14px}.partnerzy img{max-height:62px}}
+html.kontrast .partnerzy li{border-color:#000}
+/* karta bez zdjecia (zapowiedz) */
+.karta .fot-brak{aspect-ratio:3/2;background:var(--granat);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:22px 24px;gap:6px;position:relative;overflow:hidden}
+.karta .fot-brak b{font:800 clamp(1.6rem,3vw,2.1rem)/1.1 Montserrat,sans-serif;letter-spacing:.02em}
+.karta .fot-brak small{color:#dcdaf0;font-size:.95rem}
+.karta .fot-brak svg{position:absolute;right:-30px;top:14px;width:78%;opacity:.9}
+.zapowiedz{background:var(--granat);color:#fff;border-radius:18px;padding:34px 30px;position:relative;overflow:hidden}
+.zapowiedz h2{color:#fff}
+.zapowiedz p{color:#e2e0f3;margin-top:12px}
+/* wpisy z relacjami */
+.wpis .miniat{display:block;margin:4px 0 16px;border-radius:14px;overflow:hidden;max-width:640px}
+.wpis .miniat img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.wpis .wiecej-l{display:inline-block;margin-top:10px;color:var(--czerwien-t);font-weight:700}
+.artykul{max-width:50rem}
+.artykul h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:38px 0 12px}
+.artykul h3{font-size:1.1rem;margin:22px 0 4px;color:var(--granat)}
+.artykul p{color:var(--tekst2);margin-top:12px}
+.artykul .lead2{font:700 1.2rem/1.45 Montserrat,sans-serif;color:var(--granat);margin-top:0}
+.artykul .podpis-wpisu{margin-top:30px;font-weight:700;color:var(--granat)}
+.artykul .podpis-wpisu small{display:block;font-weight:400;color:var(--tekst2)}
+.info-org{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:18px 0 0;font-size:.98rem}
+.info-org dt{color:var(--tekst2)}
+.info-org dd{margin:0;font-weight:600;color:var(--granat)}
+.uwaga-prog{font-size:.92rem;color:var(--tekst2);margin-top:16px}
+.google-op{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.terminy td:first-child{white-space:nowrap}
+.btn-obrys-g{border-color:var(--granat);color:var(--granat);background:transparent}
+.btn-obrys-g:hover{background:var(--granat);color:#fff}
+html.kontrast .artykul p,html.kontrast .info-org dt{color:#000}
 
 </style>
 <style>
@@ -569,7 +609,8 @@ html.kontrast .zauf{border-color:#000}
  var bg=d.querySelector('.burger'),m=d.getElementById('menu');
  bg.onclick=function(){var o=m.classList.toggle('otw');bg.setAttribute('aria-expanded',o)};
  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('otw');bg.setAttribute('aria-expanded','false')})});
- d.querySelectorAll('.pjm').forEach(function(p){p.onclick=function(){p.classList.toggle('gra-on')}});
+ d.querySelectorAll('.pjm:not(.yt)').forEach(function(p){p.onclick=function(){p.classList.toggle('gra-on')}});
+ d.querySelectorAll('.pjm.yt').forEach(function(p){p.onclick=function(){var w=d.createElement('div'),f=d.createElement('iframe');w.className='yt-ramka';f.src='https://www.youtube-nocookie.com/embed/'+p.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=p.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.appendChild(f);p.replaceWith(w);f.focus()}});
  d.querySelectorAll('form.formularz').forEach(function(f){f.onsubmit=function(e){e.preventDefault();var w=f.querySelector('.wyslano');if(w)w.style.display='block'}});
  var to=d.getElementById('toast'),tt;
  d.querySelectorAll('.ubezp').forEach(function(a){a.onclick=function(e){e.preventDefault();m.classList.remove('otw');to.hidden=false;clearTimeout(tt);tt=setTimeout(function(){to.hidden=true},4500)}});

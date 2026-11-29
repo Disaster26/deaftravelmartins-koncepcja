@@ -438,6 +438,46 @@ html.kontrast .dok,html.kontrast .spis-r{background:#fff;border-color:#000}
 @media (max-width:760px){.zauf ul{grid-template-columns:1fr 1fr}}
 @media (max-width:420px){.zauf ul{gap:24px 12px}.zauf b{font-size:.95rem}}
 html.kontrast .zauf{border-color:#000}
+/* filmy YouTube: miniatura, odtwarzacz dopiero po kliknieciu */
+.pjm.yt img{aspect-ratio:16/9;opacity:1}
+.pjm.yt .napis{padding-top:40px}
+.yt-ramka{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:#000}
+.yt-ramka iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pjm-ramka-o .yt-ramka,.opinia .yt-ramka{border-radius:0}
+/* biura podrozy */
+.partnerzy{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.partnerzy li{background:#fff;border:1px solid var(--linia);border-radius:16px;min-height:118px;display:grid;place-items:center;padding:18px 20px}
+.partnerzy img{display:block;max-width:100%;max-height:74px;width:auto;height:auto;object-fit:contain}
+@media (max-width:420px){.partnerzy{grid-template-columns:1fr 1fr;gap:12px}.partnerzy li{min-height:100px;padding:14px}.partnerzy img{max-height:62px}}
+html.kontrast .partnerzy li{border-color:#000}
+/* karta bez zdjecia (zapowiedz) */
+.karta .fot-brak{aspect-ratio:3/2;background:var(--granat);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:22px 24px;gap:6px;position:relative;overflow:hidden}
+.karta .fot-brak b{font:800 clamp(1.6rem,3vw,2.1rem)/1.1 Montserrat,sans-serif;letter-spacing:.02em}
+.karta .fot-brak small{color:#dcdaf0;font-size:.95rem}
+.karta .fot-brak svg{position:absolute;right:-30px;top:14px;width:78%;opacity:.9}
+.zapowiedz{background:var(--granat);color:#fff;border-radius:18px;padding:34px 30px;position:relative;overflow:hidden}
+.zapowiedz h2{color:#fff}
+.zapowiedz p{color:#e2e0f3;margin-top:12px}
+/* wpisy z relacjami */
+.wpis .miniat{display:block;margin:4px 0 16px;border-radius:14px;overflow:hidden;max-width:640px}
+.wpis .miniat img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.wpis .wiecej-l{display:inline-block;margin-top:10px;color:var(--czerwien-t);font-weight:700}
+.artykul{max-width:50rem}
+.artykul h2{font-size:clamp(1.35rem,2.4vw,1.8rem);margin:38px 0 12px}
+.artykul h3{font-size:1.1rem;margin:22px 0 4px;color:var(--granat)}
+.artykul p{color:var(--tekst2);margin-top:12px}
+.artykul .lead2{font:700 1.2rem/1.45 Montserrat,sans-serif;color:var(--granat);margin-top:0}
+.artykul .podpis-wpisu{margin-top:30px;font-weight:700;color:var(--granat)}
+.artykul .podpis-wpisu small{display:block;font-weight:400;color:var(--tekst2)}
+.info-org{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:18px 0 0;font-size:.98rem}
+.info-org dt{color:var(--tekst2)}
+.info-org dd{margin:0;font-weight:600;color:var(--granat)}
+.uwaga-prog{font-size:.92rem;color:var(--tekst2);margin-top:16px}
+.google-op{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.terminy td:first-child{white-space:nowrap}
+.btn-obrys-g{border-color:var(--granat);color:var(--granat);background:transparent}
+.btn-obrys-g:hover{background:var(--granat);color:#fff}
+html.kontrast .artykul p,html.kontrast .info-org dt{color:#000}
 
 </style>
 <style>
@@ -488,13 +528,14 @@ html.kontrast .zauf{border-color:#000}
 </section>
 <section>
  <div class="wrap">
+  <article class="wpis"><time datetime="2026-10-17">4-17 października 2026</time><div><h2><a href="zea-oman-malezja-singapur-pazdziernik-2026/" style="color:inherit;text-decoration:none">ZEA | OMAN | MALEZJA | SINGAPUR – podróż bez barier | 4–17 października 2026 r.</a></h2><a class="miniat" href="zea-oman-malezja-singapur-pazdziernik-2026/" aria-label="Czytaj: ZEA | OMAN | MALEZJA | SINGAPUR – podróż bez barier | 4–17 października 2026 r."><img src="../img/filmy/relacja-4-kraje-640.webp" width="640" height="360" alt="" loading="lazy"></a><p><b>Cztery kraje, 14 dni, niezliczone przygody i niezapomniane wspomnienia!</b> W dniach 4–17 października 2026 r. DEAF TRAVEL MARTIN’S zorganizowało kolejną wyjątkową wycieczkę grupową dla osób Głuchych, obejmującą cztery niezwykłe kraje: Zjednoczone Emiraty Arabskie, Oman, Malezję oraz Singapur.</p><a class="wiecej-l" href="zea-oman-malezja-singapur-pazdziernik-2026/">Czytaj całość i obejrzyj film &#8250;</a></div></article><article class="wpis"><time datetime="2026-09-15">5-15 września 2026</time><div><h2><a href="zea-oman-wrzesien-2026/" style="color:inherit;text-decoration:none">ZEA i Oman – pierwsza grupowa podróż bez barier | 5–15 września 2026 r.</a></h2><a class="miniat" href="zea-oman-wrzesien-2026/" aria-label="Czytaj: ZEA i Oman – pierwsza grupowa podróż bez barier | 5–15 września 2026 r."><img src="../img/filmy/relacja-zea-oman-640.webp" width="640" height="360" alt="" loading="lazy"></a><p><b>Dwa kraje, jedna wyjątkowa podróż i niezapomniane wspomnienia!</b> W dniach 5–15 września 2026 r. DEAF TRAVEL MARTIN’S zorganizowało swoją pierwszą wycieczkę grupową dla osób Głuchych do Zjednoczonych Emiratów Arabskich i Omanu, z obsługą w Polskim Języku Migowym (PJM).</p><a class="wiecej-l" href="zea-oman-wrzesien-2026/">Czytaj całość i obejrzyj film &#8250;</a></div></article>
   <article class="wpis"><time datetime="2021-01-05">5 stycznia 2021</time><div><h2>Nowe stawki składek na Turystyczny Fundusz Gwarancyjny</h2>
    <p>Do umów o udział w imprezach turystycznych zawartych od 1 stycznia 2021 r. doliczana jest składka na Turystyczny Fundusz Gwarancyjny: 2 zł od osoby przy imprezach krajowych i w krajach sąsiadujących z Polską oraz 10 zł od osoby przy imprezach w pozostałych krajach Europy.</p>
    <details><summary>Czytaj dalej</summary><p>Składką nie są objęte wycieczki jednodniowe. Fundusz to dodatkowe zabezpieczenie podróżnych na wypadek niewypłacalności organizatora: pokrywa koszty powrotu z wyjazdu i zwrot wpłat za imprezę, która się nie odbyła.</p></details></div></article>
   <article class="wpis"><time datetime="2020-01-03">3 stycznia 2020</time><div><h2>Sylwester w górach w Soli koło Rajczy</h2>
    <p>Rok 2019 pożegnaliśmy w Beskidzie Żywieckim. Zimowe spacery z widokami na ośnieżone szczyty, bal sylwestrowy w pięknie udekorowanej sali i zabawa do białego rana.</p>
    <details><summary>Czytaj dalej</summary><p>Były konkursy, smaczne jedzenie i taniec, a następnego dnia spokojne szlaki, ognisko i odpoczynek w gospodarstwie agroturystycznym. Dziękuję uczestnikom za wspaniałą atmosferę i prezent, a gospodarzom za serdeczne przyjęcie.</p></details></div></article>
-  <p class="adn"><b>Wpisy</b> przeniesione z obecnej strony. Nowe aktualności dodaje Pan w panelu, każda dostaje własną podstronę ze zdjęciami i filmem w PJM.</p>
+  <p class="adn"><b>Dwa najnowsze wpisy</b> to Pana relacje z wycieczek (pełna treść i film na osobnych podstronach), starsze przeniesione z obecnej strony. Nowe aktualności dodaje Pan w panelu, każda dostaje własną podstronę ze zdjęciami i filmem.</p>
  </div>
 </section>
 </main>
@@ -543,7 +584,8 @@ html.kontrast .zauf{border-color:#000}
  var bg=d.querySelector('.burger'),m=d.getElementById('menu');
  bg.onclick=function(){var o=m.classList.toggle('otw');bg.setAttribute('aria-expanded',o)};
  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('otw');bg.setAttribute('aria-expanded','false')})});
- d.querySelectorAll('.pjm').forEach(function(p){p.onclick=function(){p.classList.toggle('gra-on')}});
+ d.querySelectorAll('.pjm:not(.yt)').forEach(function(p){p.onclick=function(){p.classList.toggle('gra-on')}});
+ d.querySelectorAll('.pjm.yt').forEach(function(p){p.onclick=function(){var w=d.createElement('div'),f=d.createElement('iframe');w.className='yt-ramka';f.src='https://www.youtube-nocookie.com/embed/'+p.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=p.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.appendChild(f);p.replaceWith(w);f.focus()}});
  d.querySelectorAll('form.formularz').forEach(function(f){f.onsubmit=function(e){e.preventDefault();var w=f.querySelector('.wyslano');if(w)w.style.display='block'}});
  var to=d.getElementById('toast'),tt;
  d.querySelectorAll('.ubezp').forEach(function(a){a.onclick=function(e){e.preventDefault();m.classList.remove('otw');to.hidden=false;clearTimeout(tt);tt=setTimeout(function(){to.hidden=true},4500)}});
