@@ -485,6 +485,15 @@ html.kontrast .artykul p,html.kontrast .info-org dt{color:#000}
 .kafle.rowne{grid-auto-rows:1fr}
 @media (max-width:620px){.kafle.rowne{grid-auto-rows:auto}}
 .kafel.wyr-k{border:2px solid var(--czerwien-t)}
+.kafel .duza{font:800 1.7rem/1.1 Montserrat,sans-serif;color:var(--czerwien-t);margin:10px 0 0}
+.kafel .duza+h3{margin-top:6px}
+.atuty{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.atuty li{background:#fff;border:1px solid #e1e3ea;border-radius:18px;padding:22px 16px;text-align:center}
+.atuty b{display:block;font:800 clamp(2rem,4vw,2.8rem)/1 Montserrat,sans-serif;color:var(--czerwien-t)}
+.atuty span{display:block;margin-top:8px;color:var(--tekst2);font-size:.95rem}
+@media (max-width:520px){.atuty{gap:8px}.atuty li{padding:16px 6px}.atuty span{font-size:.8rem}}
+html.kontrast .atuty li{border-color:#000}
+
 .kafel .wyr{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid var(--linia)}
 .kafel .wyr b{font:800 1.9rem/1 Montserrat,sans-serif;color:var(--czerwien-t);white-space:nowrap}
 .kafel .wyr span{color:var(--granat);font-weight:700;font-size:.9rem;line-height:1.3}
@@ -577,7 +586,7 @@ html.kontrast .dane-k dt,html.kontrast .kal ol li{color:#000}
   <div>
    <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../">Strona główna</a><span aria-hidden="true">›</span><b>Kontakt</b></nav>
    <h1>Kontakt bez barier</h1>
-   <p class="lead">Obsługę klientów prowadzimy online. Napisz e-mail, wiadomość na WhatsAppie albo umów wideorozmowę w Polskim Języku Migowym (PJM). Nie trzeba dzwonić.</p>
+   <p class="lead">Masz pytania? Planujesz podróż? Skontaktuj się z nami! Zapewniamy profesjonalną obsługę, również w Polskim Języku Migowym (PJM). Obsługę klientów prowadzimy online.</p>
    <div class="cta"><a class="btn btn-czerw" href="https://wa.me/48690394201">Napisz na WhatsApp</a><a class="btn btn-obrys" href="mailto:biuro@deaftravelmartins.com">Wyślij e-mail</a></div>
   </div>
   <div class="fot"><div class="pjm-ramka"><button class="pjm" type="button" aria-label="Odtwórz film w PJM: Formy kontaktu w PJM">
@@ -595,7 +604,7 @@ html.kontrast .dane-k dt,html.kontrast .kal ol li{color:#000}
    <ul class="kanaly">
     <li><a href="https://wa.me/48690394201"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 13 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 9c.5 3 3 6 7 7l1.3-1.6-2-1-1 .8c-1.2-.5-2.3-1.6-2.8-2.8l.8-1-1-2z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+48 690 394 201 · wiadomości i wideo</small></span></a></li>
     <li><a href="mailto:biuro@deaftravelmartins.com"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 8l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b>E-mail</b><small>biuro@deaftravelmartins.com</small></span></a></li>
-    <li class="wideo-k"><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="7" width="13.5" height="12" rx="2.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 11.5l6-3.5v10l-6-3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><b>Wideorozmowa w PJM</b><small>WhatsApp lub Google Meet, po wcześniejszym umówieniu</small></span></a></li>
+    <li class="wideo-k"><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="7" width="13.5" height="12" rx="2.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 11.5l6-3.5v10l-6-3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><b>Wideorozmowa w PJM</b><small>WhatsApp lub Google Meet, po wcześniejszym umówieniu</small></span></a></li><li><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 8v5.5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><b>Obsługa klienta online</b><small>godziny do ustalenia</small></span></a></li>
     <li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.5 21v-7h2.3l.3-2.6h-2.6V9.8c0-.8.3-1.2 1.3-1.2h1.4V6.3c-.3 0-1.1-.1-2-.1-2 0-3.2 1.2-3.2 3.3v1.9H9.8V14H12v7" fill="currentColor"/></svg><span><b>Facebook</b><small>nowe wyjazdy i relacje z podróży</small></span></a></li>
     <li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="8" r="1.2" fill="currentColor"/></svg><span><b>Instagram</b><small>zdjęcia i filmy z wyjazdów</small></span></a></li>
     <li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6.5" width="20" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10v6l5-3z" fill="currentColor"/></svg><span><b>YouTube</b><small>filmy w PJM i relacje z wyjazdów</small></span></a></li>
