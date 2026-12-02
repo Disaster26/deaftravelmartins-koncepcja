@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
-<title>Kontakt | DEAF TRAVEL MARTIN'S, Warszawa</title>
-<meta name="description" content="Kontakt z biurem podróży dla Głuchych i Słabosłyszących: WhatsApp +48 690 394 201, e-mail biuro@deaftravelmartins.com, al. Jana Pawła II 27, Warszawa.">
+<title>Kontakt bez barier | DEAF TRAVEL MARTIN'S</title>
+<meta name="description" content="Kontakt bez dzwonienia: e-mail biuro@deaftravelmartins.com, WhatsApp +48 690 394 201 i wideorozmowa w PJM (WhatsApp lub Google Meet). Obsługa klientów online.">
 <meta name="theme-color" content="#1B1357">
 <link rel="icon" href="../favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -479,6 +479,63 @@ html.kontrast .partnerzy li{border-color:#000}
 .btn-obrys-g:hover{background:var(--granat);color:#fff}
 html.kontrast .artykul p,html.kontrast .info-org dt{color:#000}
 
+/* ikony w kartach (czerwone, wg prosby klienta 02.12) */
+.kafel .ik{display:inline-flex;width:54px;height:54px;border-radius:50%;align-items:center;justify-content:center;background:#fbeaea;color:var(--czerwien-t);margin-bottom:4px}
+.kafel .ik svg{width:28px;height:28px}
+.kafle.rowne{grid-auto-rows:1fr}
+@media (max-width:620px){.kafle.rowne{grid-auto-rows:auto}}
+.kafel.wyr-k{border:2px solid var(--czerwien-t)}
+.kafel .wyr{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid var(--linia)}
+.kafel .wyr b{font:800 1.9rem/1 Montserrat,sans-serif;color:var(--czerwien-t);white-space:nowrap}
+.kafel .wyr span{color:var(--granat);font-weight:700;font-size:.9rem;line-height:1.3}
+html.kontrast .kafel .ik{background:#fff;border:2px solid #000;color:#000}
+/* FAQ w sekcjach */
+.faq-uklad{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:56px;align-items:start}
+.faq-bok{position:sticky;top:96px}
+.faq h2{font-size:clamp(1.3rem,2.4vw,1.7rem);margin:46px 0 6px;scroll-margin-top:90px;display:flex;align-items:center;gap:12px}
+.faq h2:first-of-type{margin-top:8px}
+.faq h2 .ik{display:inline-flex;width:44px;height:44px;border-radius:50%;align-items:center;justify-content:center;background:#fbeaea;color:var(--czerwien-t);flex:none}
+.faq h2 .ik svg{width:24px;height:24px}
+.faq details ul{color:var(--tekst2);margin:-6px 0 18px;padding-left:1.25em;max-width:48rem}
+.faq details li{margin-bottom:4px}
+.faq details p+p{margin-top:-8px}
+.spis{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.spis a{display:inline-block;padding:9px 14px;border-radius:999px;border:2px solid #c7cad6;color:var(--granat);font-weight:600;font-size:.92rem;text-decoration:none;background:#fff}
+.spis a:hover{border-color:var(--granat)}
+.haslo-k{background:var(--granat);color:#fff;text-align:center;border-radius:18px;padding:30px 24px;margin-top:40px;font:700 clamp(1.15rem,2.2vw,1.45rem)/1.35 Montserrat,sans-serif}
+@media (max-width:980px){.faq-uklad{grid-template-columns:1fr;gap:36px}.faq-bok{position:static}}
+html.kontrast .haslo-k{background:#000}
+/* kontakt bez barier */
+.kanaly .wideo-k a{border-color:var(--czerwien-t)}
+.kal{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:40px;align-items:center}
+.kal ol{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px;counter-reset:k}
+.kal ol li{display:flex;gap:14px;align-items:flex-start;color:#e2e0f3}
+.kal ol li::before{counter-increment:k;content:counter(k);flex:none;width:34px;height:34px;border-radius:50%;background:var(--czerwien-t);color:#fff;display:grid;place-items:center;font:700 1rem/1 Montserrat,sans-serif}
+.kal ol b{color:#fff}
+.kal-okno{background:#fff;border-radius:16px;padding:20px;color:var(--tekst)}
+.kal-okno .ik{display:inline-flex;width:54px;height:54px;border-radius:50%;align-items:center;justify-content:center;background:#fbeaea;color:var(--czerwien-t)}
+.kal-okno .ik svg{width:28px;height:28px}
+.kal-okno h3{margin:12px 0 6px;color:var(--granat)}
+.zapowiedz .kal-okno p{color:var(--tekst2);margin:0}
+.kal-okno .btn{width:100%;justify-content:center;margin-top:16px}
+.zapowiedz .adn{background:rgba(255,255,255,.08);border-color:#8f8bc4;color:#e2e0f3}
+.zapowiedz .adn b{color:#fff}
+@media (max-width:900px){.kal{grid-template-columns:1fr}}
+.dane-k{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.dane-k .kafel h3{display:flex;align-items:center;gap:12px;margin-top:0}
+.dane-k dl{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:16px 0 0;font-size:.98rem}
+.dane-k dt{color:var(--tekst2)}
+.dane-k dd{margin:0;font-weight:600;color:var(--granat)}
+.dane-k .przyp{margin-top:16px;padding-top:14px;border-top:1px solid var(--linia);font-size:.95rem}
+@media (max-width:820px){.dane-k{grid-template-columns:1fr}}
+html.kontrast .dane-k dt,html.kontrast .kal ol li{color:#000}
+/* tlumaczenia PJM */
+.dla-kogo{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.dla-kogo li{background:var(--szary);color:var(--granat);font-weight:700;font-size:.92rem;border-radius:999px;padding:8px 14px}
+.lista-o.zakres{display:block;columns:2;column-gap:48px}
+.lista-o.zakres li{break-inside:avoid;margin-bottom:12px}
+@media (max-width:760px){.lista-o.zakres{columns:1}}
+
 </style>
 <style>
 .wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
@@ -514,51 +571,86 @@ html.kontrast .artykul p,html.kontrast .info-org dt{color:#000}
 </header>
 
 <main id="tresc">
-<section class="ph bez-fot">
+<section class="ph">
  <svg class="orb" viewBox="0 0 1000 560" aria-hidden="true"><path d="M90 380 C40 250 260 70 560 40 C820 14 980 110 930 230" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/><path d="M880 300 C800 380 640 450 470 480" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/></svg>
  <div class="wrap">
   <div>
    <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../">Strona główna</a><span aria-hidden="true">›</span><b>Kontakt</b></nav>
-   <h1>Kontakt bez dzwonienia</h1>
-   <p class="lead">Najszybciej przez WhatsApp albo e-mail. Na wideorozmowie porozmawiamy w PJM. Biuro jest w budynku Atrium w centrum Warszawy.</p>
+   <h1>Kontakt bez barier</h1>
+   <p class="lead">Obsługę klientów prowadzimy online. Napisz e-mail, wiadomość na WhatsAppie albo umów wideorozmowę w Polskim Języku Migowym (PJM). Nie trzeba dzwonić.</p>
    <div class="cta"><a class="btn btn-czerw" href="https://wa.me/48690394201">Napisz na WhatsApp</a><a class="btn btn-obrys" href="mailto:biuro@deaftravelmartins.com">Wyślij e-mail</a></div>
   </div>
-  
+  <div class="fot"><div class="pjm-ramka"><button class="pjm" type="button" aria-label="Odtwórz film w PJM: Formy kontaktu w PJM">
+ <img src="../img/marcin-pjm2-800.webp" width="800" height="600" alt="" loading="lazy" style="aspect-ratio:4/3">
+ <span class="gra" aria-hidden="true"></span>
+ <span class="napis"><b>Formy kontaktu w PJM</b><small>krótki film z napisami</small></span>
+ <span class="info">Tu odtworzy się krótki film w PJM o dostępnych formach kontaktu: e-mail, WhatsApp i wideorozmowa. Wystarczy plik filmu albo link do YouTube.</span>
+</button></div></div>
  </div>
 </section>
 <section class="szare">
  <div class="wrap kontakt">
   <div>
-   <h2>Napisz, odpiszę</h2>
+   <h2>Formy kontaktu</h2>
    <ul class="kanaly">
     <li><a href="https://wa.me/48690394201"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 13 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 9c.5 3 3 6 7 7l1.3-1.6-2-1-1 .8c-1.2-.5-2.3-1.6-2.8-2.8l.8-1-1-2z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+48 690 394 201 · wiadomości i wideo</small></span></a></li>
     <li><a href="mailto:biuro@deaftravelmartins.com"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 8l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b>E-mail</b><small>biuro@deaftravelmartins.com</small></span></a></li>
+    <li class="wideo-k"><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="7" width="13.5" height="12" rx="2.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 11.5l6-3.5v10l-6-3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><b>Wideorozmowa w PJM</b><small>WhatsApp lub Google Meet, po wcześniejszym umówieniu</small></span></a></li>
     <li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.5 21v-7h2.3l.3-2.6h-2.6V9.8c0-.8.3-1.2 1.3-1.2h1.4V6.3c-.3 0-1.1-.1-2-.1-2 0-3.2 1.2-3.2 3.3v1.9H9.8V14H12v7" fill="currentColor"/></svg><span><b>Facebook</b><small>nowe wyjazdy i relacje z podróży</small></span></a></li>
     <li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="8" r="1.2" fill="currentColor"/></svg><span><b>Instagram</b><small>zdjęcia i filmy z wyjazdów</small></span></a></li>
     <li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6.5" width="20" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10v6l5-3z" fill="currentColor"/></svg><span><b>YouTube</b><small>filmy w PJM i relacje z wyjazdów</small></span></a></li>
    </ul>
-   <p class="dane-firmy"><b>DEAF TRAVEL MARTIN’S Marcin Hołownia</b><br>al. Jana Pawła II 27 (budynek Atrium), 00-867 Warszawa<br>NIP 545-168-23-75 · REGON 383013046<br>Organizator turystyki, rejestr nr 3021</p>
   </div>
   <form class="formularz" style="background:#fff" id="kt" novalidate>
  <h3>Formularz kontaktowy</h3>
- <p class="m">Szukasz czegoś konkretnego? Napisz, gdzie i kiedy chcesz jechać.</p>
+ <p class="m">Napisz, w czym możemy pomóc. Wybierz, jak mamy odpowiedzieć.</p>
  <div class="dwa">
   <div class="pole"><label for="kt-imie">Imię i nazwisko</label><input id="kt-imie" autocomplete="name"></div>
   <div class="pole"><label for="kt-mail">E-mail</label><input id="kt-mail" type="email" autocomplete="email"></div>
  </div>
  
  <div class="pole"><label for="kt-tresc">Wiadomość</label><textarea id="kt-tresc" rows="4" placeholder=""></textarea></div>
- <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend><label><input type="radio" name="kt-k" checked> e-mail</label><label><input type="radio" name="kt-k"> WhatsApp</label><label><input type="radio" name="kt-k"> SMS</label><label><input type="radio" name="kt-k"> wideorozmowa w PJM</label></fieldset>
+ <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend><label><input type="radio" name="kt-k" checked> e-mail</label><label><input type="radio" name="kt-k"> WhatsApp</label><label><input type="radio" name="kt-k"> wideorozmowa w PJM</label></fieldset>
  <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="../polityka-prywatnosci/">polityce prywatności</a>.</span></label>
  <button class="btn btn-czerw" type="submit">Wyślij</button>
  <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
 </form>
  </div>
 </section>
-<section>
+<section id="kalendarz">
  <div class="wrap">
-  <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Jak dojechać</h2><p>Budynek Atrium, al. Jana Pawła II 27. Najbliżej przystanki tramwajowe i autobusowe Rondo ONZ oraz stacja metra Rondo ONZ (linia M2).</p></div>
-  <iframe class="mapa" title="Mapa dojazdu do biura DEAF TRAVEL MARTIN'S" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=al.+Jana+Paw%C5%82a+II+27,+00-867+Warszawa&amp;output=embed"></iframe>
+  <div class="zapowiedz kal">
+   <div>
+    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Umów wideorozmowę w PJM</h2>
+    <p>Porozmawiajmy na wideo w Polskim Języku Migowym przez WhatsApp lub Google Meet. Konsultacje online odbywają się po wcześniejszym umówieniu terminu.</p>
+    <ol><li><span><b>Wybierasz termin</b><br>dogodny dzień i godzinę konsultacji.</span></li><li><span><b>Dostajesz potwierdzenie</b><br>e-mailem, z linkiem do spotkania.</span></li><li><span><b>Rozmawiamy w PJM</b><br>o wyjeździe, rezerwacji albo tłumaczeniu.</span></li></ol>
+    <p class="adn"><b>Kalendarz rezerwacji:</b> gdy prześle Pan link do swojej strony rezerwacji w Kalendarzu Google, ten przycisk otworzy kalendarz z wolnymi terminami. Klient wybierze godzinę, a potwierdzenie z linkiem do Google Meet przyjdzie e-mailem do obu stron.</p>
+   </div>
+   <div class="kal-okno">
+    <span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg></span>
+    <h3>Konsultacja online w PJM</h3>
+    <p>WhatsApp lub Google Meet, po wcześniejszym umówieniu terminu.</p>
+    <a class="btn btn-czerw" href="#kt">Umów termin przez formularz</a>
+   </div>
+  </div>
+ </div>
+</section>
+<section class="szare">
+ <div class="wrap">
+  <div class="dane-k">
+   <div class="kafel">
+    <h3><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M8 7.5h8M8 11h8"/><circle cx="12" cy="16" r="2.2"/></svg></span>Dane firmy</h3>
+    <dl><dt>Firma</dt><dd>DEAF TRAVEL MARTIN’S - Marcin Hołownia</dd><dt>Adres</dt><dd>al. Jana Pawła II 27, 00-867 Warszawa*</dd><dt>NIP</dt><dd>5451682375</dd><dt>REGON</dt><dd>383013046</dd><dt>Rejestr</dt><dd>Numer wpisu do rejestru organizatorów turystyki: 3021</dd></dl>
+    <p class="przyp">*Podany adres jest adresem rejestrowym i korespondencyjnym firmy. Nie prowadzimy stacjonarnego punktu obsługi klientów. Obsługę klientów prowadzimy przede wszystkim online.</p>
+   </div>
+   <div class="kafel">
+    <h3><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.5L12 3l8 2.5V21"/><path d="M9 21v-4h6v4M8 8.5h2M14 8.5h2M8 12.5h2M14 12.5h2M2.5 21h19"/></svg></span>Spotkania indywidualne i biznesowe</h3>
+    <p>Na co dzień obsługę klientów prowadzimy online, jednak pod adresem rejestrowym firmy w Warszawie istnieje możliwość wynajęcia pomieszczenia na indywidualne spotkania z klientami i partnerami biznesowymi.</p>
+    <p style="margin-top:12px">Dotyczy to m.in. podpisywania umów, konsultacji turystycznych, omawiania szczegółów wyjazdów oraz innych ważnych spraw.</p>
+    <p style="margin-top:12px"><b>Spotkania osobiste odbywają się wyłącznie po wcześniejszym uzgodnieniu terminu.</b></p>
+    <p style="margin-top:16px"><a class="btn btn-granat" href="#kt">Umów spotkanie</a></p>
+   </div>
+  </div>
  </div>
 </section>
 </main>
@@ -568,7 +660,8 @@ html.kontrast .artykul p,html.kontrast .info-org dt{color:#000}
   <div class="kol">
    <div>
     <img class="logo-stopka" src="../img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
-    <p>Biuro podróży dla Głuchych i Słabosłyszących.<br>Organizator turystyki, rejestr nr 3021.<br>al. Jana Pawła II 27 (budynek Atrium)<br>00-867 Warszawa</p>
+    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
+    <p>al. Jana Pawła II 27<br>00-867 Warszawa</p>
     <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
     <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
    </div>
@@ -587,7 +680,6 @@ html.kontrast .artykul p,html.kontrast .info-org dt{color:#000}
   </div>
   <div class="dol">
    <span>© 2026 DEAF TRAVEL MARTIN’S · NIP 545-168-23-75<br><small>Zdjęcie Navagio: dronepicr, CC BY 2.0</small></span>
-   <a class="wylinka-badge" href="https://wylinka.pl/?utm_source=deaftravelmartins.com&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a>
   </div>
  </div>
 </footer>
