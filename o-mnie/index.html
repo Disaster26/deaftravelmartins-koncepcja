@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
-<title>O mnie, Marcin Hołownia | DEAF TRAVEL MARTIN'S</title>
+<title>O mnie, Marcin Hołownia | DEAF TRAVEL MARTIN'S</title>
 <meta name="description" content="Marcin Hołownia: założyciel DEAF TRAVEL MARTIN’S, organizator turystyki, pilot wycieczek i tłumacz PJM. Około 118 odwiedzonych państw i turystyka bez barier.">
 <meta name="theme-color" content="#1B1357">
 <link rel="icon" href="../favicon.png" type="image/png">
@@ -580,6 +580,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 @media (max-width:980px){.zam{grid-template-columns:minmax(0,1fr)}}
 .dwa>*,.trzy>*,.pole{min-width:0}
 .pole input,.pole select,.pole textarea{max-width:100%;min-width:0}
+
+/* stopka: pas kontaktowy pod kolumnami */
+.stopka-pas{display:grid;grid-template-columns:auto auto auto 1fr;gap:20px 48px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.stopka-pas p{margin:0}
+.stopka-pas .sp-espt{justify-self:end}
+.stopka-pas .soc{margin:0}
+@media (max-width:1000px){.stopka-pas{grid-template-columns:1fr 1fr}.stopka-pas .sp-espt{justify-self:start}}
+@media (max-width:560px){.stopka-pas{grid-template-columns:1fr}}
+.intro p+p{margin-top:12px}
 /* tlumaczenia PJM */
 .dla-kogo{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .dla-kogo li{background:var(--szary);color:var(--granat);font-weight:700;font-size:.92rem;border-radius:999px;padding:8px 14px}
@@ -602,7 +611,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 </style>
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 
 <header class="top">
  <div class="wrap">
@@ -611,7 +620,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    <span>DEAF TRAVEL<br>MARTIN’S</span>
   </a>
   <ul class="menu" id="menu">
-   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/" aria-current="page">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/" aria-current="page">O mnie</a></li><li><a href="../regulamin/">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
+   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/" aria-current="page">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/" aria-current="page">O mnie</a></li><li><a href="../regulamin/">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
   </ul>
   <div class="dost" role="group" aria-label="Ustawienia czytelności">
    <button type="button" id="b-duzy" aria-pressed="false" title="Większy tekst">A+</button>
@@ -626,16 +635,16 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <svg class="orb" viewBox="0 0 1000 560" aria-hidden="true"><path d="M90 380 C40 250 260 70 560 40 C820 14 980 110 930 230" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/><path d="M880 300 C800 380 640 450 470 480" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/></svg>
  <div class="wrap">
   <div>
-   <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../">Strona główna</a><span aria-hidden="true">›</span><b>O mnie</b></nav>
-   <h1>Marcin Hołownia - podróżnik, przedsiębiorca i założyciel DEAF TRAVEL MARTIN’S</h1>
+   <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../">Strona główna</a><span aria-hidden="true">›</span><b>O mnie</b></nav>
+   <h1>Marcin Hołownia - podróżnik, przedsiębiorca i założyciel DEAF TRAVEL MARTIN’S</h1>
    <p class="lead">Moja pasja. Moja historia. Moja misja.</p>
-   <div class="cta"><a class="btn btn-czerw" href="../wycieczki-wlasne/">Moje wycieczki</a><a class="btn btn-obrys" href="../o-firmie/">O firmie</a></div>
+   <div class="cta"><a class="btn btn-czerw" href="../wycieczki-wlasne/">Moje wycieczki</a><a class="btn btn-obrys" href="../o-firmie/">O firmie</a></div>
   </div>
   <div class="fot"><div class="pjm-ramka"><button class="pjm" type="button" aria-label="Odtwórz film w PJM: Kim jestem - przedstawienie w PJM">
  <img src="../img/marcin-pjm2-1200.webp" width="1200" height="900" alt="" loading="lazy" style="aspect-ratio:4/3">
  <span class="gra" aria-hidden="true"></span>
- <span class="napis"><b>Kim jestem - przedstawienie w PJM</b><small>film z napisami</small></span>
- <span class="info">Tu odtworzy się Pana film w PJM z przedstawieniem: kim Pan jest i dlaczego założył biuro.</span>
+ <span class="napis"><b>Kim jestem - przedstawienie w PJM</b><small>film z napisami</small></span>
+ <span class="info">Tu odtworzy się Pana film w PJM z przedstawieniem: kim Pan jest i dlaczego założył biuro.</span>
 </button></div></div>
  </div>
 </section>
@@ -643,11 +652,11 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap omnie">
   <div class="fot"><img src="../img/marcin-portret-800.webp" srcset="../img/marcin-portret-480.webp 480w, ../img/marcin-portret-800.webp 800w, ../img/marcin-portret-1024.webp 1024w" sizes="(max-width: 900px) 90vw, 45vw" width="1024" height="1536" alt="Marcin Hołownia, założyciel i właściciel DEAF TRAVEL MARTIN’S" loading="lazy"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M2 62 C0.5 22 18 1.5 58 1.5" fill="none" stroke="#EE0D0D" vector-effect="non-scaling-stroke" style="stroke-width:3px"/></svg></div>
   <div class="tekst">
-   <h2>O mnie</h2>
-   <p style="margin-top:18px">Nazywam się Marcin Hołownia. Jestem założycielem i właścicielem DEAF TRAVEL MARTIN’S - biura podróży specjalizującego się w organizacji wyjazdów dla osób Głuchych i słabosłyszących, a także otwartego na wszystkich miłośników podróżowania.</p>
-   <p>Jestem przedsiębiorcą, organizatorem turystyki, pilotem wycieczek, tłumaczem Polskiego Języka Migowego (PJM) oraz pasjonatem odkrywania świata.</p>
-   <p>Od drugiego roku życia mam ubytek słuchu. Posługuję się Polskim Językiem Migowym, dzięki czemu doskonale rozumiem potrzeby oraz wyzwania komunikacyjne, z jakimi osoby Głuche i słabosłyszące spotykają się podczas podróży.</p>
-   <p>Moje osobiste doświadczenia stały się inspiracją do stworzenia biura podróży, którego celem jest przełamywanie barier komunikacyjnych i zapewnienie dostępności turystyki dla każdego.</p>
+   <h2>O mnie</h2>
+   <p style="margin-top:18px">Nazywam się Marcin Hołownia. Jestem założycielem i właścicielem DEAF TRAVEL MARTIN’S - biura podróży specjalizującego się w organizacji wyjazdów dla osób Głuchych i słabosłyszących, a także otwartego na wszystkich miłośników podróżowania.</p>
+   <p>Jestem przedsiębiorcą, organizatorem turystyki, pilotem wycieczek, tłumaczem Polskiego Języka Migowego (PJM) oraz pasjonatem odkrywania świata.</p>
+   <p>Od drugiego roku życia mam ubytek słuchu. Posługuję się Polskim Językiem Migowym, dzięki czemu doskonale rozumiem potrzeby oraz wyzwania komunikacyjne, z jakimi osoby Głuche i słabosłyszące spotykają się podczas podróży.</p>
+   <p>Moje osobiste doświadczenia stały się inspiracją do stworzenia biura podróży, którego celem jest przełamywanie barier komunikacyjnych i zapewnienie dostępności turystyki dla każdego.</p>
   </div>
  </div>
 </section>
@@ -656,15 +665,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="fot"><img src="../img/marcin-garnitur-900.webp" srcset="../img/marcin-garnitur-600.webp 600w, ../img/marcin-garnitur-900.webp 900w, ../img/marcin-garnitur-1200.webp 1200w" sizes="(max-width: 900px) 90vw, 45vw" width="1200" height="1800" alt="Marcin Hołownia w marynarce" loading="lazy"></div>
   <div class="tekst">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Świat jest moją pasją</h2>
-   <p>Podróżowanie od wielu lat stanowi niezwykle ważną część mojego życia. Uwielbiam odkrywać nowe miejsca, poznawać różnorodne kultury, tradycje i zwyczaje, spotykać ludzi oraz doświadczać niezwykłych chwil w różnych zakątkach świata.</p>
-   <p>Dotychczas odwiedziłem około <b>118 państw na całym świecie</b>, zdobywając bezcenne doświadczenie podróżnicze, poznając lokalne społeczności, atrakcje turystyczne oraz specyfikę poszczególnych kierunków.</p>
-   <p>Każda podróż jest dla mnie okazją do zdobywania wiedzy, poszerzania horyzontów i odkrywania nowych możliwości.</p>
-   <p>Swoim doświadczeniem, wiedzą i pasją pragnę dzielić się z innymi, tworząc wyjątkowe programy turystyczne i organizując podróże, które pozostają w pamięci na długie lata.</p>
+   <p>Podróżowanie od wielu lat stanowi niezwykle ważną część mojego życia. Uwielbiam odkrywać nowe miejsca, poznawać różnorodne kultury, tradycje i zwyczaje, spotykać ludzi oraz doświadczać niezwykłych chwil w różnych zakątkach świata.</p>
+   <p>Dotychczas odwiedziłem około <b>118 państw na całym świecie</b>, zdobywając bezcenne doświadczenie podróżnicze, poznając lokalne społeczności, atrakcje turystyczne oraz specyfikę poszczególnych kierunków.</p>
+   <p>Każda podróż jest dla mnie okazją do zdobywania wiedzy, poszerzania horyzontów i odkrywania nowych możliwości.</p>
+   <p>Swoim doświadczeniem, wiedzą i pasją pragnę dzielić się z innymi, tworząc wyjątkowe programy turystyczne i organizując podróże, które pozostają w pamięci na długie lata.</p>
    <h3>Jak powstało DEAF TRAVEL MARTIN’S?</h3>
-   <p>Pomysł stworzenia własnego biura podróży narodził się z połączenia mojej pasji do podróżowania oraz świadomości, jak ważna jest dostępność komunikacyjna w turystyce.</p>
-   <p>Osoby Głuche i słabosłyszące często napotykają trudności związane z dostępem do informacji turystycznych, komunikacją z przewodnikami, obsługą hotelową oraz organizacją wyjazdów zagranicznych.</p>
-   <p>Postanowiłem stworzyć miejsce, w którym język migowy nie stanowi bariery, lecz jest naturalnym elementem profesjonalnej obsługi turystycznej.</p>
-   <p>Tak powstało DEAF TRAVEL MARTIN’S - biuro podróży rozwijające ideę turystyki dostępnej, otwartej i przyjaznej wszystkim klientom.</p>
+   <p>Pomysł stworzenia własnego biura podróży narodził się z połączenia mojej pasji do podróżowania oraz świadomości, jak ważna jest dostępność komunikacyjna w turystyce.</p>
+   <p>Osoby Głuche i słabosłyszące często napotykają trudności związane z dostępem do informacji turystycznych, komunikacją z przewodnikami, obsługą hotelową oraz organizacją wyjazdów zagranicznych.</p>
+   <p>Postanowiłem stworzyć miejsce, w którym język migowy nie stanowi bariery, lecz jest naturalnym elementem profesjonalnej obsługi turystycznej.</p>
+   <p>Tak powstało DEAF TRAVEL MARTIN’S - biuro podróży rozwijające ideę turystyki dostępnej, otwartej i przyjaznej wszystkim klientom.</p>
   </div>
  </div>
 </section>
@@ -672,32 +681,32 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap dwie">
   <div class="tekst">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Moja działalność zawodowa</h2>
-   <p>Łączę doświadczenie podróżnicze z wiedzą biznesową, organizacyjną oraz ubezpieczeniową.</p>
+   <p>Łączę doświadczenie podróżnicze z wiedzą biznesową, organizacyjną oraz ubezpieczeniową.</p>
    <p>Moje główne obszary działalności to:</p>
-   <ul class="lista-o"><li>organizacja krajowych i zagranicznych wyjazdów turystycznych,</li><li>tworzenie autorskich programów wycieczek,</li><li>pilotaż wycieczek grupowych,</li><li>obsługa turystyczna w Polskim Języku Migowym (PJM),</li><li>doradztwo turystyczne,</li><li>współpraca z międzynarodowymi partnerami turystycznymi,</li><li>rozwój turystyki dostępnej dla osób Głuchych i słabosłyszących,</li><li>tłumaczenia w Polskim Języku Migowym,</li><li>doradztwo ubezpieczeniowe.</li></ul>
-   <p style="margin-top:18px">Prowadzę działalność jako zarejestrowany organizator turystyki - wpis do rejestru nr 3021 - oraz agent turystyczny.</p>
-   <p>Stale rozwijam swoje kompetencje zawodowe, poszerzam wiedzę i nawiązuję współpracę z partnerami biznesowymi w Polsce i za granicą.</p>
+   <ul class="lista-o"><li>organizacja krajowych i zagranicznych wyjazdów turystycznych,</li><li>tworzenie autorskich programów wycieczek,</li><li>pilotaż wycieczek grupowych,</li><li>obsługa turystyczna w Polskim Języku Migowym (PJM),</li><li>doradztwo turystyczne,</li><li>współpraca z międzynarodowymi partnerami turystycznymi,</li><li>rozwój turystyki dostępnej dla osób Głuchych i słabosłyszących,</li><li>tłumaczenia w Polskim Języku Migowym,</li><li>doradztwo ubezpieczeniowe.</li></ul>
+   <p style="margin-top:18px">Prowadzę działalność jako zarejestrowany organizator turystyki - wpis do rejestru nr 3021 - oraz agent turystyczny.</p>
+   <p>Stale rozwijam swoje kompetencje zawodowe, poszerzam wiedzę i nawiązuję współpracę z partnerami biznesowymi w Polsce i za granicą.</p>
   </div>
   <div class="tekst">
-   <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Profesjonalizm i rozwój</h2>
-   <p>W swojej działalności stawiam na profesjonalizm, odpowiedzialność, wysoką jakość obsługi oraz indywidualne podejście do każdego klienta.</p>
-   <p>Rozwijam swoje kompetencje również w zakresie zarządzania, przedsiębiorczości, nowych technologii i współpracy biznesowej.</p>
-   <p>Wierzę, że połączenie doświadczenia praktycznego, wiedzy biznesowej oraz znajomości potrzeb klientów pozwala tworzyć nowoczesną i odpowiedzialną turystykę.</p>
+   <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Profesjonalizm i rozwój</h2>
+   <p>W swojej działalności stawiam na profesjonalizm, odpowiedzialność, wysoką jakość obsługi oraz indywidualne podejście do każdego klienta.</p>
+   <p>Rozwijam swoje kompetencje również w zakresie zarządzania, przedsiębiorczości, nowych technologii i współpracy biznesowej.</p>
+   <p>Wierzę, że połączenie doświadczenia praktycznego, wiedzy biznesowej oraz znajomości potrzeb klientów pozwala tworzyć nowoczesną i odpowiedzialną turystykę.</p>
   </div>
  </div>
 </section>
 <section class="szare">
  <div class="wrap dwie">
   <div class="tekst">
-   <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Moja misja - turystyka bez barier</h2>
-   <p>Moim celem jest tworzenie świata, w którym każdy człowiek, niezależnie od sposobu komunikowania się, może swobodnie podróżować, poznawać nowe kultury i spełniać swoje marzenia.</p>
-   <p>Chcę pokazywać, że ograniczenia komunikacyjne nie muszą oznaczać rezygnacji z podróżowania.</p>
-   <p>Moje biuro podróży jest otwarte dla wszystkich - zarówno osób Głuchych i słabosłyszących, jak i osób słyszących.</p>
-   <p>Wierzę, że wspólne podróżowanie łączy ludzi, przełamuje stereotypy i pozwala budować wyjątkowe relacje.</p>
+   <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Moja misja - turystyka bez barier</h2>
+   <p>Moim celem jest tworzenie świata, w którym każdy człowiek, niezależnie od sposobu komunikowania się, może swobodnie podróżować, poznawać nowe kultury i spełniać swoje marzenia.</p>
+   <p>Chcę pokazywać, że ograniczenia komunikacyjne nie muszą oznaczać rezygnacji z podróżowania.</p>
+   <p>Moje biuro podróży jest otwarte dla wszystkich - zarówno osób Głuchych i słabosłyszących, jak i osób słyszących.</p>
+   <p>Wierzę, że wspólne podróżowanie łączy ludzi, przełamuje stereotypy i pozwala budować wyjątkowe relacje.</p>
   </div>
   <div class="tekst">
    <h3 style="margin-top:0">Szczególnie zależy mi na:</h3>
-   <ul class="lista-o"><li>zwiększaniu dostępności usług turystycznych,</li><li>promowaniu Polskiego Języka Migowego w turystyce,</li><li>zapewnianiu profesjonalnej obsługi osób Głuchych i słabosłyszących,</li><li>budowaniu świadomości społecznej w zakresie dostępności,</li><li>rozwijaniu współpracy z dostawcami usług turystycznych na całym świecie,</li><li>tworzeniu bezpiecznych, komfortowych i inspirujących podróży.</li></ul>
+   <ul class="lista-o"><li>zwiększaniu dostępności usług turystycznych,</li><li>promowaniu Polskiego Języka Migowego w turystyce,</li><li>zapewnianiu profesjonalnej obsługi osób Głuchych i słabosłyszących,</li><li>budowaniu świadomości społecznej w zakresie dostępności,</li><li>rozwijaniu współpracy z dostawcami usług turystycznych na całym świecie,</li><li>tworzeniu bezpiecznych, komfortowych i inspirujących podróży.</li></ul>
   </div>
  </div>
 </section>
@@ -705,12 +714,12 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap">
   <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Moje wartości</h2></div>
   <div class="kafle">
-   <div class="kafel"><h3>Dostępność</h3><p>Podróżowanie powinno być dostępne dla każdego.</p></div>
-   <div class="kafel"><h3>Profesjonalizm</h3><p>Starannie przygotowuję programy podróży i dbam o jakość świadczonych usług.</p></div>
-   <div class="kafel"><h3>Bezpieczeństwo</h3><p>Odpowiedzialna organizacja wyjazdów i troska o uczestników są dla mnie niezwykle ważne.</p></div>
-   <div class="kafel"><h3>Zaufanie</h3><p>Stawiam na uczciwą komunikację, przejrzyste zasady i długotrwałe relacje z klientami.</p></div>
-   <div class="kafel"><h3>Indywidualne podejście</h3><p>Każda osoba ma inne potrzeby, oczekiwania i marzenia podróżnicze.</p></div>
-   <div class="kafel"><h3>Pasja</h3><p>Podróżowanie jest nie tylko moją pracą, ale również sposobem na życie.</p></div>
+   <div class="kafel"><h3>Dostępność</h3><p>Podróżowanie powinno być dostępne dla każdego.</p></div>
+   <div class="kafel"><h3>Profesjonalizm</h3><p>Starannie przygotowuję programy podróży i dbam o jakość świadczonych usług.</p></div>
+   <div class="kafel"><h3>Bezpieczeństwo</h3><p>Odpowiedzialna organizacja wyjazdów i troska o uczestników są dla mnie niezwykle ważne.</p></div>
+   <div class="kafel"><h3>Zaufanie</h3><p>Stawiam na uczciwą komunikację, przejrzyste zasady i długotrwałe relacje z klientami.</p></div>
+   <div class="kafel"><h3>Indywidualne podejście</h3><p>Każda osoba ma inne potrzeby, oczekiwania i marzenia podróżnicze.</p></div>
+   <div class="kafel"><h3>Pasja</h3><p>Podróżowanie jest nie tylko moją pracą, ale również sposobem na życie.</p></div>
   </div>
  </div>
 </section>
@@ -719,17 +728,17 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="fot"><img src="../img/marcin-stolek-900.webp" srcset="../img/marcin-stolek-600.webp 600w, ../img/marcin-stolek-900.webp 900w, ../img/marcin-stolek-1200.webp 1200w" sizes="(max-width: 900px) 90vw, 45vw" width="1200" height="1800" alt="Marcin Hołownia, pilot wycieczek i organizator turystyki" loading="lazy"></div>
   <div class="tekst">
    <h2>Prywatnie</h2>
-   <p style="margin-top:18px">Poza działalnością zawodową interesuję się motoryzacją, sportem, nowymi technologiami oraz rozwojem osobistym.</p>
-   <p>W wolnym czasie chętnie podróżuję samochodem, odkrywam nowe miejsca, aktywnie spędzam czas oraz spotykam się z przyjaciółmi.</p>
-   <p>Lubię podejmować nowe wyzwania, zdobywać doświadczenia i nieustannie się rozwijać.</p>
-   <h3>Zapraszam do wspólnego odkrywania świata</h3>
-   <p>Niezależnie od tego, czy marzysz o wypoczynku nad morzem, egzotycznej wyprawie, zwiedzaniu fascynujących miast czy poznawaniu odległych kultur - z przyjemnością pomogę Ci w realizacji Twoich podróżniczych marzeń.</p>
-   <p class="cytat">Świat jest pełen niezwykłych miejsc. Odkrywajmy go razem - bez barier!</p>
-   <div class="podpis-mh"><b>Marcin Hołownia</b><span style="color:var(--tekst2)">Założyciel i właściciel DEAF TRAVEL MARTIN’S</span>
-    <ul><li>CEO &amp; Founder</li><li>Ekspert ds. turystyki</li><li>Organizator turystyki</li><li>Pilot wycieczek</li><li>Tłumacz Polskiego Języka Migowego (PJM)</li><li>Podróżnik i przedsiębiorca</li></ul>
+   <p style="margin-top:18px">Poza działalnością zawodową interesuję się motoryzacją, sportem, nowymi technologiami oraz rozwojem osobistym.</p>
+   <p>W wolnym czasie chętnie podróżuję samochodem, odkrywam nowe miejsca, aktywnie spędzam czas oraz spotykam się z przyjaciółmi.</p>
+   <p>Lubię podejmować nowe wyzwania, zdobywać doświadczenia i nieustannie się rozwijać.</p>
+   <h3>Zapraszam do wspólnego odkrywania świata</h3>
+   <p>Niezależnie od tego, czy marzysz o wypoczynku nad morzem, egzotycznej wyprawie, zwiedzaniu fascynujących miast czy poznawaniu odległych kultur - z przyjemnością pomogę Ci w realizacji Twoich podróżniczych marzeń.</p>
+   <p class="cytat">Świat jest pełen niezwykłych miejsc. Odkrywajmy go razem - bez barier!</p>
+   <div class="podpis-mh"><b>Marcin Hołownia</b><span style="color:var(--tekst2)">Założyciel i właściciel DEAF TRAVEL MARTIN’S</span>
+    <ul><li>CEO &amp; Founder</li><li>Ekspert ds. turystyki</li><li>Organizator turystyki</li><li>Pilot wycieczek</li><li>Tłumacz Polskiego Języka Migowego (PJM)</li><li>Podróżnik i przedsiębiorca</li></ul>
     <p style="margin-top:12px">E-mail: <a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
    </div>
-   <p style="margin-top:18px"><b>Serdecznie zapraszam do zapoznania się z ofertą naszych wycieczek oraz do wspólnego odkrywania świata!</b></p>
+   <p style="margin-top:18px"><b>Serdecznie zapraszam do zapoznania się z ofertą naszych wycieczek oraz do wspólnego odkrywania świata!</b></p>
    <p style="margin-top:22px"><a class="btn btn-czerw" href="../wycieczki-wlasne/">Zobacz wycieczki</a></p>
   </div>
  </div>
@@ -741,15 +750,11 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="kol">
    <div>
     <img class="logo-stopka" src="../img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
-    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
-    <p>al. Jana Pawła II 27<br>00-867 Warszawa</p>
-    <p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p>
-    <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
-    <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
+    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
    </div>
    <div>
     <h3>Podróże</h3>
-    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
+    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
    </div>
    <div>
     <h3>Usługi</h3>
@@ -757,8 +762,14 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
+    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
    </div>
+  </div>
+  <div class="stopka-pas">
+   <div class="sp-adres"><p>al. Jana Pawła II 27<br>00-867 Warszawa</p></div>
+   <div class="sp-kontakt"><p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p></div>
+   <div class="sp-soc"><ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul></div>
+   <div class="sp-espt"><p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p></div>
   </div>
   <div class="dol">
    <span>© 2026 DEAF TRAVEL MARTIN’S · NIP 545-168-23-75<br><small>Zdjęcie Navagio: dronepicr, CC BY 2.0</small></span>
@@ -766,7 +777,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  </div>
 </footer>
 
-<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
+<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
 <div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
 <script>
 (function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
-<title>ZEA i Oman z tłumaczem PJM, 5-15.09.2026 | DEAF TRAVEL MARTIN'S</title>
+<title>ZEA i Oman z tłumaczem PJM, 5-15.09.2026 | DEAF TRAVEL MARTIN'S</title>
 <meta name="description" content="ZEA i Oman: wycieczka dla Głuchych z obsługą w PJM, 5-15.09.2026. Program dzień po dniu, świadczenia, vlog z wyjazdu i relacja.">
 <meta name="theme-color" content="#1B1357">
 <link rel="icon" href="../../favicon.png" type="image/png">
@@ -581,6 +581,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 @media (max-width:980px){.zam{grid-template-columns:minmax(0,1fr)}}
 .dwa>*,.trzy>*,.pole{min-width:0}
 .pole input,.pole select,.pole textarea{max-width:100%;min-width:0}
+
+/* stopka: pas kontaktowy pod kolumnami */
+.stopka-pas{display:grid;grid-template-columns:auto auto auto 1fr;gap:20px 48px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.stopka-pas p{margin:0}
+.stopka-pas .sp-espt{justify-self:end}
+.stopka-pas .soc{margin:0}
+@media (max-width:1000px){.stopka-pas{grid-template-columns:1fr 1fr}.stopka-pas .sp-espt{justify-self:start}}
+@media (max-width:560px){.stopka-pas{grid-template-columns:1fr}}
+.intro p+p{margin-top:12px}
 /* tlumaczenia PJM */
 .dla-kogo{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .dla-kogo li{background:var(--szary);color:var(--granat);font-weight:700;font-size:.92rem;border-radius:999px;padding:8px 14px}
@@ -603,7 +612,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 </style>
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 
 <header class="top">
  <div class="wrap">
@@ -612,7 +621,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    <span>DEAF TRAVEL<br>MARTIN’S</span>
   </a>
   <ul class="menu" id="menu">
-   <li><a href="../../wycieczki-wlasne/" aria-current="page">Wycieczki własne</a></li><li><a href="../../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../../parkingi/">Parkingi</a></li><li><a href="../../transport/">Transport</a></li><li><a href="../../wynajem-aut/">Wynajem aut</a></li><li><a href="../../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../../o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../../o-firmie/">O firmie</a></li><li><a href="../../o-mnie/">O mnie</a></li><li><a href="../../regulamin/">Regulamin</a></li></ul></li><li><a href="../../opinie/">Opinie</a></li><li><a href="../../kontakt/">Kontakt</a></li>
+   <li><a href="../../wycieczki-wlasne/" aria-current="page">Wycieczki własne</a></li><li><a href="../../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../../parkingi/">Parkingi</a></li><li><a href="../../transport/">Transport</a></li><li><a href="../../wynajem-aut/">Wynajem aut</a></li><li><a href="../../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../../o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../../o-firmie/">O firmie</a></li><li><a href="../../o-mnie/">O mnie</a></li><li><a href="../../regulamin/">Regulamin</a></li></ul></li><li><a href="../../opinie/">Opinie</a></li><li><a href="../../kontakt/">Kontakt</a></li>
   </ul>
   <div class="dost" role="group" aria-label="Ustawienia czytelności">
    <button type="button" id="b-duzy" aria-pressed="false" title="Większy tekst">A+</button>
@@ -627,10 +636,10 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <svg class="orb" viewBox="0 0 1000 560" aria-hidden="true"><path d="M90 380 C40 250 260 70 560 40 C820 14 980 110 930 230" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/><path d="M880 300 C800 380 640 450 470 480" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/></svg>
  <div class="wrap">
   <div>
-   <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../../">Strona główna</a><span aria-hidden="true">›</span><a href="../../wycieczki-wlasne/">Wycieczki własne</a><span aria-hidden="true">›</span><b>ZEA i Oman</b></nav>
-   <span class="status st-zrealizowana">Zrealizowana <small>- archiwum wycieczek</small></span><h1>Ekscentryczny Dubaj i oddech pustyni: Dubaj, Abu Dhabi, Oman</h1>
-   <p class="lead">11 dni w Zjednoczonych Emiratach Arabskich i Omanie: Burdż Chalifa, pustynne safari, rejs po marinie, Abu Dhabi i Musandam. Cały wyjazd z obsługą w PJM.</p>
-   <div class="cta"><a class="btn btn-czerw" href="../../aktualnosci/zea-oman-wrzesien-2026/">Relacja z wyjazdu</a><a class="btn btn-obrys" href="#program">Program dzień po dniu</a></div>
+   <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../../">Strona główna</a><span aria-hidden="true">›</span><a href="../../wycieczki-wlasne/">Wycieczki własne</a><span aria-hidden="true">›</span><b>ZEA i Oman</b></nav>
+   <span class="status st-zrealizowana">Zrealizowana <small>- archiwum wycieczek</small></span><h1>Ekscentryczny Dubaj i oddech pustyni: Dubaj, Abu Dhabi, Oman</h1>
+   <p class="lead">11 dni w Zjednoczonych Emiratach Arabskich i Omanie: Burdż Chalifa, pustynne safari, rejs po marinie, Abu Dhabi i Musandam. Cały wyjazd z obsługą w PJM.</p>
+   <div class="cta"><a class="btn btn-czerw" href="../../aktualnosci/zea-oman-wrzesien-2026/">Relacja z wyjazdu</a><a class="btn btn-obrys" href="#program">Program dzień po dniu</a></div>
   </div>
   <div class="fot bez-tel"><img src="../../img/filmy/relacja-zea-oman-1280.webp" srcset="../../img/filmy/relacja-zea-oman-640.webp 640w, ../../img/filmy/relacja-zea-oman-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 45vw" width="1280" height="720" alt="Uczestnicy wycieczki przed Wielkim Meczetem Szejka Zajida w Abu Dhabi" fetchpriority="high" style="aspect-ratio:16/9"></div>
  </div>
@@ -641,30 +650,30 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    <div class="pjm-ramka"><button class="pjm yt" type="button" data-yt="86xMYBi44ps" aria-label="Odtwórz film: VLOG nr 1: Dubaj, Abu Dhabi, Oman">
  <img src="../../img/filmy/vlog-zea-oman-1280.webp" srcset="../../img/filmy/vlog-zea-oman-640.webp 640w, ../../img/filmy/vlog-zea-oman-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 50vw" width="1280" height="720" alt="" loading="lazy">
  <span class="gra" aria-hidden="true"></span>
- <span class="napis"><b>VLOG nr 1: Dubaj, Abu Dhabi, Oman</b><small>Marcin Hołownia przedstawia wycieczkę w PJM</small></span>
+ <span class="napis"><b>VLOG nr 1: Dubaj, Abu Dhabi, Oman</b><small>Marcin Hołownia przedstawia wycieczkę w PJM</small></span>
 </button></div>
-   <h2 style="margin-top:44px;font-size:clamp(1.5rem,2.6vw,2rem)">O wycieczce</h2>
-   <p style="color:var(--tekst2);margin-top:12px">Marzysz o słonecznej, egzotycznej podróży pełnej luksusu i orientalnych klimatów? Zapraszamy Cię do świata futurystycznych drapaczy chmur, złocistych pustynnych wydm oraz tradycyjnych arabskich bazarów.</p><p style="color:var(--tekst2);margin-top:12px">Podczas 11-dniowej wyprawy odkryjesz najważniejsze atrakcje Dubaju, Abu Dhabi oraz Omanu. Zobaczysz najwyższy budynek świata – Burdż Chalifa, weźmiesz udział w pustynnym safari, popłyniesz w rejs po marinie i odpoczniesz w komfortowych warunkach.</p>
-   <dl class="info-org"><dt>Termin</dt><dd>05.09.2026 - 15.09.2026</dd><dt>Długość</dt><dd>10/11 dni</dd><dt>Transport</dt><dd>samolot + autokar</dd><dt>Wylot</dt><dd>Kraków - Dubaj (bezpośrednio)</dd><dt>Powrót</dt><dd>Dubaj - Kraków (bezpośrednio)</dd><dt>Dokumenty</dt><dd>paszport ważny min. 6 miesięcy od daty wjazdu</dd></dl>
-   <h2 style="margin-top:44px;font-size:clamp(1.5rem,2.6vw,2rem)">Program, 10 dni</h2>
-   <ol class="program" aria-label="Program wycieczki"><li><b>Dzień 1</b><span>Zbiórka uczestników na lotnisku w Krakowie. Bezpośredni przelot do Dubaju. Po przylocie transfer z lotniska do hotelu. Zakwaterowanie i czas wolny (w zależności od godziny przylotu). Nocleg.</span></li><li><b>Dzień 2-3</b><span>Śniadanie. Spacer po mieście oraz wizyta w Dubai Mall – jednym z największych centrów handlowych świata. Zwiedzanie Oceanarium i Podwodnego ZOO, wjazd na Burdż Chalifa oraz pokaz tańczących fontann. Wieczorem spacer po centrum Dubaju i czas wolny. Nocleg.</span></li><li><b>Dzień 4-5</b><span>Śniadanie. Wyjazd autokarem około godz. 8:00 do Hatta. Czas na wypoczynek i relaks nad morzem. Powrót do hotelu około godz. 13:00-15:00. Po południu przejazd metrem do Dubai Marina i spacer po promenadzie. Zwiedzanie miasta: „Stary Dubaj” oraz „Złote Miasto”. Czas wolny. Nocleg.</span></li><li><b>Dzień 6</b><span>Śniadanie. Wyjazd autokarem do Omanu (atrakcja fakultatywna). Powrót do hotelu, odpoczynek. Nocleg.</span></li><li><b>Dzień 7</b><span>Śniadanie. Godz. 9:00 na plażę La Mer Dubai. Popołudniowy wyjazd (ok. godz. 15:00) na pustynne safari w Dubaju. W programie: przejażdżki po wydmach, sandboarding, wielbłądy oraz kolacja grillowa na pustyni. Powrót do hotelu w godzinach wieczornych. Nocleg.</span></li><li><b>Dzień 8</b><span>Śniadanie. Wyjazd autokarem o godz. 8:00 na całodniową wycieczkę do Abu Dhabi. Zwiedzanie Wielkiego Meczetu Szejka Zajida, przejazd wzdłuż Corniche, wizyta przy Pałacu Emiratów oraz Etihad Towers. Powrót do Dubaju w godzinach wieczornych. Nocleg.</span></li><li><b>Dzień 9</b><span>Śniadanie. Zwiedzanie Dubai Frame i Muzeum Przyszłości. Atrakcje fakultatywne: jetski przy Burj Al Arab, rejs luksusowym jachtem po Dubaju. Powrót do hotelu, czas wolny. Nocleg.</span></li><li><b>Dzień 10</b><span>Wykwaterowanie z hotelu. Transfer na lotnisko w Dubaju i bezpośredni przelot do Polski, do Krakowa.</span></li></ol>
-   <p class="uwaga-prog">Program ma charakter ramowy i może ulec zmianie ze względów organizacyjnych, pogodowych lub innych niezależnych od organizatora, bez obniżenia standardu i jakości świadczeń.</p>
+   <h2 style="margin-top:44px;font-size:clamp(1.5rem,2.6vw,2rem)">O wycieczce</h2>
+   <p style="color:var(--tekst2);margin-top:12px">Marzysz o słonecznej, egzotycznej podróży pełnej luksusu i orientalnych klimatów? Zapraszamy Cię do świata futurystycznych drapaczy chmur, złocistych pustynnych wydm oraz tradycyjnych arabskich bazarów.</p><p style="color:var(--tekst2);margin-top:12px">Podczas 11-dniowej wyprawy odkryjesz najważniejsze atrakcje Dubaju, Abu Dhabi oraz Omanu. Zobaczysz najwyższy budynek świata – Burdż Chalifa, weźmiesz udział w pustynnym safari, popłyniesz w rejs po marinie i odpoczniesz w komfortowych warunkach.</p>
+   <dl class="info-org"><dt>Termin</dt><dd>05.09.2026 - 15.09.2026</dd><dt>Długość</dt><dd>10/11 dni</dd><dt>Transport</dt><dd>samolot + autokar</dd><dt>Wylot</dt><dd>Kraków - Dubaj (bezpośrednio)</dd><dt>Powrót</dt><dd>Dubaj - Kraków (bezpośrednio)</dd><dt>Dokumenty</dt><dd>paszport ważny min. 6 miesięcy od daty wjazdu</dd></dl>
+   <h2 style="margin-top:44px;font-size:clamp(1.5rem,2.6vw,2rem)">Program, 10 dni</h2>
+   <ol class="program" aria-label="Program wycieczki"><li><b>Dzień 1</b><span>Zbiórka uczestników na lotnisku w Krakowie. Bezpośredni przelot do Dubaju. Po przylocie transfer z lotniska do hotelu. Zakwaterowanie i czas wolny (w zależności od godziny przylotu). Nocleg.</span></li><li><b>Dzień 2-3</b><span>Śniadanie. Spacer po mieście oraz wizyta w Dubai Mall – jednym z największych centrów handlowych świata. Zwiedzanie Oceanarium i Podwodnego ZOO, wjazd na Burdż Chalifa oraz pokaz tańczących fontann. Wieczorem spacer po centrum Dubaju i czas wolny. Nocleg.</span></li><li><b>Dzień 4-5</b><span>Śniadanie. Wyjazd autokarem około godz. 8:00 do Hatta. Czas na wypoczynek i relaks nad morzem. Powrót do hotelu około godz. 13:00-15:00. Po południu przejazd metrem do Dubai Marina i spacer po promenadzie. Zwiedzanie miasta: „Stary Dubaj” oraz „Złote Miasto”. Czas wolny. Nocleg.</span></li><li><b>Dzień 6</b><span>Śniadanie. Wyjazd autokarem do Omanu (atrakcja fakultatywna). Powrót do hotelu, odpoczynek. Nocleg.</span></li><li><b>Dzień 7</b><span>Śniadanie. Godz. 9:00 na plażę La Mer Dubai. Popołudniowy wyjazd (ok. godz. 15:00) na pustynne safari w Dubaju. W programie: przejażdżki po wydmach, sandboarding, wielbłądy oraz kolacja grillowa na pustyni. Powrót do hotelu w godzinach wieczornych. Nocleg.</span></li><li><b>Dzień 8</b><span>Śniadanie. Wyjazd autokarem o godz. 8:00 na całodniową wycieczkę do Abu Dhabi. Zwiedzanie Wielkiego Meczetu Szejka Zajida, przejazd wzdłuż Corniche, wizyta przy Pałacu Emiratów oraz Etihad Towers. Powrót do Dubaju w godzinach wieczornych. Nocleg.</span></li><li><b>Dzień 9</b><span>Śniadanie. Zwiedzanie Dubai Frame i Muzeum Przyszłości. Atrakcje fakultatywne: jetski przy Burj Al Arab, rejs luksusowym jachtem po Dubaju. Powrót do hotelu, czas wolny. Nocleg.</span></li><li><b>Dzień 10</b><span>Wykwaterowanie z hotelu. Transfer na lotnisko w Dubaju i bezpośredni przelot do Polski, do Krakowa.</span></li></ol>
+   <p class="uwaga-prog">Program ma charakter ramowy i może ulec zmianie ze względów organizacyjnych, pogodowych lub innych niezależnych od organizatora, bez obniżenia standardu i jakości świadczeń.</p>
    <h3 style="margin-top:34px">Cena podstawowa obejmuje</h3>
-   <ul class="lista-o"><li>przelot Kraków - Dubaj - Kraków, bagaż podręczny do 7 kg i rejestrowany 20 kg</li><li>10 noclegów w hotelu City Seasons Towers 4* w Dubaju i 10 śniadań</li><li>opieka polskojęzycznego przewodnika</li><li>rezydent, pilot wycieczek i tłumacz PJM</li><li>transport lotnisko - hotel - lotnisko</li><li>ubezpieczenie: koszty leczenia 1 000 000 EUR (z chorobami przewlekłymi i COVID-19), NNW, bagaż, OC, koszty ratownictwa i przerwania podróży, assistance</li><li>składki na Turystyczny Fundusz Gwarancyjny i Turystyczny Fundusz Pomocowy</li></ul>
-   <h3 style="margin-top:30px">Pakiet wycieczek: 2 500 zł</h3>
-   <ul class="lista-o"><li>Burdż Chalifa, Burdż al-Arab</li><li>safari pustynne (grill, wielbłądy, sandboarding, quad - 20 min)</li><li>Abu Dhabi - całodniowa wycieczka</li><li>Oceanarium i Podwodne ZOO, fontanna</li><li>Dubaj „Złote Miasto”</li><li>Stary i Nowy Dubaj</li><li>rejs jachtem po Dubaju</li><li>Dubai Frame, Muzeum Przyszłości</li><li>Marina Dubaj</li><li>Oman - Musandam, całodniowa wycieczka (nowość)</li><li>Hatta (nowość)</li></ul>
-   <p class="uwaga-prog">Dopłata do pokoju jednoosobowego 1 000 zł. Podatek miejski płatny w hotelu ok. 75 AED. Grupa od 19 do 34 osób.</p>
+   <ul class="lista-o"><li>przelot Kraków - Dubaj - Kraków, bagaż podręczny do 7 kg i rejestrowany 20 kg</li><li>10 noclegów w hotelu City Seasons Towers 4* w Dubaju i 10 śniadań</li><li>opieka polskojęzycznego przewodnika</li><li>rezydent, pilot wycieczek i tłumacz PJM</li><li>transport lotnisko - hotel - lotnisko</li><li>ubezpieczenie: koszty leczenia 1 000 000 EUR (z chorobami przewlekłymi i COVID-19), NNW, bagaż, OC, koszty ratownictwa i przerwania podróży, assistance</li><li>składki na Turystyczny Fundusz Gwarancyjny i Turystyczny Fundusz Pomocowy</li></ul>
+   <h3 style="margin-top:30px">Pakiet wycieczek: 2 500 zł</h3>
+   <ul class="lista-o"><li>Burdż Chalifa, Burdż al-Arab</li><li>safari pustynne (grill, wielbłądy, sandboarding, quad - 20 min)</li><li>Abu Dhabi - całodniowa wycieczka</li><li>Oceanarium i Podwodne ZOO, fontanna</li><li>Dubaj „Złote Miasto”</li><li>Stary i Nowy Dubaj</li><li>rejs jachtem po Dubaju</li><li>Dubai Frame, Muzeum Przyszłości</li><li>Marina Dubaj</li><li>Oman - Musandam, całodniowa wycieczka (nowość)</li><li>Hatta (nowość)</li></ul>
+   <p class="uwaga-prog">Dopłata do pokoju jednoosobowego 1 000 zł. Podatek miejski płatny w hotelu ok. 75 AED. Grupa od 19 do 34 osób.</p>
   </div>
   <div>
-   <h2 style="font-size:clamp(1.4rem,2.4vw,1.8rem);margin-bottom:6px">Termin i cena</h2>
+   <h2 style="font-size:clamp(1.4rem,2.4vw,1.8rem);margin-bottom:6px">Termin i cena</h2>
    <table class="terminy">
     <thead><tr><th scope="col">Termin</th><th scope="col">Cena</th><th scope="col">Status</th></tr></thead>
-    <tbody><tr><td>5-15.09.2026</td><td>od 5 500 zł + pakiet wycieczek 2 500 zł</td><td><span class="wolne brak" style="background:#eceef2;color:#454b58">zrealizowana</span></td></tr></tbody>
+    <tbody><tr><td>5-15.09.2026</td><td>od 5 500 zł + pakiet wycieczek 2 500 zł</td><td><span class="wolne brak" style="background:#eceef2;color:#454b58">zrealizowana</span></td></tr></tbody>
    </table>
    <div class="archiwum-box">
     <h3>Wycieczka zrealizowana</h3>
-    <p>Ten wyjazd już się odbył. Program, vlog i relacja zostają na stronie, żeby można było zobaczyć, jak wyglądają nasze wycieczki.</p>
-    <div class="cta"><a class="btn btn-czerw" href="../../aktualnosci/zea-oman-wrzesien-2026/">Relacja i film z wyjazdu</a><a class="btn btn-granat" href="../../wycieczki-wlasne/#oferty">Aktualne wycieczki</a></div>
+    <p>Ten wyjazd już się odbył. Program, vlog i relacja zostają na stronie, żeby można było zobaczyć, jak wyglądają nasze wycieczki.</p>
+    <div class="cta"><a class="btn btn-czerw" href="../../aktualnosci/zea-oman-wrzesien-2026/">Relacja i film z wyjazdu</a><a class="btn btn-granat" href="../../wycieczki-wlasne/#oferty">Aktualne wycieczki</a></div>
    </div>
   </div>
  </div>
@@ -672,7 +681,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 <section class="szare">
  <div class="wrap">
   <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Inne wycieczki własne</h2></div>
-  <div class="siatka-k inne-wyc"><article class="karta"><div class="fot fot-brak"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><b>JAPONIA</b><small>nowa oferta w grudniu</small><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-przygotowanie">W przygotowaniu <small>- wkrótce w sprzedaży</small></span><h3>Japonia</h3><p>Nowa wycieczka własna z tłumaczem PJM. Program, termin i cenę opublikuję w grudniu.</p><dl><dt>Długość</dt><dd>wkrótce</dd><dt>Termin</dt><dd>nowa oferta w grudniu</dd><dt>Cena</dt><dd>wkrótce</dd><dt>Wolne miejsca</dt><dd>sprzedaż wkrótce</dd></dl><a class="btn btn-czerw" href="../../wycieczki-wlasne/japonia/#powiadom">Powiadom mnie o starcie</a></div></article><article class="karta"><div class="fot"><img src="../../img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-dostepna">Dostępna <small>- rezerwacja otwarta</small></span><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Długość</dt><dd>8 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="../../wycieczki-wlasne/grecja/">Program i terminy</a></div></article><article class="karta"><div class="fot"><img src="../../img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-ostatnie">Ostatnie wolne miejsca</span><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Długość</dt><dd>5 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>np. 2 z 16</dd></dl><a class="btn btn-czerw" href="../../wycieczki-wlasne/austria-hallstatt/">Zgłoś się, zostały ostatnie</a></div></article></div>
+  <div class="siatka-k inne-wyc"><article class="karta"><div class="fot fot-brak"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><b>JAPONIA</b><small>nowa oferta w grudniu</small><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-przygotowanie">W przygotowaniu <small>- wkrótce w sprzedaży</small></span><h3>Japonia</h3><p>Nowa wycieczka własna z tłumaczem PJM. Program, termin i cenę opublikuję w grudniu.</p><dl><dt>Długość</dt><dd>wkrótce</dd><dt>Termin</dt><dd>nowa oferta w grudniu</dd><dt>Cena</dt><dd>wkrótce</dd><dt>Wolne miejsca</dt><dd>sprzedaż wkrótce</dd></dl><a class="btn btn-czerw" href="../../wycieczki-wlasne/japonia/#powiadom">Powiadom mnie o starcie</a></div></article><article class="karta"><div class="fot"><img src="../../img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-dostepna">Dostępna <small>- rezerwacja otwarta</small></span><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Długość</dt><dd>8 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="../../wycieczki-wlasne/grecja/">Program i terminy</a></div></article><article class="karta"><div class="fot"><img src="../../img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-ostatnie">Ostatnie wolne miejsca</span><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Długość</dt><dd>5 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>np. 2 z 16</dd></dl><a class="btn btn-czerw" href="../../wycieczki-wlasne/austria-hallstatt/">Zgłoś się, zostały ostatnie</a></div></article></div>
  </div>
 </section>
 </main>
@@ -682,15 +691,11 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="kol">
    <div>
     <img class="logo-stopka" src="../../img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
-    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
-    <p>al. Jana Pawła II 27<br>00-867 Warszawa</p>
-    <p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p>
-    <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
-    <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
+    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
    </div>
    <div>
     <h3>Podróże</h3>
-    <ul><li><a href="../../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../../opinie/">Opinie</a></li><li><a href="../../aktualnosci/">Aktualności</a></li></ul>
+    <ul><li><a href="../../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../../opinie/">Opinie</a></li><li><a href="../../aktualnosci/">Aktualności</a></li></ul>
    </div>
    <div>
     <h3>Usługi</h3>
@@ -698,8 +703,14 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="../../o-firmie/">O firmie</a></li><li><a href="../../o-mnie/">O mnie</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../regulamin/">Regulamin</a></li><li><a href="../../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../../kontakt/">Kontakt</a></li></ul>
+    <ul><li><a href="../../o-firmie/">O firmie</a></li><li><a href="../../o-mnie/">O mnie</a></li><li><a href="../../faq/">FAQ</a></li><li><a href="../../regulamin/">Regulamin</a></li><li><a href="../../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../../kontakt/">Kontakt</a></li></ul>
    </div>
+  </div>
+  <div class="stopka-pas">
+   <div class="sp-adres"><p>al. Jana Pawła II 27<br>00-867 Warszawa</p></div>
+   <div class="sp-kontakt"><p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p></div>
+   <div class="sp-soc"><ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul></div>
+   <div class="sp-espt"><p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p></div>
   </div>
   <div class="dol">
    <span>© 2026 DEAF TRAVEL MARTIN’S · NIP 545-168-23-75<br><small>Zdjęcie Navagio: dronepicr, CC BY 2.0</small></span>
@@ -707,7 +718,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  </div>
 </footer>
 
-<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
+<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
 <div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
 <script>
 (function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();

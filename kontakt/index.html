@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
-<title>Kontakt bez barier | DEAF TRAVEL MARTIN'S</title>
+<title>Kontakt bez barier | DEAF TRAVEL MARTIN'S</title>
 <meta name="description" content="Kontakt bez dzwonienia: e-mail biuro@deaftravelmartins.com, WhatsApp +48 690 394 201 i wideorozmowa w PJM (WhatsApp lub Google Meet). Obsługa klientów online.">
 <meta name="theme-color" content="#1B1357">
 <link rel="icon" href="../favicon.png" type="image/png">
@@ -580,6 +580,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 @media (max-width:980px){.zam{grid-template-columns:minmax(0,1fr)}}
 .dwa>*,.trzy>*,.pole{min-width:0}
 .pole input,.pole select,.pole textarea{max-width:100%;min-width:0}
+
+/* stopka: pas kontaktowy pod kolumnami */
+.stopka-pas{display:grid;grid-template-columns:auto auto auto 1fr;gap:20px 48px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.stopka-pas p{margin:0}
+.stopka-pas .sp-espt{justify-self:end}
+.stopka-pas .soc{margin:0}
+@media (max-width:1000px){.stopka-pas{grid-template-columns:1fr 1fr}.stopka-pas .sp-espt{justify-self:start}}
+@media (max-width:560px){.stopka-pas{grid-template-columns:1fr}}
+.intro p+p{margin-top:12px}
 /* tlumaczenia PJM */
 .dla-kogo{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .dla-kogo li{background:var(--szary);color:var(--granat);font-weight:700;font-size:.92rem;border-radius:999px;padding:8px 14px}
@@ -602,7 +611,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 </style>
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 
 <header class="top">
  <div class="wrap">
@@ -611,7 +620,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    <span>DEAF TRAVEL<br>MARTIN’S</span>
   </a>
   <ul class="menu" id="menu">
-   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../regulamin/">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/" aria-current="page">Kontakt</a></li>
+   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../regulamin/">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/" aria-current="page">Kontakt</a></li>
   </ul>
   <div class="dost" role="group" aria-label="Ustawienia czytelności">
    <button type="button" id="b-duzy" aria-pressed="false" title="Większy tekst">A+</button>
@@ -627,15 +636,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap">
   <div>
    <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../">Strona główna</a><span aria-hidden="true">›</span><b>Kontakt</b></nav>
-   <h1>Kontakt bez barier</h1>
-   <p class="lead">Masz pytania? Planujesz podróż? Skontaktuj się z nami! Zapewniamy profesjonalną obsługę, również w Polskim Języku Migowym (PJM). Obsługę klientów prowadzimy online.</p>
-   <div class="cta"><a class="btn btn-czerw" href="https://wa.me/48690394201">Napisz na WhatsApp</a><a class="btn btn-obrys" href="mailto:biuro@deaftravelmartins.com">Wyślij e-mail</a></div>
+   <h1>Kontakt bez barier</h1>
+   <p class="lead">Masz pytania? Planujesz podróż? Skontaktuj się z nami! Zapewniamy profesjonalną obsługę, również w Polskim Języku Migowym (PJM). Obsługę klientów prowadzimy online.</p>
+   <div class="cta"><a class="btn btn-czerw" href="https://wa.me/48690394201">Napisz na WhatsApp</a><a class="btn btn-obrys" href="mailto:biuro@deaftravelmartins.com">Wyślij e-mail</a></div>
   </div>
   <div class="fot"><div class="pjm-ramka"><button class="pjm" type="button" aria-label="Odtwórz film w PJM: Formy kontaktu w PJM">
  <img src="../img/marcin-pjm2-800.webp" width="800" height="600" alt="" loading="lazy" style="aspect-ratio:4/3">
  <span class="gra" aria-hidden="true"></span>
- <span class="napis"><b>Formy kontaktu w PJM</b><small>krótki film z napisami</small></span>
- <span class="info">Tu odtworzy się krótki film w PJM o dostępnych formach kontaktu: e-mail, WhatsApp i wideorozmowa. Wystarczy plik filmu albo link do YouTube.</span>
+ <span class="napis"><b>Formy kontaktu w PJM</b><small>krótki film z napisami</small></span>
+ <span class="info">Tu odtworzy się krótki film w PJM o dostępnych formach kontaktu: e-mail, WhatsApp i wideorozmowa. Wystarczy plik filmu albo link do YouTube.</span>
 </button></div></div>
  </div>
 </section>
@@ -644,27 +653,27 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div>
    <h2>Formy kontaktu</h2>
    <ul class="kanaly">
-    <li><a href="https://wa.me/48690394201"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 13 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 9c.5 3 3 6 7 7l1.3-1.6-2-1-1 .8c-1.2-.5-2.3-1.6-2.8-2.8l.8-1-1-2z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+48 690 394 201 · wiadomości i wideo</small></span></a></li>
+    <li><a href="https://wa.me/48690394201"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 13 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 9c.5 3 3 6 7 7l1.3-1.6-2-1-1 .8c-1.2-.5-2.3-1.6-2.8-2.8l.8-1-1-2z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+48 690 394 201 · wiadomości i wideo</small></span></a></li>
     <li><a href="mailto:biuro@deaftravelmartins.com"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 8l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b>E-mail</b><small>biuro@deaftravelmartins.com</small></span></a></li>
-    <li class="wideo-k"><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="7" width="13.5" height="12" rx="2.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 11.5l6-3.5v10l-6-3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><b>Wideorozmowa w PJM</b><small>WhatsApp lub Google Meet, po wcześniejszym umówieniu</small></span></a></li><li><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 8v5.5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><b>Obsługa klienta online</b><small>godziny do ustalenia</small></span></a></li>
-    <li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.5 21v-7h2.3l.3-2.6h-2.6V9.8c0-.8.3-1.2 1.3-1.2h1.4V6.3c-.3 0-1.1-.1-2-.1-2 0-3.2 1.2-3.2 3.3v1.9H9.8V14H12v7" fill="currentColor"/></svg><span><b>Facebook</b><small>nowe wyjazdy i relacje z podróży</small></span></a></li>
-    <li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="8" r="1.2" fill="currentColor"/></svg><span><b>Instagram</b><small>zdjęcia i filmy z wyjazdów</small></span></a></li>
-    <li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6.5" width="20" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10v6l5-3z" fill="currentColor"/></svg><span><b>YouTube</b><small>filmy w PJM i relacje z wyjazdów</small></span></a></li>
+    <li class="wideo-k"><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="7" width="13.5" height="12" rx="2.2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 11.5l6-3.5v10l-6-3.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><span><b>Wideorozmowa w PJM</b><small>WhatsApp lub Google Meet, po wcześniejszym umówieniu</small></span></a></li><li><a href="#kalendarz"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 8v5.5l3.5 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span><b>Obsługa klienta online</b><small>godziny do ustalenia</small></span></a></li>
+    <li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.5 21v-7h2.3l.3-2.6h-2.6V9.8c0-.8.3-1.2 1.3-1.2h1.4V6.3c-.3 0-1.1-.1-2-.1-2 0-3.2 1.2-3.2 3.3v1.9H9.8V14H12v7" fill="currentColor"/></svg><span><b>Facebook</b><small>nowe wyjazdy i relacje z podróży</small></span></a></li>
+    <li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="8" r="1.2" fill="currentColor"/></svg><span><b>Instagram</b><small>zdjęcia i filmy z wyjazdów</small></span></a></li>
+    <li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6.5" width="20" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10v6l5-3z" fill="currentColor"/></svg><span><b>YouTube</b><small>filmy w PJM i relacje z wyjazdów</small></span></a></li>
    </ul>
   </div>
   <form class="formularz" style="background:#fff" id="kt" novalidate>
  <h3>Formularz kontaktowy</h3>
- <p class="m">Napisz, w czym możemy pomóc. Wybierz, jak mamy odpowiedzieć.</p>
+ <p class="m">Napisz, w czym możemy pomóc. Wybierz, jak mamy odpowiedzieć.</p>
  <div class="dwa">
-  <div class="pole"><label for="kt-imie">Imię i nazwisko</label><input id="kt-imie" autocomplete="name"></div>
+  <div class="pole"><label for="kt-imie">Imię i nazwisko</label><input id="kt-imie" autocomplete="name"></div>
   <div class="pole"><label for="kt-mail">E-mail</label><input id="kt-mail" type="email" autocomplete="email"></div>
  </div>
  
  <div class="pole"><label for="kt-tresc">Wiadomość</label><textarea id="kt-tresc" rows="4" placeholder=""></textarea></div>
- <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend><label><input type="radio" name="kt-k" checked> e-mail</label><label><input type="radio" name="kt-k"> WhatsApp</label><label><input type="radio" name="kt-k"> wideorozmowa w PJM</label></fieldset>
- <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="../polityka-prywatnosci/">polityce prywatności</a>.</span></label>
+ <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend><label><input type="radio" name="kt-k" checked> e-mail</label><label><input type="radio" name="kt-k"> WhatsApp</label><label><input type="radio" name="kt-k"> wideorozmowa w PJM</label></fieldset>
+ <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="../polityka-prywatnosci/">polityce prywatności</a>.</span></label>
  <button class="btn btn-czerw" type="submit">Wyślij</button>
- <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
+ <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
 </form>
  </div>
 </section>
@@ -672,16 +681,16 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap">
   <div class="zapowiedz kal">
    <div>
-    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Umów wideorozmowę w PJM</h2>
-    <p>Porozmawiajmy na wideo w Polskim Języku Migowym przez WhatsApp lub Google Meet. Konsultacje online odbywają się po wcześniejszym umówieniu terminu.</p>
-    <ol><li><span><b>Wybierasz termin</b><br>dogodny dzień i godzinę konsultacji.</span></li><li><span><b>Dostajesz potwierdzenie</b><br>e-mailem, z linkiem do spotkania.</span></li><li><span><b>Rozmawiamy w PJM</b><br>o wyjeździe, rezerwacji albo tłumaczeniu.</span></li></ol>
-    <p class="adn"><b>Kalendarz rezerwacji:</b> gdy prześle Pan link do swojej strony rezerwacji w Kalendarzu Google, ten przycisk otworzy kalendarz z wolnymi terminami. Klient wybierze godzinę, a potwierdzenie z linkiem do Google Meet przyjdzie e-mailem do obu stron.</p>
+    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Umów wideorozmowę w PJM</h2>
+    <p>Porozmawiajmy na wideo w Polskim Języku Migowym przez WhatsApp lub Google Meet. Konsultacje online odbywają się po wcześniejszym umówieniu terminu.</p>
+    <ol><li><span><b>Wybierasz termin</b><br>dogodny dzień i godzinę konsultacji.</span></li><li><span><b>Dostajesz potwierdzenie</b><br>e-mailem, z linkiem do spotkania.</span></li><li><span><b>Rozmawiamy w PJM</b><br>o wyjeździe, rezerwacji albo tłumaczeniu.</span></li></ol>
+    
    </div>
    <div class="kal-okno">
     <span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/><path d="M9 14.5l2 2 4-4"/></svg></span>
-    <h3>Konsultacja online w PJM</h3>
-    <p>WhatsApp lub Google Meet, po wcześniejszym umówieniu terminu.</p>
-    <a class="btn btn-czerw" href="#kt">Umów termin przez formularz</a>
+    <h3>Konsultacja online w PJM</h3>
+    <p>WhatsApp lub Google Meet, po wcześniejszym umówieniu terminu.</p>
+    <a class="btn btn-czerw" href="https://calendar.app.google/6cuee3xutMEEMsX4A" target="_blank" rel="noopener">Wybierz termin w kalendarzu</a>
    </div>
   </div>
  </div>
@@ -691,14 +700,14 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="dane-k">
    <div class="kafel">
     <h3><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M8 7.5h8M8 11h8"/><circle cx="12" cy="16" r="2.2"/></svg></span>Dane firmy</h3>
-    <dl><dt>Firma</dt><dd>DEAF TRAVEL MARTIN’S - Marcin Hołownia</dd><dt>Adres</dt><dd>al. Jana Pawła II 27, 00-867 Warszawa*</dd><dt>NIP</dt><dd>5451682375</dd><dt>REGON</dt><dd>383013046</dd><dt>Rejestr</dt><dd>Numer wpisu do rejestru organizatorów turystyki: 3021</dd></dl>
-    <p class="przyp">*Podany adres jest adresem rejestrowym i korespondencyjnym firmy. Nie prowadzimy stacjonarnego punktu obsługi klientów. Obsługę klientów prowadzimy przede wszystkim online.</p>
+    <dl><dt>Firma</dt><dd>DEAF TRAVEL MARTIN’S - Marcin Hołownia</dd><dt>Adres</dt><dd>al. Jana Pawła II 27, 00-867 Warszawa*</dd><dt>NIP</dt><dd>5451682375</dd><dt>REGON</dt><dd>383013046</dd><dt>Rejestr</dt><dd>Numer wpisu do rejestru organizatorów turystyki: 3021</dd></dl>
+    <p class="przyp">*Podany adres jest adresem rejestrowym i korespondencyjnym firmy. Nie prowadzimy stacjonarnego punktu obsługi klientów. Obsługę klientów prowadzimy przede wszystkim online.</p>
    </div>
    <div class="kafel">
-    <h3><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.5L12 3l8 2.5V21"/><path d="M9 21v-4h6v4M8 8.5h2M14 8.5h2M8 12.5h2M14 12.5h2M2.5 21h19"/></svg></span>Spotkania indywidualne i biznesowe</h3>
-    <p>Na co dzień obsługę klientów prowadzimy online, jednak pod adresem rejestrowym firmy w Warszawie istnieje możliwość wynajęcia pomieszczenia na indywidualne spotkania z klientami i partnerami biznesowymi.</p>
-    <p style="margin-top:12px">Dotyczy to m.in. podpisywania umów, konsultacji turystycznych, omawiania szczegółów wyjazdów oraz innych ważnych spraw.</p>
-    <p style="margin-top:12px"><b>Spotkania osobiste odbywają się wyłącznie po wcześniejszym uzgodnieniu terminu.</b></p>
+    <h3><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.5L12 3l8 2.5V21"/><path d="M9 21v-4h6v4M8 8.5h2M14 8.5h2M8 12.5h2M14 12.5h2M2.5 21h19"/></svg></span>Spotkania indywidualne i biznesowe</h3>
+    <p>Na co dzień obsługę klientów prowadzimy online, jednak pod adresem rejestrowym firmy w Warszawie istnieje możliwość wynajęcia pomieszczenia na indywidualne spotkania z klientami i partnerami biznesowymi.</p>
+    <p style="margin-top:12px">Dotyczy to m.in. podpisywania umów, konsultacji turystycznych, omawiania szczegółów wyjazdów oraz innych ważnych spraw.</p>
+    <p style="margin-top:12px"><b>Spotkania osobiste odbywają się wyłącznie po wcześniejszym uzgodnieniu terminu.</b></p>
     <p style="margin-top:16px"><a class="btn btn-granat" href="#kt">Umów spotkanie</a></p>
    </div>
   </div>
@@ -711,15 +720,11 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="kol">
    <div>
     <img class="logo-stopka" src="../img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
-    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
-    <p>al. Jana Pawła II 27<br>00-867 Warszawa</p>
-    <p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p>
-    <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
-    <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
+    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
    </div>
    <div>
     <h3>Podróże</h3>
-    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
+    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
    </div>
    <div>
     <h3>Usługi</h3>
@@ -727,8 +732,14 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
+    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
    </div>
+  </div>
+  <div class="stopka-pas">
+   <div class="sp-adres"><p>al. Jana Pawła II 27<br>00-867 Warszawa</p></div>
+   <div class="sp-kontakt"><p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p></div>
+   <div class="sp-soc"><ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul></div>
+   <div class="sp-espt"><p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p></div>
   </div>
   <div class="dol">
    <span>© 2026 DEAF TRAVEL MARTIN’S · NIP 545-168-23-75<br><small>Zdjęcie Navagio: dronepicr, CC BY 2.0</small></span>
@@ -736,7 +747,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  </div>
 </footer>
 
-<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
+<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
 <div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
 <script>
 (function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();

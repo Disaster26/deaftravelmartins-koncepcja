@@ -580,6 +580,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 @media (max-width:980px){.zam{grid-template-columns:minmax(0,1fr)}}
 .dwa>*,.trzy>*,.pole{min-width:0}
 .pole input,.pole select,.pole textarea{max-width:100%;min-width:0}
+
+/* stopka: pas kontaktowy pod kolumnami */
+.stopka-pas{display:grid;grid-template-columns:auto auto auto 1fr;gap:20px 48px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.stopka-pas p{margin:0}
+.stopka-pas .sp-espt{justify-self:end}
+.stopka-pas .soc{margin:0}
+@media (max-width:1000px){.stopka-pas{grid-template-columns:1fr 1fr}.stopka-pas .sp-espt{justify-self:start}}
+@media (max-width:560px){.stopka-pas{grid-template-columns:1fr}}
+.intro p+p{margin-top:12px}
 /* tlumaczenia PJM */
 .dla-kogo{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .dla-kogo li{background:var(--szary);color:var(--granat);font-weight:700;font-size:.92rem;border-radius:999px;padding:8px 14px}
@@ -602,7 +611,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 </style>
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 
 <header class="top">
  <div class="wrap">
@@ -611,7 +620,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    <span>DEAF TRAVEL<br>MARTIN’S</span>
   </a>
   <ul class="menu" id="menu">
-   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/" aria-current="page">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../regulamin/" aria-current="page">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
+   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/" aria-current="page">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../regulamin/" aria-current="page">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
   </ul>
   <div class="dost" role="group" aria-label="Ustawienia czytelności">
    <button type="button" id="b-duzy" aria-pressed="false" title="Większy tekst">A+</button>
@@ -628,7 +637,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div>
    <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../">Strona główna</a><span aria-hidden="true">›</span><b>Regulamin</b></nav>
    <h1>Regulamin</h1>
-   <p class="lead">Regulamin imprez turystycznych organizowanych przez DEAF TRAVEL MARTIN’S - Marcin Hołownia, organizatora turystyki wpisanego do rejestru pod numerem 3021.</p>
+   <p class="lead">Regulamin imprez turystycznych organizowanych przez DEAF TRAVEL MARTIN’S - Marcin Hołownia, organizatora turystyki wpisanego do rejestru pod numerem 3021.</p>
    
   </div>
   
@@ -636,361 +645,361 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 </section>
 <section>
  <div class="wrap tekst prawne" style="max-width:52rem">
-  <nav class="spis-r" aria-label="Spis rozdziałów"><b>Spis rozdziałów</b><ol><li><a href="#r1">I. Postanowienia ogólne oraz informacje o organizatorze turystyki</a></li><li><a href="#r2">II. Informacje przed zawarciem umowy</a></li><li><a href="#r3">III. Zawarcie umowy</a></li><li><a href="#r4">IV. Cena imprezy turystycznej</a></li><li><a href="#r5">V. Warunki płatności</a></li><li><a href="#r6">VI. Zmiana warunków umowy oraz rozwiązanie umowy przez organizatora</a></li><li><a href="#r7">VII. Odstąpienie od umowy przez podróżnego</a></li><li><a href="#r8">VIII. Przeniesienie uprawnień z umowy na inną osobę</a></li><li><a href="#r9">IX. Niezgodności w trakcie trwania imprezy oraz wewnętrzna procedura rozpatrywania skarg podróżnych</a></li><li><a href="#r10">X. Obowiązki organizatora</a></li><li><a href="#r11">XI. Przepisy paszportowe, wizowe, sanitarne oraz wymagania zdrowotne</a></li><li><a href="#r12">XII. Ubezpieczenia oraz gwarancja ubezpieczeniowa</a></li><li><a href="#r13">XIII. Ochrona danych osobowych</a></li><li><a href="#r14">XIV. Postanowienia końcowe</a></li></ol></nav>
-<h2 id="r1"><span class="nr-r">I.</span> Postanowienia ogólne oraz informacje o organizatorze turystyki</h2>
+  <nav class="spis-r" aria-label="Spis rozdziałów"><b>Spis rozdziałów</b><ol><li><a href="#r1">I. Postanowienia ogólne oraz informacje o organizatorze turystyki</a></li><li><a href="#r2">II. Informacje przed zawarciem umowy</a></li><li><a href="#r3">III. Zawarcie umowy</a></li><li><a href="#r4">IV. Cena imprezy turystycznej</a></li><li><a href="#r5">V. Warunki płatności</a></li><li><a href="#r6">VI. Zmiana warunków umowy oraz rozwiązanie umowy przez organizatora</a></li><li><a href="#r7">VII. Odstąpienie od umowy przez podróżnego</a></li><li><a href="#r8">VIII. Przeniesienie uprawnień z umowy na inną osobę</a></li><li><a href="#r9">IX. Niezgodności w trakcie trwania imprezy oraz wewnętrzna procedura rozpatrywania skarg podróżnych</a></li><li><a href="#r10">X. Obowiązki organizatora</a></li><li><a href="#r11">XI. Przepisy paszportowe, wizowe, sanitarne oraz wymagania zdrowotne</a></li><li><a href="#r12">XII. Ubezpieczenia oraz gwarancja ubezpieczeniowa</a></li><li><a href="#r13">XIII. Ochrona danych osobowych</a></li><li><a href="#r14">XIV. Postanowienia końcowe</a></li></ol></nav>
+<h2 id="r1"><span class="nr-r">I.</span> Postanowienia ogólne oraz informacje o organizatorze turystyki</h2>
 <ol>
-<li>Organizatorem imprez turystycznych - organizatorem turystyki (w rozumieniu Ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz.U. z 2017 r., poz. 2361, zwana dalej „Ustawą”)), o którym mowa w niniejszym Regulaminie jest Marcin Hołownia prowadzący działalność gospodarczą pod firmą DEAF TRAVEL MARTIN’S - Marcin Hołownia z siedzibą w Warszawie, Aleja Jana Pawła II 27, 00-867 Warszawa, NIP: 5451682375, REGON: 383013046, wpisany do Centralnej Ewidencji Organizatorów Turystyki i Przedsiębiorców Ułatwiających Nabywanie Powiązanych Usług Turystycznych pod numerem 3021, kontakt: biuro.deaftravelmartins@gmail.com, (zwany dalej „Organizatorem”).
+<li>Organizatorem imprez turystycznych - organizatorem turystyki (w rozumieniu Ustawy z dnia 24 listopada 2017 r. o imprezach turystycznych i powiązanych usługach turystycznych (Dz.U. z 2017 r., poz. 2361, zwana dalej „Ustawą”)), o którym mowa w niniejszym Regulaminie jest Marcin Hołownia prowadzący działalność gospodarczą pod firmą DEAF TRAVEL MARTIN’S - Marcin Hołownia z siedzibą w Warszawie, Aleja Jana Pawła II 27, 00-867 Warszawa, NIP: 5451682375, REGON: 383013046, wpisany do Centralnej Ewidencji Organizatorów Turystyki i Przedsiębiorców Ułatwiających Nabywanie Powiązanych Usług Turystycznych pod numerem 3021, kontakt: biuro.deaftravelmartins@gmail.com, (zwany dalej „Organizatorem”).
 </li>
 <li>Organizator oświadcza, że:
 <ul>
-<li>posiada wymagane Ustawą zabezpieczenie finansowe ustanowione na wypadek niewypłacalności w postaci gwarancji ubezpieczeniowej udzielonej przez Compensa TU S.A Vienna Insurance Group z siedzibą w Warszawie, Aleje Jerozolimskie 162, 02-342 Warszawa, dla której Sąd Rejonowy dla m.st. Warszawy w Warszawie XII Wydział Gospodarczy Krajowego Rejestru Sądowego prowadzi akta rejestrowe pod numerem KRS 0000006691, NIP 5260214686, REGON 00621695900000, kontakt: tel. +48 22 469 69 69, mail: kontakt@wiener.pl;</li>
-<li>dokonuje terminowo i w należnej wysokości wpłat do Turystycznego Funduszu Gwarancyjnego i Turystycznego Funduszu Pomocowego.</li>
+<li>posiada wymagane Ustawą zabezpieczenie finansowe ustanowione na wypadek niewypłacalności w postaci gwarancji ubezpieczeniowej udzielonej przez Compensa TU S.A Vienna Insurance Group z siedzibą w Warszawie, Aleje Jerozolimskie 162, 02-342 Warszawa, dla której Sąd Rejonowy dla m.st. Warszawy w Warszawie XII Wydział Gospodarczy Krajowego Rejestru Sądowego prowadzi akta rejestrowe pod numerem KRS 0000006691, NIP 5260214686, REGON 00621695900000, kontakt: tel. +48 22 469 69 69, mail: kontakt@wiener.pl;</li>
+<li>dokonuje terminowo i w należnej wysokości wpłat do Turystycznego Funduszu Gwarancyjnego i Turystycznego Funduszu Pomocowego.</li>
 </ul>
 </li>
 <li>Niniejszy „Regulamin”, jak również „Program Imprezy Turystycznej”, „Dane osobowe uczestników”, „Ogólne Warunki Ubezpieczenia”, „Ogólne Warunki Ubezpieczenia Kosztów Rezygnacji”, „Ogólne Warunki Ubezpieczenia -Wariant Ergo”, „Gwarancja Ubezpieczeniowa”, „Standardowy Formularz Informacyjny” stanowią integralne części Umowy.
 </li>
-<li>Zawierając Umowę Podróżny oświadcza, że zapoznał się w całości z w/w dokumentami, ich zapisy są dla niego jasne i zrozumiałe, a także że akceptuje je w całości (w imieniu własnym i pozostałych Uczestników wskazanych w treści Umowy).
+<li>Zawierając Umowę Podróżny oświadcza, że zapoznał się w całości z w/w dokumentami, ich zapisy są dla niego jasne i zrozumiałe, a także że akceptuje je w całości (w imieniu własnym i pozostałych Uczestników wskazanych w treści Umowy).
 </li>
-<li>Niniejszy Regulamin dotyczy wszystkich imprez turystycznych organizowanych przez Organizatora, w tym w szczególności zamieszczonych na stronie internetowej Organizatora oraz profilu Facebook, Instagram oraz LinkedIn Organizatora.
+<li>Niniejszy Regulamin dotyczy wszystkich imprez turystycznych organizowanych przez Organizatora, w tym w szczególności zamieszczonych na stronie internetowej Organizatora oraz profilu Facebook, Instagram oraz LinkedIn Organizatora.
 </li>
-<li>Aktualne opisy imprez turystycznych zamieszczone na stronie internetowej oraz profilu Facebook, Instagram, LinkedIn Organizatora, nie stanowią oferty w rozumieniu art. 66 § 1 k.c.. lecz są zaproszeniem do zawarcia umowy. Dane zawarte w opisie imprez turystycznych oferowanych przez Organizatora maja charakter informacyjny i mogą ulec zmianie przed zawarciem umowy z zachowaniem określonego w art. 40 ust. 3 Ustawy wymogu poinformowania Podróżnego o zmianie.
+<li>Aktualne opisy imprez turystycznych zamieszczone na stronie internetowej oraz profilu Facebook, Instagram, LinkedIn Organizatora, nie stanowią oferty w rozumieniu art. 66 § 1 k.c.. lecz są zaproszeniem do zawarcia umowy. Dane zawarte w opisie imprez turystycznych oferowanych przez Organizatora maja charakter informacyjny i mogą ulec zmianie przed zawarciem umowy z zachowaniem określonego w art. 40 ust. 3 Ustawy wymogu poinformowania Podróżnego o zmianie.
 </li>
-<li>Pojęcia: „impreza turystyczna”, zwana dalej „Imprezą”, „umowa o udział w imprezie turystycznej”, zwana dalej „Umową”, „Podróżny”, „Organizator”, „nieuniknione i nadzwyczajne okoliczności” oraz „trwały nośnik”; są używane w niniejszym Regulaminie, w znaczeniu nadanym im przez przepisy Ustawy.
+<li>Pojęcia: „impreza turystyczna”, zwana dalej „Imprezą”, „umowa o udział w imprezie turystycznej”, zwana dalej „Umową”, „Podróżny”, „Organizator”, „nieuniknione i nadzwyczajne okoliczności” oraz „trwały nośnik”; są używane w niniejszym Regulaminie, w znaczeniu nadanym im przez przepisy Ustawy.
 </li>
 </ol>
-<p><b>Organizator zobowiązuje się do zorganizowania imprezy turystycznej wskazanej w Umowie na podanych poniżej warunkach:</b></p>
+<p><b>Organizator zobowiązuje się do zorganizowania imprezy turystycznej wskazanej w Umowie na podanych poniżej warunkach:</b></p>
 <h2 id="r2"><span class="nr-r">II.</span> Informacje przed zawarciem umowy</h2>
 <ol>
-<li>Umowę o udział w imprezie turystycznej (zwaną dalej „Umową”) z Organizatorem może zawrzeć osoba posiadająca pełną zdolność do czynności prawnych, zwana dalej „Podróżnym” lub „Zgłaszającym”.
+<li>Umowę o udział w imprezie turystycznej (zwaną dalej „Umową”) z Organizatorem może zawrzeć osoba posiadająca pełną zdolność do czynności prawnych, zwana dalej „Podróżnym” lub „Zgłaszającym”.
 </li>
-<li>Podróżny zawiera umowę z Organizatorem w imieniu własnym na swoją rzecz oraz na rzecz innych, wskazanych przez siebie osób uprawnionych do odbycia podróży, zwanych dalej „Uczestnikami”. Zawierając umowę w imieniu i na rzecz Uczestników, Podróżny oświadcza, że został do tego przez Uczestników upoważniony. Obowiązki i prawa Podróżnego określone w niniejszym Regulaminie odnoszą się także odpowiednio do Uczestników (niezależnie od innych praw i obowiązków przysługujących wyłącznie Podróżnemu). Podróżny odpowiada wobec Organizatora za wykonanie umowy przez wszystkich wskazanych w niej Uczestników. Podróżny odpowiada także wobec Organizatora za niewykonanie obowiązków informacyjnych.
+<li>Podróżny zawiera umowę z Organizatorem w imieniu własnym na swoją rzecz oraz na rzecz innych, wskazanych przez siebie osób uprawnionych do odbycia podróży, zwanych dalej „Uczestnikami”. Zawierając umowę w imieniu i na rzecz Uczestników, Podróżny oświadcza, że został do tego przez Uczestników upoważniony. Obowiązki i prawa Podróżnego określone w niniejszym Regulaminie odnoszą się także odpowiednio do Uczestników (niezależnie od innych praw i obowiązków przysługujących wyłącznie Podróżnemu). Podróżny odpowiada wobec Organizatora za wykonanie umowy przez wszystkich wskazanych w niej Uczestników. Podróżny odpowiada także wobec Organizatora za niewykonanie obowiązków informacyjnych.
 </li>
-<li>Podróżny przyjmuje na siebie odpowiedzialność za zapłatę całej ceny Imprezy za wszystkie osoby wymienione w Umowie. Jest także odpowiedzialny za przekazywanie pozostałym osobom otrzymanych od Organizatora informacji i oświadczeń dotyczących Imprezy, a także za przekazywanie Organizatorowi w imieniu tych osób informacji i oświadczeń związanych z Imprezą.
+<li>Podróżny przyjmuje na siebie odpowiedzialność za zapłatę całej ceny Imprezy za wszystkie osoby wymienione w Umowie. Jest także odpowiedzialny za przekazywanie pozostałym osobom otrzymanych od Organizatora informacji i oświadczeń dotyczących Imprezy, a także za przekazywanie Organizatorowi w imieniu tych osób informacji i oświadczeń związanych z Imprezą.
 </li>
-<li>W przypadku zawierania Umowy na rzecz Uczestników, Podróżny jest zobowiązany do przekazania Uczestnikom wszystkich informacji przekazanych mu przez Organizatora, w tym w szczególności informacji o ubezpieczeniach zawieranych przez Podróżnego na rzecz innych Uczestników oraz o ochronie danych osobowych. Uczestnik, na rzecz którego Podróżny zawarł Umowę, nie może powoływać się na nieznajomość warunków Umowy, o ile warunki te zostały przez Organizatora przedstawione Podróżnemu i przez niego przyjęte.
+<li>W przypadku zawierania Umowy na rzecz Uczestników, Podróżny jest zobowiązany do przekazania Uczestnikom wszystkich informacji przekazanych mu przez Organizatora, w tym w szczególności informacji o ubezpieczeniach zawieranych przez Podróżnego na rzecz innych Uczestników oraz o ochronie danych osobowych. Uczestnik, na rzecz którego Podróżny zawarł Umowę, nie może powoływać się na nieznajomość warunków Umowy, o ile warunki te zostały przez Organizatora przedstawione Podróżnemu i przez niego przyjęte.
 </li>
-<li>Wszelka korespondencja i wymiana informacji pomiędzy Uczestnikami a Organizatorem odbywa się za pośrednictwem Podróżnego na wskazany przez niego w Umowie adres i dane kontaktowe. Przyjmuje się, że wysłanie przez Organizatora pisma lub informacji na adres wskazany przez Podróżnego jest równoznaczne z doręczeniem pisma (przekazaniem informacji). Za nieprzekazanie informacji Uczestnikom przez Podróżnego Organizator nie ponosi odpowiedzialności. Postanowienia niniejszego punktu stosuje się odpowiednio do umów ubezpieczenia i informacji o ochronie danych osobowych.
+<li>Wszelka korespondencja i wymiana informacji pomiędzy Uczestnikami a Organizatorem odbywa się za pośrednictwem Podróżnego na wskazany przez niego w Umowie adres i dane kontaktowe. Przyjmuje się, że wysłanie przez Organizatora pisma lub informacji na adres wskazany przez Podróżnego jest równoznaczne z doręczeniem pisma (przekazaniem informacji). Za nieprzekazanie informacji Uczestnikom przez Podróżnego Organizator nie ponosi odpowiedzialności. Postanowienia niniejszego punktu stosuje się odpowiednio do umów ubezpieczenia i informacji o ochronie danych osobowych.
 </li>
-<li>Podróżny zobowiązany jest do podania Organizatorowi poprawnych danych osobowych, w tym dokładnych danych zgodnych z dokumentami podróżnymi (paszport, dowód osobisty, wiza). Organizator nie ponosi odpowiedzialności za konsekwencje wynikające z błędnie podanych danych, w tym ewentualnie dodatkowych opłat za zmianę biletu lotniczego lub innych usług turystycznych. W przypadku stwierdzenia błędnych danych koszty ich korekty ponosi wyłącznie Podróżny, a wysokość opłat zależy od decyzji przewoźnika lub dostawcy usług.
+<li>Podróżny zobowiązany jest do podania Organizatorowi poprawnych danych osobowych, w tym dokładnych danych zgodnych z dokumentami podróżnymi (paszport, dowód osobisty, wiza). Organizator nie ponosi odpowiedzialności za konsekwencje wynikające z błędnie podanych danych, w tym ewentualnie dodatkowych opłat za zmianę biletu lotniczego lub innych usług turystycznych. W przypadku stwierdzenia błędnych danych koszty ich korekty ponosi wyłącznie Podróżny, a wysokość opłat zależy od decyzji przewoźnika lub dostawcy usług.
 </li>
-<li>W przypadku wyjazdu na imprezę turystyczną osób małoletnich lub nieposiadających pełnej zdolności do czynności prawnych, bez rodzica lub opiekuna prawnego, przy rezerwacji wymagana jest pisemna zgoda rodziców lub prawnych opiekunów z podpisami rodziców lub opiekunów prawnych poświadczonymi notarialnie. Organizator może odmówić zawarcia umowy, gdy Uczestnikiem ma być osoba małoletnia podróżująca bez opieki osoby dorosłej. Za szkody wyrządzone podczas Imprezy przez osoby małoletnie lub nieposiadające pełnej zdolności do czynności prawnych odpowiadają rodzice lub opiekunowie prawni, niezależnie od tego, czy podróżują wraz z nimi.
+<li>W przypadku wyjazdu na imprezę turystyczną osób małoletnich lub nieposiadających pełnej zdolności do czynności prawnych, bez rodzica lub opiekuna prawnego, przy rezerwacji wymagana jest pisemna zgoda rodziców lub prawnych opiekunów z podpisami rodziców lub opiekunów prawnych poświadczonymi notarialnie. Organizator może odmówić zawarcia umowy, gdy Uczestnikiem ma być osoba małoletnia podróżująca bez opieki osoby dorosłej. Za szkody wyrządzone podczas Imprezy przez osoby małoletnie lub nieposiadające pełnej zdolności do czynności prawnych odpowiadają rodzice lub opiekunowie prawni, niezależnie od tego, czy podróżują wraz z nimi.
 </li>
-<li>W przypadku wyjazdu na imprezę osób o ograniczonej sprawności ruchowej przy rezerwacji wymagane jest sprawdzenie dostępności, bądź możliwości dostosowania usług do potrzeb Uczestnika. Informacje takie Organizator sprawdzi na wniosek Podróżnego złożony na trwałym nośniku, a w przypadku ich potwierdzenia stosowne ustalenia zostaną zawarte w Umowie. Organizator może odmówić zawarcia umowy w przypadku niemożliwości spełnienia specjalnych wymagań Uczestnika.
+<li>W przypadku wyjazdu na imprezę osób o ograniczonej sprawności ruchowej przy rezerwacji wymagane jest sprawdzenie dostępności, bądź możliwości dostosowania usług do potrzeb Uczestnika. Informacje takie Organizator sprawdzi na wniosek Podróżnego złożony na trwałym nośniku, a w przypadku ich potwierdzenia stosowne ustalenia zostaną zawarte w Umowie. Organizator może odmówić zawarcia umowy w przypadku niemożliwości spełnienia specjalnych wymagań Uczestnika.
 </li>
-<li>W sprawach związanych z Imprezą Podróżny może kontaktować się bezpośrednio z Organizatorem.
+<li>W sprawach związanych z Imprezą Podróżny może kontaktować się bezpośrednio z Organizatorem.
 </li>
 <li>Przed zawarciem Umowy Organizator udziela Podróżnemu:
 <ol type="a">
-<li>standardowych informacji za pośrednictwem odpowiedniego standardowego formularza informacyjnego, zwanego dalej „formularzem SFI”, stanowiącego załącznik 1 lub 2 do Ustawy,</li>
-<li>informacji określonych zgodnie z art. 40 ust. 1 oraz ust. 4 Ustawy, w szczególności informacji, o której mowa w art. 40 ust. 1 pkt 3 Ustawy (cena, opłaty i koszty dodatkowe) a także o ewentualnych zmianach tych informacji oraz za pomocą standardowego formularza informacyjnego, zwanych dalej „Informacjami o Imprezie”.</li>
+<li>standardowych informacji za pośrednictwem odpowiedniego standardowego formularza informacyjnego, zwanego dalej „formularzem SFI”, stanowiącego załącznik 1 lub 2 do Ustawy,</li>
+<li>informacji określonych zgodnie z art. 40 ust. 1 oraz ust. 4 Ustawy, w szczególności informacji, o której mowa w art. 40 ust. 1 pkt 3 Ustawy (cena, opłaty i koszty dodatkowe) a także o ewentualnych zmianach tych informacji oraz za pomocą standardowego formularza informacyjnego, zwanych dalej „Informacjami o Imprezie”.</li>
 </ol>
 </li>
-<li>Do momentu zawarcia Umowy Organizator może zmienić informacje przekazane Podróżnemu zgodnie z art. 40 ust. 1 Ustawy informując go w sposób jasny, zrozumiały i widoczny o każdej zmianie informacji.
+<li>Do momentu zawarcia Umowy Organizator może zmienić informacje przekazane Podróżnemu zgodnie z art. 40 ust. 1 Ustawy informując go w sposób jasny, zrozumiały i widoczny o każdej zmianie informacji.
 </li>
-<li>Podróżny oświadcza, że przed zawarciem Umowy Organizator przekazał mu w sposób jasny, zrozumiały i widoczny oraz czytelny informacje, o których mowa w ust. 10 powyżej, jak również odpowiedni formularz SFI, które są dla niego jasne i zrozumiałe.
+<li>Podróżny oświadcza, że przed zawarciem Umowy Organizator przekazał mu w sposób jasny, zrozumiały i widoczny oraz czytelny informacje, o których mowa w ust. 10 powyżej, jak również odpowiedni formularz SFI, które są dla niego jasne i zrozumiałe.
 </li>
 </ol>
 <h2 id="r3"><span class="nr-r">III.</span> Zawarcie umowy</h2>
 <ol>
-<li>Umowa może być zawarta: a. online za pośrednictwem strony internetowej Organizatora b. telefonicznie za pośrednictwem numeru kontaktowego Organizatora; lub c. osobiście przy fizycznej obecności Podróżnego.
+<li>Umowa może być zawarta: a. online za pośrednictwem strony internetowej Organizatora b. telefonicznie za pośrednictwem numeru kontaktowego Organizatora; lub c. osobiście przy fizycznej obecności Podróżnego.
 </li>
-<li>W celu zawarcia umowy, Podróżny dokonuje rezerwacji u Organizatora osobiście, telefonicznie, lub online zobowiązując się do: a) podpisania umowy, b) dokonania pełnej wpłaty za zarezerwowane świadczenia za wszystkich Uczestników wymienionych w Umowie c) wskazania właściwych, zgodnych z dokumentami tożsamości danych adresowych Podróżnego oraz danych osobowych wszystkich Uczestników.
+<li>W celu zawarcia umowy, Podróżny dokonuje rezerwacji u Organizatora osobiście, telefonicznie, lub online zobowiązując się do: a) podpisania umowy, b) dokonania pełnej wpłaty za zarezerwowane świadczenia za wszystkich Uczestników wymienionych w Umowie c) wskazania właściwych, zgodnych z dokumentami tożsamości danych adresowych Podróżnego oraz danych osobowych wszystkich Uczestników.
 </li>
-<li>Rezerwacja możliwości udziału w Imprezie jest traktowana wyłącznie jako skierowana do Organizatora propozycja zawarcia Umowy.
+<li>Rezerwacja możliwości udziału w Imprezie jest traktowana wyłącznie jako skierowana do Organizatora propozycja zawarcia Umowy.
 </li>
-<li>Rezerwację Imprezy Organizator potwierdzi Podróżnemu w ciągu 48 godzin od chwili złożenia rezerwacji, a w przypadku rezerwacji złożonej w soboty, niedziele i święta - w ciągu 72 godzin. W tym celu, Organizator przesyła na adres e-mail Podróżnego potwierdzenie przyjęcia rezerwacji, w którym wskazane są wszystkie zarezerwowane świadczenia oraz istotne dane imprezy. Niezwłocznie po jego otrzymaniu Podróżny zobowiązany jest sprawdzić poprawność zawartych w nim danych oraz zgodność ze złożonym zamówieniem, a w przypadku stwierdzenia niezgodności natychmiast poinformować Organizatora.
+<li>Rezerwację Imprezy Organizator potwierdzi Podróżnemu w ciągu 48 godzin od chwili złożenia rezerwacji, a w przypadku rezerwacji złożonej w soboty, niedziele i święta - w ciągu 72 godzin. W tym celu, Organizator przesyła na adres e-mail Podróżnego potwierdzenie przyjęcia rezerwacji, w którym wskazane są wszystkie zarezerwowane świadczenia oraz istotne dane imprezy. Niezwłocznie po jego otrzymaniu Podróżny zobowiązany jest sprawdzić poprawność zawartych w nim danych oraz zgodność ze złożonym zamówieniem, a w przypadku stwierdzenia niezgodności natychmiast poinformować Organizatora.
 </li>
-<li>Po potwierdzeniu rezerwacji przez Organizatora: 1) Jeśli rezerwacja zostaje dokonana na więcej niż 30 dni przed rozpoczęciem Imprezy, Podróżny zobowiązany jest do dokonania przedpłaty w wysokości 30% ceny imprezy w terminie wskazanym w Umowie; 2) Jeśli rezerwacja zostaje dokonana na 30 dni lub mniej przed rozpoczęciem Imprezy, Podróżny zobowiązany jest do wpłaty całej ceny imprezy w terminie wskazanym w Umowie.
+<li>Po potwierdzeniu rezerwacji przez Organizatora: 1) Jeśli rezerwacja zostaje dokonana na więcej niż 30 dni przed rozpoczęciem Imprezy, Podróżny zobowiązany jest do dokonania przedpłaty w wysokości 30% ceny imprezy w terminie wskazanym w Umowie; 2) Jeśli rezerwacja zostaje dokonana na 30 dni lub mniej przed rozpoczęciem Imprezy, Podróżny zobowiązany jest do wpłaty całej ceny imprezy w terminie wskazanym w Umowie.
 </li>
-<li>Do zawarcia umowy dochodzi w chwili dokonania odpowiednio przedpłaty (w przypadku rezerwacji zgłoszonej na więcej niż 30 dni przed rozpoczęciem Imprezy) lub wpłaty całości ceny (w przypadku rezerwacji zgłoszonej na 30 dni lub mniej przed rozpoczęciem Imprezy).
+<li>Do zawarcia umowy dochodzi w chwili dokonania odpowiednio przedpłaty (w przypadku rezerwacji zgłoszonej na więcej niż 30 dni przed rozpoczęciem Imprezy) lub wpłaty całości ceny (w przypadku rezerwacji zgłoszonej na 30 dni lub mniej przed rozpoczęciem Imprezy).
 </li>
-<li>Podróżny przez dokonanie wpłaty (całkowitej lub częściowej) akceptuje umowę i nie musi w inny sposób wyrażać zgody na jej zawarcie.
+<li>Podróżny przez dokonanie wpłaty (całkowitej lub częściowej) akceptuje umowę i nie musi w inny sposób wyrażać zgody na jej zawarcie.
 </li>
-<li>W przypadku zawierania Umowy za pośrednictwem strony internetowej Organizatora Podróżny potwierdza, iż przed dokonaniem rezerwacji udzielone mu zostały wymagane Ustawą informacje za pośrednictwem formularza SFI, a przed zawarciem Umowy również Informacje o Imprezie. W przypadku zawierania Umowy w siedzibie Organizatora przy fizycznej obecności Podróżnego, udzielenie Podróżnemu informacji za pośrednictwem formularza SFI oraz Informacji o Imprezie, a także potwierdzenie, o którym mowa w zdaniu poprzedzającym, następuje na trwałym nośniku. W przypadku zawierania Umowy przez telefon Podróżnemu udziela się Informacji o Imprezie oraz informacji zawartych w formularzu SFI stanowiącym załącznik nr 2 do Ustawy, a także potwierdza się treść proponowanej Umowy utrwaloną na papierze lub innym trwałym nośniku.
+<li>W przypadku zawierania Umowy za pośrednictwem strony internetowej Organizatora Podróżny potwierdza, iż przed dokonaniem rezerwacji udzielone mu zostały wymagane Ustawą informacje za pośrednictwem formularza SFI, a przed zawarciem Umowy również Informacje o Imprezie. W przypadku zawierania Umowy w siedzibie Organizatora przy fizycznej obecności Podróżnego, udzielenie Podróżnemu informacji za pośrednictwem formularza SFI oraz Informacji o Imprezie, a także potwierdzenie, o którym mowa w zdaniu poprzedzającym, następuje na trwałym nośniku. W przypadku zawierania Umowy przez telefon Podróżnemu udziela się Informacji o Imprezie oraz informacji zawartych w formularzu SFI stanowiącym załącznik nr 2 do Ustawy, a także potwierdza się treść proponowanej Umowy utrwaloną na papierze lub innym trwałym nośniku.
 </li>
-<li>W chwili zawarcia Umowy lub niezwłocznie po jej zawarciu Organizator udostępnia Podróżnemu na trwałym nośniku kopię tej Umowy lub potwierdzenie jej zawarcia.
+<li>W chwili zawarcia Umowy lub niezwłocznie po jej zawarciu Organizator udostępnia Podróżnemu na trwałym nośniku kopię tej Umowy lub potwierdzenie jej zawarcia.
 </li>
-<li>Podróżny jest uprawniony do żądania kopii Umowy w postaci papierowej, jeżeli została zawarta w jednoczesnej fizycznej obecności stron.
+<li>Podróżny jest uprawniony do żądania kopii Umowy w postaci papierowej, jeżeli została zawarta w jednoczesnej fizycznej obecności stron.
 </li>
-<li>Oświadczenie Podróżnego o zawarciu Umowy jest skuteczne, jeżeli zostało utrwalone na papierze lub innym trwałym nośniku po otrzymaniu potwierdzenia od Organizatora.
+<li>Oświadczenie Podróżnego o zawarciu Umowy jest skuteczne, jeżeli zostało utrwalone na papierze lub innym trwałym nośniku po otrzymaniu potwierdzenia od Organizatora.
 </li>
-<li>Umowa lub potwierdzenie jej zawarcia zawiera udzielone Podróżnemu przed zawarciem Umowy Informacje o Imprezie, a także pełną treść uzgodnień między stronami Umowy oraz dane i informacje określone w art. 42 ust. 4 Ustawy.
+<li>Umowa lub potwierdzenie jej zawarcia zawiera udzielone Podróżnemu przed zawarciem Umowy Informacje o Imprezie, a także pełną treść uzgodnień między stronami Umowy oraz dane i informacje określone w art. 42 ust. 4 Ustawy.
 </li>
-<li>Podróżny oświadcza, że dane osobowe podane przy zawarciu Umowy są zgodne z ważnymi dokumentami podróżnymi (paszport, dowód osobisty, wiza). W przypadku zmiany danych, o których mowa Podróżny zobowiązany jest do niezwłocznego poinformowania Organizatora i poniesienia ewentualnej opłaty dodatkowej związanej ze zmianą danych osobowych.
+<li>Podróżny oświadcza, że dane osobowe podane przy zawarciu Umowy są zgodne z ważnymi dokumentami podróżnymi (paszport, dowód osobisty, wiza). W przypadku zmiany danych, o których mowa Podróżny zobowiązany jest do niezwłocznego poinformowania Organizatora i poniesienia ewentualnej opłaty dodatkowej związanej ze zmianą danych osobowych.
 </li>
 </ol>
 <h2 id="r4"><span class="nr-r">IV.</span> Cena imprezy turystycznej</h2>
 <ol>
-<li>Cena Imprezy obejmuje świadczenia zawarte w Umowie. Wszystkie ceny Imprez są cenami umownymi i zawierają podatek od towarów i usług.
+<li>Cena Imprezy obejmuje świadczenia zawarte w Umowie. Wszystkie ceny Imprez są cenami umownymi i zawierają podatek od towarów i usług.
 </li>
-<li>Podróżny we własnym zakresie ponosi koszty uzyskania wiz, paszportów, szczepień ochronnych, dodatkowych ubezpieczeń a odpowiedzialność za ich uzyskanie spoczywa na Podróżnym. Podróżny ponosi we własnym zakresie koszt dodatkowych atrakcji hotelowych, dodatkowych opłat wjazdowych, wyjazdowych i innych kosztów nie uwzględnionych w Umowie.
+<li>Podróżny we własnym zakresie ponosi koszty uzyskania wiz, paszportów, szczepień ochronnych, dodatkowych ubezpieczeń a odpowiedzialność za ich uzyskanie spoczywa na Podróżnym. Podróżny ponosi we własnym zakresie koszt dodatkowych atrakcji hotelowych, dodatkowych opłat wjazdowych, wyjazdowych i innych kosztów nie uwzględnionych w Umowie.
 </li>
-<li>Cena Imprezy oraz świadczeń dodatkowych podanych w ofercie Organizatora, ustalone są na podstawie obowiązujących cen, opłat, taryf, podatków, kursów sprzedaży walut NBP z dnia poprzedzającego wystawienie dokumentu.
+<li>Cena Imprezy oraz świadczeń dodatkowych podanych w ofercie Organizatora, ustalone są na podstawie obowiązujących cen, opłat, taryf, podatków, kursów sprzedaży walut NBP z dnia poprzedzającego wystawienie dokumentu.
 </li>
-<li>Szczegółowe informacje o świadczeniach zawartych w cenie imprezy podane są w Umowie.
+<li>Szczegółowe informacje o świadczeniach zawartych w cenie imprezy podane są w Umowie.
 </li>
 </ol>
 <h2 id="r5"><span class="nr-r">V.</span> Warunki płatności</h2>
 <ol>
-<li>Płatności umówionej ceny za Imprezę należy dokonać na wskazany przez Organizatora rachunek bankowy określony w zawartej z Podróżnym Umowie, za pomocą linku płatniczego wskazanego przez Organizatora lub gotówką bezpośrednio u Organizatora.
+<li>Płatności umówionej ceny za Imprezę należy dokonać na wskazany przez Organizatora rachunek bankowy określony w zawartej z Podróżnym Umowie, za pomocą linku płatniczego wskazanego przez Organizatora lub gotówką bezpośrednio u Organizatora.
 </li>
-<li>W przypadku rezerwacji Imprezy Podróżny jest zobowiązany do dokonania przedpłaty w wysokości i w terminie wskazanym w treści Umowy.
+<li>W przypadku rezerwacji Imprezy Podróżny jest zobowiązany do dokonania przedpłaty w wysokości i w terminie wskazanym w treści Umowy.
 </li>
-<li>Pozostałą należność za Imprezę, obniżoną o dokonaną przedpłatę, należy wpłacić na rachunek bankowy Organizatora wskazany w Umowie, najpóźniej na 30 dni przed datą rozpoczęcia Imprezy.
+<li>Pozostałą należność za Imprezę, obniżoną o dokonaną przedpłatę, należy wpłacić na rachunek bankowy Organizatora wskazany w Umowie, najpóźniej na 30 dni przed datą rozpoczęcia Imprezy.
 </li>
-<li>W przypadku, gdy płatność pozostałej ceny Imprezy została ustalona w umowie w ratach, płatność poszczególnych rat odbywa się w wysokości oraz terminie wskazanym w Umowie. Płatność w ratach wymaga zgody Organizatora. Organizator zastrzega sobie prawo do ustalenia liczby rat oraz ich wysokości.
+<li>W przypadku, gdy płatność pozostałej ceny Imprezy została ustalona w umowie w ratach, płatność poszczególnych rat odbywa się w wysokości oraz terminie wskazanym w Umowie. Płatność w ratach wymaga zgody Organizatora. Organizator zastrzega sobie prawo do ustalenia liczby rat oraz ich wysokości.
 </li>
-<li>Jeżeli zawarcie umowy następuje na 30 lub mniej niż 30 dni przed rozpoczęciem Imprezy, Podróżny zobowiązany jest do zapłaty jednorazowo całej ceny w dniu podpisania Umowy.
+<li>Jeżeli zawarcie umowy następuje na 30 lub mniej niż 30 dni przed rozpoczęciem Imprezy, Podróżny zobowiązany jest do zapłaty jednorazowo całej ceny w dniu podpisania Umowy.
 </li>
-<li>Za dzień zapłaty ceny uznaje się dzień uznania środków na rachunku bankowym Organizatora.
+<li>Za dzień zapłaty ceny uznaje się dzień uznania środków na rachunku bankowym Organizatora.
 </li>
-<li>Organizator zastrzega sobie prawo rozwiązania umowy z Podróżnym, którego wpłaty nie zostaną przekazane w ustalonych terminach.
+<li>Organizator zastrzega sobie prawo rozwiązania umowy z Podróżnym, którego wpłaty nie zostaną przekazane w ustalonych terminach.
 </li>
-<li>Jeżeli Podróżny zdecydował się na wykupienie dodatkowych atrakcji określonych w Programie Imprezy Turystycznej przygotowanym dla danej Imprezy (np. wycieczki fakultatywne, bilety wstępu, wynajem autokaru, przewodnik), które są dodatkowo płatne i nie zawierają się w cenie podstawowej Imprezy, ich wysokość określana jest oddzielnie w Umowie jako „Koszty dodatkowe”. Atrakcje uwzględnione w „Kosztach dodatkowych” są rezerwowane przez Organizatora przed rozpoczęciem Imprezy i zapewniają Podróżnemu/Uczestnikowi gwarancję ich dostępności. Płatności za wykupione atrakcje, w kwocie wskazanej w Umowie, należy dokonać w terminie przewidzianym w Umowie dla dokonania przedpłaty, a w przypadku, gdy płatność odbywa się jednorazowo jako całość ceny, wraz z tą płatnością.
+<li>Jeżeli Podróżny zdecydował się na wykupienie dodatkowych atrakcji określonych w Programie Imprezy Turystycznej przygotowanym dla danej Imprezy (np. wycieczki fakultatywne, bilety wstępu, wynajem autokaru, przewodnik), które są dodatkowo płatne i nie zawierają się w cenie podstawowej Imprezy, ich wysokość określana jest oddzielnie w Umowie jako „Koszty dodatkowe”. Atrakcje uwzględnione w „Kosztach dodatkowych” są rezerwowane przez Organizatora przed rozpoczęciem Imprezy i zapewniają Podróżnemu/Uczestnikowi gwarancję ich dostępności. Płatności za wykupione atrakcje, w kwocie wskazanej w Umowie, należy dokonać w terminie przewidzianym w Umowie dla dokonania przedpłaty, a w przypadku, gdy płatność odbywa się jednorazowo jako całość ceny, wraz z tą płatnością.
 </li>
-<li>W trakcie trwania Imprezy mogą być oferowane również inne niezarezerwowane w Umowie dodatkowe atrakcje, dostępne na miejscu pobytu. Wówczas zarówno rezerwacja, jak i płatność za zamówione atrakcje odbywa się na miejscu, za pośrednictwem Organizatora. Dostępność atrakcji nieuwzględnionych w Umowie nie jest gwarantowana i zależna jest od aktualnej dostępności usługi u danego sprzedawcy/dostawcy na dzień dokonywania rezerwacji.
+<li>W trakcie trwania Imprezy mogą być oferowane również inne niezarezerwowane w Umowie dodatkowe atrakcje, dostępne na miejscu pobytu. Wówczas zarówno rezerwacja, jak i płatność za zamówione atrakcje odbywa się na miejscu, za pośrednictwem Organizatora. Dostępność atrakcji nieuwzględnionych w Umowie nie jest gwarantowana i zależna jest od aktualnej dostępności usługi u danego sprzedawcy/dostawcy na dzień dokonywania rezerwacji.
 </li>
-<li>Podróżny, dokonując rezerwacji Imprezy, zgłasza ewentualną potrzebę otrzymania faktury. Faktura zostaje wystawiona po zakończeniu imprezy turystycznej oraz wysłana na adres e-mail wskazany przez Podróżnego w terminie 7 dni od dnia zakończenia Imprezy.
+<li>Podróżny, dokonując rezerwacji Imprezy, zgłasza ewentualną potrzebę otrzymania faktury. Faktura zostaje wystawiona po zakończeniu imprezy turystycznej oraz wysłana na adres e-mail wskazany przez Podróżnego w terminie 7 dni od dnia zakończenia Imprezy.
 </li>
-<li>W przypadku braku zgłoszenia przez Podróżnego potrzeby otrzymania faktury, najpóźniej przy dokonaniu rezerwacji oraz wpływu środków na rachunek bankowy Organizatora wystawiany jest paragon fiskalny.
+<li>W przypadku braku zgłoszenia przez Podróżnego potrzeby otrzymania faktury, najpóźniej przy dokonaniu rezerwacji oraz wpływu środków na rachunek bankowy Organizatora wystawiany jest paragon fiskalny.
 </li>
-<li>W przypadku, gdy płatność za Imprezę odbywa się w częściach (przedpłata/płatność w ratach) przy każdej płatności wystawiany jest paragon fiskalny, natomiast faktura (jeśli żądanie wystawienia faktury zostało zgłoszone przy dokonywaniu rezerwacji) zostaje wystawiona po zakończeniu Imprezy oraz wysłana na adres e-mail wskazany przez Podróżnego w terminie 7 dni od dnia zakończenia Imprezy.
+<li>W przypadku, gdy płatność za Imprezę odbywa się w częściach (przedpłata/płatność w ratach) przy każdej płatności wystawiany jest paragon fiskalny, natomiast faktura (jeśli żądanie wystawienia faktury zostało zgłoszone przy dokonywaniu rezerwacji) zostaje wystawiona po zakończeniu Imprezy oraz wysłana na adres e-mail wskazany przez Podróżnego w terminie 7 dni od dnia zakończenia Imprezy.
 </li>
 </ol>
-<h2 id="r6"><span class="nr-r">VI.</span> Zmiana warunków umowy oraz rozwiązanie umowy przez organizatora</h2>
+<h2 id="r6"><span class="nr-r">VI.</span> Zmiana warunków umowy oraz rozwiązanie umowy przez organizatora</h2>
 <ol>
-<li>Organizator zastrzega, że po zawarciu umowy może jednostronnie podwyższyć cenę Imprezy, o ile podwyższenie ceny jest wyłącznie bezpośrednim skutkiem zmiany: a. ceny przewozów pasażerskich wynikających ze zmiany kosztów paliwa lub innych źródeł zasilania, b. wysokości podatków lub opłat od usług turystycznych objętych umową, nałożonych przez podmioty, które nie biorą bezpośredniego udziału w realizacji imprezy turystycznej, w tym podatków turystycznych, opłat lotniskowych lub opłaty za wejście na pokład i zejście na ląd w portach oraz na lotniskach, c. kursów walut mających znaczenie dla danej imprezy turystycznej.
+<li>Organizator zastrzega, że po zawarciu umowy może jednostronnie podwyższyć cenę Imprezy, o ile podwyższenie ceny jest wyłącznie bezpośrednim skutkiem zmiany: a. ceny przewozów pasażerskich wynikających ze zmiany kosztów paliwa lub innych źródeł zasilania, b. wysokości podatków lub opłat od usług turystycznych objętych umową, nałożonych przez podmioty, które nie biorą bezpośredniego udziału w realizacji imprezy turystycznej, w tym podatków turystycznych, opłat lotniskowych lub opłaty za wejście na pokład i zejście na ląd w portach oraz na lotniskach, c. kursów walut mających znaczenie dla danej imprezy turystycznej.
 </li>
-<li>Cena nie może zostać podwyższona w okresie 20 dni przed datą rozpoczęcia imprezy turystycznej. Organizator powiadomi Podróżnego na trwałym nośniku w sposób jasny i zrozumiały o zmianie ceny oraz uzasadni podwyżkę i wskaże szczegółowy sposób jej obliczenia. Kalkulacja zmiany ceny odbywa się w oparciu o porównanie poziomu kosztów wskazanych w ust. 1 powyżej z chwili zawarcia umowy z poziomem tychże kosztów obowiązującym w momencie wprowadzenia zmiany ceny, stanowiącym różnicę pomiędzy tymi wartościami.
+<li>Cena nie może zostać podwyższona w okresie 20 dni przed datą rozpoczęcia imprezy turystycznej. Organizator powiadomi Podróżnego na trwałym nośniku w sposób jasny i zrozumiały o zmianie ceny oraz uzasadni podwyżkę i wskaże szczegółowy sposób jej obliczenia. Kalkulacja zmiany ceny odbywa się w oparciu o porównanie poziomu kosztów wskazanych w ust. 1 powyżej z chwili zawarcia umowy z poziomem tychże kosztów obowiązującym w momencie wprowadzenia zmiany ceny, stanowiącym różnicę pomiędzy tymi wartościami.
 </li>
-<li>Podróżny ma prawo do obniżki ceny imprezy odpowiadającej obniżeniu kosztów, o których mowa w ust. 1 powyżej, które nastąpiło po zawarciu umowy, a przed rozpoczęciem imprezy. W przypadku obniżenia ceny Organizator może odliczyć od zwrotu należnego Podróżnemu rzeczywiste koszty obsługi. Na żądanie podróżnego organizator turystyki przedstawia dowód poniesionych kosztów obsługi.
+<li>Podróżny ma prawo do obniżki ceny imprezy odpowiadającej obniżeniu kosztów, o których mowa w ust. 1 powyżej, które nastąpiło po zawarciu umowy, a przed rozpoczęciem imprezy. W przypadku obniżenia ceny Organizator może odliczyć od zwrotu należnego Podróżnemu rzeczywiste koszty obsługi. Na żądanie podróżnego organizator turystyki przedstawia dowód poniesionych kosztów obsługi.
 </li>
-<li>Organizator zastrzega, że przed rozpoczęciem imprezy turystycznej może dokonać jednostronnie zmiany warunków umowy także w przypadku, gdy zmiana jest nieznaczna, a Organizator poinformuje Podróżnego o zmianie w sposób jasny, zrozumiały i widoczny, na trwałym nośniku.
+<li>Organizator zastrzega, że przed rozpoczęciem imprezy turystycznej może dokonać jednostronnie zmiany warunków umowy także w przypadku, gdy zmiana jest nieznaczna, a Organizator poinformuje Podróżnego o zmianie w sposób jasny, zrozumiały i widoczny, na trwałym nośniku.
 </li>
 <li>Jeżeli Organizator przed rozpoczęciem imprezy:
 <ul class="bez">
 <li>1) jest zmuszony zmienić główne właściwości usług turystycznych lub</li>
-<li>2) nie może spełnić specjalnych wymagań, o których Podróżny powiadomił Organizatora i na które strony umowy wyraziły zgodę, lub</li>
-<li>3) proponuje podwyższenie ceny przekraczające 8% całkowitej ceny imprezy zgodnie z zasadami opisanymi w ust. 1 niezwłocznie powiadamia o tym Podróżnego na trwałym nośniku.</li>
+<li>2) nie może spełnić specjalnych wymagań, o których Podróżny powiadomił Organizatora i na które strony umowy wyraziły zgodę, lub</li>
+<li>3) proponuje podwyższenie ceny przekraczające 8% całkowitej ceny imprezy zgodnie z zasadami opisanymi w ust. 1 niezwłocznie powiadamia o tym Podróżnego na trwałym nośniku.</li>
 </ulx>
 </li>
-<li>Organizator może jednocześnie zaoferować Podróżnemu zastępczą imprezę turystyczną, w miarę możliwości o tej samej lub wyższej jakości. W powiadomieniu Organizator w sposób jasny, zrozumiały i widoczny informuje Podróżnego o:
+<li>Organizator może jednocześnie zaoferować Podróżnemu zastępczą imprezę turystyczną, w miarę możliwości o tej samej lub wyższej jakości. W powiadomieniu Organizator w sposób jasny, zrozumiały i widoczny informuje Podróżnego o:
 <ul class="bez">
-<li>a) zmianach warunków umowy oraz o ewentualnym wpływie tych zmian na cenę;</li>
-<li>b) rozsądnym terminie, w którym Podróżny poinformuje Organizatora o swojej decyzji;</li>
-<li>c) odstąpieniu od umowy za zwrotem wszystkich wniesionych wpłat i bez obowiązku wniesienia opłaty za odstąpienie w przypadku braku odpowiedzi Podróżnego w wyznaczonym terminie;</li>
-<li>d) zastępczej imprezie turystycznej oraz jej cenie, jeśli jest oferowana.</li>
+<li>a) zmianach warunków umowy oraz o ewentualnym wpływie tych zmian na cenę;</li>
+<li>b) rozsądnym terminie, w którym Podróżny poinformuje Organizatora o swojej decyzji;</li>
+<li>c) odstąpieniu od umowy za zwrotem wszystkich wniesionych wpłat i bez obowiązku wniesienia opłaty za odstąpienie w przypadku braku odpowiedzi Podróżnego w wyznaczonym terminie;</li>
+<li>d) zastępczej imprezie turystycznej oraz jej cenie, jeśli jest oferowana.</li>
 </ulx>
 </li>
-<li>Podróżny w terminie wyznaczonym przez Organizatora informuje go, że:
+<li>Podróżny w terminie wyznaczonym przez Organizatora informuje go, że:
 <ul class="bez">
 <li>a) przyjmuje proponowaną zmianę umowy, albo</li>
-<li>b) odstępuje od umowy za zwrotem wszystkich wniesionych wpłat i bez obowiązku wniesienia opłaty za odstąpienie, albo</li>
-<li>c) odstępuje od umowy oraz przyjmuje zastępczą imprezę turystyczną.</li>
+<li>b) odstępuje od umowy za zwrotem wszystkich wniesionych wpłat i bez obowiązku wniesienia opłaty za odstąpienie, albo</li>
+<li>c) odstępuje od umowy oraz przyjmuje zastępczą imprezę turystyczną.</li>
 </ulx>
 </li>
-<li>Jeżeli zmiany umowy lub zastępcza impreza turystyczna, prowadzą do obniżenia jakości lub kosztów imprezy, Podróżny jest uprawniony do odpowiedniego obniżenia ceny.
+<li>Jeżeli zmiany umowy lub zastępcza impreza turystyczna, prowadzą do obniżenia jakości lub kosztów imprezy, Podróżny jest uprawniony do odpowiedniego obniżenia ceny.
 </li>
-<li>W przypadku gdy Umowa zostanie rozwiązana zgodnie z ust. 6 lit. c albo ust. 7 lit. b, Organizator nie później niż w terminie 14 dni od dnia rozwiązania Umowy zwraca wpłaty dokonane przez Podróżnego. Podróżny jest zwolniony od wniesienia opłaty za odstąpienie od umowy o udział w imprezie turystycznej. Przepisy art. 50 ust. 2-8 Ustawy stosuje się odpowiednio.
+<li>W przypadku gdy Umowa zostanie rozwiązana zgodnie z ust. 6 lit. c albo ust. 7 lit. b, Organizator nie później niż w terminie 14 dni od dnia rozwiązania Umowy zwraca wpłaty dokonane przez Podróżnego. Podróżny jest zwolniony od wniesienia opłaty za odstąpienie od umowy o udział w imprezie turystycznej. Przepisy art. 50 ust. 2-8 Ustawy stosuje się odpowiednio.
 </li>
-<li>Organizator może rozwiązać umowę i dokonać Podróżnemu pełnego zwrotu wpłat dokonanych z tytułu Imprezy, bez dodatkowego odszkodowania lub zadośćuczynienia, jeżeli:
+<li>Organizator może rozwiązać umowę i dokonać Podróżnemu pełnego zwrotu wpłat dokonanych z tytułu Imprezy, bez dodatkowego odszkodowania lub zadośćuczynienia, jeżeli:
 <ol type="a">
-<li>liczba osób, które zgłosiły się do udziału w imprezie, jest mniejsza niż minimalna podana w umowie, a Organizator powiadomił Podróżnego o rozwiązaniu umowy w terminie określonym w umowie, jednak nie później niż na:</li>
+<li>liczba osób, które zgłosiły się do udziału w imprezie, jest mniejsza niż minimalna podana w umowie, a Organizator powiadomił Podróżnego o rozwiązaniu umowy w terminie określonym w umowie, jednak nie później niż na:</li>
 </ol>
 <ul>
-<li>20 dni przed rozpoczęciem imprezy trwającej ponad 6 dni,</li>
-<li>7 dni przed rozpoczęciem imprezy trwającej 2-6 dni,</li>
-<li>48 godzin przed rozpoczęciem imprezy trwającej krócej niż 2 dni.</li>
+<li>20 dni przed rozpoczęciem imprezy trwającej ponad 6 dni,</li>
+<li>7 dni przed rozpoczęciem imprezy trwającej 2-6 dni,</li>
+<li>48 godzin przed rozpoczęciem imprezy trwającej krócej niż 2 dni.</li>
 </ul>
 <ol type="a">
-<li>Organizator nie może zrealizować umowy z powodu nieuniknionych i nadzwyczajnych okoliczności i powiadomił Podróżnego o rozwiązaniu umowy niezwłocznie przez rozpoczęciem Imprezy.</li>
-<li>Organizator dokonuje zwrotu poniesionych opłat i wpłat w terminie 14 dni od dnia rozwiązania Umowy.</li>
-<li>Konsument, który zawarł umowę o udział w Imprezie poza lokalem przedsiębiorstwa w rozumieniu art. 2 pkt 2 ustawy z dnia 30 maja 2014 r. o prawach konsumenta, może w terminie 14 dni od dnia jej zawarcia odstąpić od niej bez podawania przyczyny i ponoszenia kosztów, chyba że negocjacje ustne, na podstawie których została zawarta umowa, były prowadzone w oparciu o wcześniejsze zamówienie złożone przez konsumenta. Przepisy art. 30, art. 31, art. 32 ust. 1 i 2, art. 35, art. 37 i art. 38 pkt 1 ustawy z dnia 30 maja 2014 r. o prawach konsumenta stosuje się odpowiednio.</li>
+<li>Organizator nie może zrealizować umowy z powodu nieuniknionych i nadzwyczajnych okoliczności i powiadomił Podróżnego o rozwiązaniu umowy niezwłocznie przez rozpoczęciem Imprezy.</li>
+<li>Organizator dokonuje zwrotu poniesionych opłat i wpłat w terminie 14 dni od dnia rozwiązania Umowy.</li>
+<li>Konsument, który zawarł umowę o udział w Imprezie poza lokalem przedsiębiorstwa w rozumieniu art. 2 pkt 2 ustawy z dnia 30 maja 2014 r. o prawach konsumenta, może w terminie 14 dni od dnia jej zawarcia odstąpić od niej bez podawania przyczyny i ponoszenia kosztów, chyba że negocjacje ustne, na podstawie których została zawarta umowa, były prowadzone w oparciu o wcześniejsze zamówienie złożone przez konsumenta. Przepisy art. 30, art. 31, art. 32 ust. 1 i 2, art. 35, art. 37 i art. 38 pkt 1 ustawy z dnia 30 maja 2014 r. o prawach konsumenta stosuje się odpowiednio.</li>
 </ol>
 </li>
 </ol>
-<h2 id="r7"><span class="nr-r">VII.</span> Odstąpienie od umowy przez podróżnego</h2>
+<h2 id="r7"><span class="nr-r">VII.</span> Odstąpienie od umowy przez podróżnego</h2>
 <ol>
-<li>Podróżny może odstąpić od umowy w każdym czasie przed rozpoczęciem Imprezy. Odstąpienie od umowy wymaga pisemnego oświadczenia Podróżnego doręczonego do Organizatora.
+<li>Podróżny może odstąpić od umowy w każdym czasie przed rozpoczęciem Imprezy. Odstąpienie od umowy wymaga pisemnego oświadczenia Podróżnego doręczonego do Organizatora.
 </li>
-<li>W przypadku odstąpienia od umowy, Podróżny jest zobowiązany do zapłaty na rzecz Organizatora opłaty z tytułu odstąpienia od umowy. Wysokość opłaty za odstąpienie od umowy odpowiada cenie imprezy pomniejszonej o zaoszczędzone koszty lub wpływy z alternatywnego wykorzystania danych usług turystycznych. Na żądanie Podróżnego Organizator uzasadnia wysokość opłat za odstąpienie od Umowy. Opłata ta podlega potrąceniu z wpłaty dokonanej przez Podróżnego. W przypadku, gdy wpłacona przez Podróżnego zaliczka jest niższa niż wysokość opłaty za odstąpienie, Podróżny zobowiązany jest do dopłaty różnicy.
+<li>W przypadku odstąpienia od umowy, Podróżny jest zobowiązany do zapłaty na rzecz Organizatora opłaty z tytułu odstąpienia od umowy. Wysokość opłaty za odstąpienie od umowy odpowiada cenie imprezy pomniejszonej o zaoszczędzone koszty lub wpływy z alternatywnego wykorzystania danych usług turystycznych. Na żądanie Podróżnego Organizator uzasadnia wysokość opłat za odstąpienie od Umowy. Opłata ta podlega potrąceniu z wpłaty dokonanej przez Podróżnego. W przypadku, gdy wpłacona przez Podróżnego zaliczka jest niższa niż wysokość opłaty za odstąpienie, Podróżny zobowiązany jest do dopłaty różnicy.
 </li>
-<li>Opłata za odstąpienie wynosi odpowiednio w przypadku:
+<li>Opłata za odstąpienie wynosi odpowiednio w przypadku:
 <ol type="a">
-<li>odstąpienia do 60 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 30% ceny imprezy;</li>
-<li>odstąpienia od 59 do 45 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 45% ceny imprezy;</li>
-<li>odstąpienia od 44 do 30 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 55% ceny imprezy;</li>
-<li>odstąpienia od 29 do 14 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 75% ceny imprezy;</li>
-<li>odstąpienia od 13 do 8 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 95% ceny imprezy;</li>
-<li>odstąpienia poniżej 7 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 100% ceny imprezy;</li>
+<li>odstąpienia do 60 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 30% ceny imprezy;</li>
+<li>odstąpienia od 59 do 45 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 45% ceny imprezy;</li>
+<li>odstąpienia od 44 do 30 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 55% ceny imprezy;</li>
+<li>odstąpienia od 29 do 14 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 75% ceny imprezy;</li>
+<li>odstąpienia od 13 do 8 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 95% ceny imprezy;</li>
+<li>odstąpienia poniżej 7 dni przed dniem wyjazdu (tj. dniem rozpoczęcia imprezy) - 100% ceny imprezy;</li>
 </ol>
 </li>
-<li>Jeżeli zgodnie z zawartą Umową w Imprezie ma wziąć udział kilku Uczestników, odstąpienie od umowy choćby jednego z nich, upoważnia Organizatora do dokonania ponownej kalkulacji ceny za udział w danej Imprezie.
+<li>Jeżeli zgodnie z zawartą Umową w Imprezie ma wziąć udział kilku Uczestników, odstąpienie od umowy choćby jednego z nich, upoważnia Organizatora do dokonania ponownej kalkulacji ceny za udział w danej Imprezie.
 </li>
-<li>Jeżeli Podróżny decyduje się na wykupienie dodatkowych atrakcji (np. wycieczki fakultatywne, bilety wstępu, wynajem autokaru, przewodnik), które są dodatkowo płatne i nie zawierają się w cenie podstawowej Imprezy („Koszty dodatkowe”) to możliwość zwrotu tychże kosztów dodatkowych zależy od polityki sprzedawcy/dostawcy u którego dana atrakcja jest rezerwowana. Jeśli oferta ma charakter bezzwrotny, w przypadku odstąpienia od umowy przez Podróżnego kwoty te również nie podlegają zwrotowi.
+<li>Jeżeli Podróżny decyduje się na wykupienie dodatkowych atrakcji (np. wycieczki fakultatywne, bilety wstępu, wynajem autokaru, przewodnik), które są dodatkowo płatne i nie zawierają się w cenie podstawowej Imprezy („Koszty dodatkowe”) to możliwość zwrotu tychże kosztów dodatkowych zależy od polityki sprzedawcy/dostawcy u którego dana atrakcja jest rezerwowana. Jeśli oferta ma charakter bezzwrotny, w przypadku odstąpienia od umowy przez Podróżnego kwoty te również nie podlegają zwrotowi.
 </li>
-<li>Podróżny może odstąpić od umowy przed rozpoczęciem Imprezy bez ponoszenia opłaty za odstąpienie w przypadku wystąpienia nieuniknionych i nadzwyczajnych okoliczności występujących w miejscu docelowym lub jego najbliższym sąsiedztwie, które mają znaczący wpływ na realizację Imprezy lub przewóz podróżnych do miejsca docelowego. Podróżny może żądać wyłącznie zwrotu wpłat dokonanych z tytułu Imprezy, bez odszkodowania lub zadośćuczynienia w tym zakresie. Organizator dokonuje zwrotu poniesionych opłat i wpłat w terminie 14 dni od dnia rozwiązania Umowy.
+<li>Podróżny może odstąpić od umowy przed rozpoczęciem Imprezy bez ponoszenia opłaty za odstąpienie w przypadku wystąpienia nieuniknionych i nadzwyczajnych okoliczności występujących w miejscu docelowym lub jego najbliższym sąsiedztwie, które mają znaczący wpływ na realizację Imprezy lub przewóz podróżnych do miejsca docelowego. Podróżny może żądać wyłącznie zwrotu wpłat dokonanych z tytułu Imprezy, bez odszkodowania lub zadośćuczynienia w tym zakresie. Organizator dokonuje zwrotu poniesionych opłat i wpłat w terminie 14 dni od dnia rozwiązania Umowy.
 </li>
 </ol>
-<h2 id="r8"><span class="nr-r">VIII.</span> Przeniesienie uprawnień z umowy na inną osobę</h2>
+<h2 id="r8"><span class="nr-r">VIII.</span> Przeniesienie uprawnień z umowy na inną osobę</h2>
 <ol>
-<li>Podróżny może bez zgody Organizatora przenieść na osobę, spełniającą warunki udziału w Imprezie, wszystkie przysługujące Podróżnemu lub Uczestnikowi z tytułu Umowy uprawnienia, jeżeli jednocześnie osoba ta przejmuje wynikające z tej Umowy obowiązki, a Podróżny zawiadomi o tym Organizatora na trwałym nośniku nie później niż 7 dni przed rozpoczęciem imprezy.
+<li>Podróżny może bez zgody Organizatora przenieść na osobę, spełniającą warunki udziału w Imprezie, wszystkie przysługujące Podróżnemu lub Uczestnikowi z tytułu Umowy uprawnienia, jeżeli jednocześnie osoba ta przejmuje wynikające z tej Umowy obowiązki, a Podróżny zawiadomi o tym Organizatora na trwałym nośniku nie później niż 7 dni przed rozpoczęciem imprezy.
 </li>
-<li>Jeżeli przeniesienie uprawnień i przejęcie obowiązków będzie wiązać się dla Organizatora z dodatkowymi kosztami, żądając ich zapłaty ma on obowiązek wykazać je Podróżnemu. Koszty te muszą być zasadne i nie mogą przekraczać rzeczywistych kosztów poniesionych przez Organizatora na skutek przeniesienia umowy.
+<li>Jeżeli przeniesienie uprawnień i przejęcie obowiązków będzie wiązać się dla Organizatora z dodatkowymi kosztami, żądając ich zapłaty ma on obowiązek wykazać je Podróżnemu. Koszty te muszą być zasadne i nie mogą przekraczać rzeczywistych kosztów poniesionych przez Organizatora na skutek przeniesienia umowy.
 </li>
-<li>Za nieuiszczoną część ceny Imprezy oraz koszty poniesione przez organizatora turystyki w wyniku zmiany podróżnego uczestniczącego w Imprezie Podróżny i osoba przejmująca jego uprawnienia odpowiadają solidarnie.
+<li>Za nieuiszczoną część ceny Imprezy oraz koszty poniesione przez organizatora turystyki w wyniku zmiany podróżnego uczestniczącego w Imprezie Podróżny i osoba przejmująca jego uprawnienia odpowiadają solidarnie.
 </li>
 </ol>
-<h2 id="r9"><span class="nr-r">IX.</span> Niezgodności w trakcie trwania imprezy oraz wewnętrzna procedura rozpatrywania skarg podróżnych</h2>
+<h2 id="r9"><span class="nr-r">IX.</span> Niezgodności w trakcie trwania imprezy oraz wewnętrzna procedura rozpatrywania skarg podróżnych</h2>
 <ol>
-<li>Podróżny ma obowiązek zawiadomić Organizatora o wszelkich niezgodnościach stwierdzonych w trakcie realizacji Imprezy. O stwierdzeniu niezgodności Podróżny zawiadomi Organizatora niezwłocznie, w miarę możliwości w trakcie trwania Imprezy, przekazując informację przedstawicielowi Organizatora lub na adres e-mail Organizatora wskazany w Umowie. Ciężar udowodnienia niemożliwości powiadomienia Organizatora w trakcie trwania imprezy spoczywa na Podróżnym.
+<li>Podróżny ma obowiązek zawiadomić Organizatora o wszelkich niezgodnościach stwierdzonych w trakcie realizacji Imprezy. O stwierdzeniu niezgodności Podróżny zawiadomi Organizatora niezwłocznie, w miarę możliwości w trakcie trwania Imprezy, przekazując informację przedstawicielowi Organizatora lub na adres e-mail Organizatora wskazany w Umowie. Ciężar udowodnienia niemożliwości powiadomienia Organizatora w trakcie trwania imprezy spoczywa na Podróżnym.
 </li>
-<li>Jeżeli którakolwiek z usług turystycznych nie jest wykonywana zgodnie z Umową, Organizator usuwa niezgodność, chyba że jest to niemożliwe albo wiąże się z kosztami, które są niewspółmiernie wysokie w stosunku do zakresu niezgodności i wartości usług turystycznych, których one dotyczą.
+<li>Jeżeli którakolwiek z usług turystycznych nie jest wykonywana zgodnie z Umową, Organizator usuwa niezgodność, chyba że jest to niemożliwe albo wiąże się z kosztami, które są niewspółmiernie wysokie w stosunku do zakresu niezgodności i wartości usług turystycznych, których one dotyczą.
 </li>
-<li>Jeżeli Organizator turystyki nie usunie niezgodności w rozsądnym terminie wyznaczonym przez Podróżnego, Podróżny może dokonać tego sam i wystąpić o zwrot poniesionych, niezbędnych wydatków. Podróżny nie jest zobowiązany do wyznaczenia terminu, jeżeli Organizator odmówi usunięcia niezgodności lub gdy z okoliczności wynika, że niezgodność powinna być usunięta niezwłocznie
+<li>Jeżeli Organizator turystyki nie usunie niezgodności w rozsądnym terminie wyznaczonym przez Podróżnego, Podróżny może dokonać tego sam i wystąpić o zwrot poniesionych, niezbędnych wydatków. Podróżny nie jest zobowiązany do wyznaczenia terminu, jeżeli Organizator odmówi usunięcia niezgodności lub gdy z okoliczności wynika, że niezgodność powinna być usunięta niezwłocznie
 </li>
-<li>Jeżeli Organizator w czasie trwania danej imprezy nie wykonuje przewidzianych w Umowie usług stanowiących istotną część imprezy, jest obowiązany, bez obciążania Podróżnego dodatkowymi kosztami, wykonać w ramach tej imprezy odpowiednie świadczenia zastępcze, również w przypadku, gdy uzgodniony w Umowie powrót Podróżnego do miejsca rozpoczęcia podróży nie został zapewniony.
+<li>Jeżeli Organizator w czasie trwania danej imprezy nie wykonuje przewidzianych w Umowie usług stanowiących istotną część imprezy, jest obowiązany, bez obciążania Podróżnego dodatkowymi kosztami, wykonać w ramach tej imprezy odpowiednie świadczenia zastępcze, również w przypadku, gdy uzgodniony w Umowie powrót Podróżnego do miejsca rozpoczęcia podróży nie został zapewniony.
 </li>
-<li>Jeżeli jakość świadczeń zastępczych jest niższa od jakości usługi określonej w programie Imprezy, Organizator przyznaje Podróżnemu odpowiednie obniżenie ceny Imprezy.
+<li>Jeżeli jakość świadczeń zastępczych jest niższa od jakości usługi określonej w programie Imprezy, Organizator przyznaje Podróżnemu odpowiednie obniżenie ceny Imprezy.
 </li>
-<li>Podróżny może odrzucić zaproponowane świadczenia zastępcze tylko wtedy, gdy nie są one porównywalne z tym, co zostało uzgodnione w Umowie lub jeżeli przyznana obniżka ceny jest nieodpowiednia.
+<li>Podróżny może odrzucić zaproponowane świadczenia zastępcze tylko wtedy, gdy nie są one porównywalne z tym, co zostało uzgodnione w Umowie lub jeżeli przyznana obniżka ceny jest nieodpowiednia.
 </li>
-<li>W przypadku gdy niezgodność istotnie wpływa na realizację Imprezy, a Organizator nie zdoła usunąć tej niezgodności w rozsądnym terminie wyznaczonym przez Podróżnego, Podróżny ma prawo do rozwiązania Umowy bez opłaty za jej rozwiązanie.
+<li>W przypadku gdy niezgodność istotnie wpływa na realizację Imprezy, a Organizator nie zdoła usunąć tej niezgodności w rozsądnym terminie wyznaczonym przez Podróżnego, Podróżny ma prawo do rozwiązania Umowy bez opłaty za jej rozwiązanie.
 </li>
-<li>Jeżeli Impreza obejmuje transport podróżnych, Organizator zapewnia powrót Podróżnego do kraju równoważnym środkiem transportu niezwłocznie i bez obciążania Podróżnego dodatkowymi kosztami.
+<li>Jeżeli Impreza obejmuje transport podróżnych, Organizator zapewnia powrót Podróżnego do kraju równoważnym środkiem transportu niezwłocznie i bez obciążania Podróżnego dodatkowymi kosztami.
 </li>
-<li>Jeżeli nie jest możliwe zaproponowanie świadczeń zastępczych lub Podróżny je odrzuci, wówczas Podróżny jest uprawniony do uzyskania obniżenia ceny lub odszkodowania, lub zadośćuczynienia, bez rozwiązywania Umowy.
+<li>Jeżeli nie jest możliwe zaproponowanie świadczeń zastępczych lub Podróżny je odrzuci, wówczas Podróżny jest uprawniony do uzyskania obniżenia ceny lub odszkodowania, lub zadośćuczynienia, bez rozwiązywania Umowy.
 </li>
-<li>W przypadku gdy niemożliwe jest zapewnienie powrotu Podróżnego do kraju zgodnie z Umową z powodu nieuniknionych i nadzwyczajnych okoliczności, Organizator ponosi koszty niezbędnego zakwaterowania Podróżnego, w miarę możliwości o kategorii równoważnej do określonej w Umowie, przez okres do 3 nocy. Uprawnienie to nie wyłącza jednak stosowania przepisów korzystniejszych w tym zakresie.
+<li>W przypadku gdy niemożliwe jest zapewnienie powrotu Podróżnego do kraju zgodnie z Umową z powodu nieuniknionych i nadzwyczajnych okoliczności, Organizator ponosi koszty niezbędnego zakwaterowania Podróżnego, w miarę możliwości o kategorii równoważnej do określonej w Umowie, przez okres do 3 nocy. Uprawnienie to nie wyłącza jednak stosowania przepisów korzystniejszych w tym zakresie.
 </li>
-<li>Podróżnemu przysługuje obniżka ceny za każdy okres, w trakcie którego stwierdzono niezgodność, chyba że została ona spowodowana wyłącznym działaniem lub zaniechaniem Podróżnego.
+<li>Podróżnemu przysługuje obniżka ceny za każdy okres, w trakcie którego stwierdzono niezgodność, chyba że została ona spowodowana wyłącznym działaniem lub zaniechaniem Podróżnego.
 </li>
-<li>Podróżnemu przysługuje odszkodowanie lub zadośćuczynienie za poniesione szkody lub krzywdy, których doznał w wyniku niezgodności. Organizator niezwłocznie wypłaca odszkodowanie lub zadośćuczynienie.
+<li>Podróżnemu przysługuje odszkodowanie lub zadośćuczynienie za poniesione szkody lub krzywdy, których doznał w wyniku niezgodności. Organizator niezwłocznie wypłaca odszkodowanie lub zadośćuczynienie.
 </li>
-<li>Podróżnemu nie przysługuje odszkodowanie lub zadośćuczynienie za niezgodność w przypadku, gdy Organizator udowodni, że: 1) winę za niezgodność ponosi Podróżny; 2) winę za niezgodność ponosi osoba trzecia, niezwiązana z wykonywaniem usług turystycznych objętych umową, a niezgodności nie dało się przewidzieć lub uniknąć; 3) niezgodność została spowodowana nieuniknionymi i nadzwyczajnymi okolicznościami.
+<li>Podróżnemu nie przysługuje odszkodowanie lub zadośćuczynienie za niezgodność w przypadku, gdy Organizator udowodni, że: 1) winę za niezgodność ponosi Podróżny; 2) winę za niezgodność ponosi osoba trzecia, niezwiązana z wykonywaniem usług turystycznych objętych umową, a niezgodności nie dało się przewidzieć lub uniknąć; 3) niezgodność została spowodowana nieuniknionymi i nadzwyczajnymi okolicznościami.
 </li>
-<li>Organizator ogranicza odszkodowanie, jakie ma zostać wypłacone Podróżnemu do trzykrotności całkowitej ceny imprezy turystycznej, przy czym ograniczenie to nie dotyczy szkody na osobie lub szkody spowodowanej umyślnie lub w wyniku niedbalstwa.
+<li>Organizator ogranicza odszkodowanie, jakie ma zostać wypłacone Podróżnemu do trzykrotności całkowitej ceny imprezy turystycznej, przy czym ograniczenie to nie dotyczy szkody na osobie lub szkody spowodowanej umyślnie lub w wyniku niedbalstwa.
 </li>
-<li>Wiadomości, żądania lub skargi po zakończeniu imprezy można składać w terminie nie dłuższym niż 30 dni od dnia zakończenia Imprezy na piśmie na adres siedziby Organizatora lub drogą elektroniczną na adres e-mail Organizatora: biuro.deaftravelmartins@gmail.com. W przypadku złożenia reklamacji po upływie tego terminu Organizator może nie mieć możliwości wnikliwego rozpatrzenia sprawy. Zasady i termin składania reklamacji nie naruszają żadnych ustawowych uprawnień Podróżnego do dochodzenia od Organizatora po tym terminie roszczeń wskazanych w Ustawie.
+<li>Wiadomości, żądania lub skargi po zakończeniu imprezy można składać w terminie nie dłuższym niż 30 dni od dnia zakończenia Imprezy na piśmie na adres siedziby Organizatora lub drogą elektroniczną na adres e-mail Organizatora: biuro.deaftravelmartins@gmail.com. W przypadku złożenia reklamacji po upływie tego terminu Organizator może nie mieć możliwości wnikliwego rozpatrzenia sprawy. Zasady i termin składania reklamacji nie naruszają żadnych ustawowych uprawnień Podróżnego do dochodzenia od Organizatora po tym terminie roszczeń wskazanych w Ustawie.
 </li>
-<li>Reklamacja powinna zawierać dane umożliwiające identyfikację Podróżnego i danej Imprezy, w której uczestniczył, przedmiot reklamacji, wskazanie niezgodności, uzasadnienie, udowodnienie oraz określenie żądań.
+<li>Reklamacja powinna zawierać dane umożliwiające identyfikację Podróżnego i danej Imprezy, w której uczestniczył, przedmiot reklamacji, wskazanie niezgodności, uzasadnienie, udowodnienie oraz określenie żądań.
 </li>
-<li>Organizator udzieli Podróżnemu odpowiedzi pocztą tradycyjną na adres Podróżnego, lub drogą mailową na adres poczty elektronicznej wskazany w Umowie (odpowiednio do sposobu przesłania wiadomości, żądania lub skargi) w terminie 30 dni od daty otrzymania zgłoszenia. W szczególnych przypadkach Organizator zastrzega sobie prawo do wydłużenia terminu odpowiedzi do 60 dni, o czym w terminie 30 dni Podróżny zostanie poinformowany pisemnie. Do zachowania terminu wystarcza nadanie odpowiedzi w placówce operatora pocztowego przed jego upływem.
+<li>Organizator udzieli Podróżnemu odpowiedzi pocztą tradycyjną na adres Podróżnego, lub drogą mailową na adres poczty elektronicznej wskazany w Umowie (odpowiednio do sposobu przesłania wiadomości, żądania lub skargi) w terminie 30 dni od daty otrzymania zgłoszenia. W szczególnych przypadkach Organizator zastrzega sobie prawo do wydłużenia terminu odpowiedzi do 60 dni, o czym w terminie 30 dni Podróżny zostanie poinformowany pisemnie. Do zachowania terminu wystarcza nadanie odpowiedzi w placówce operatora pocztowego przed jego upływem.
 </li>
-<li>Nieudzielenie przez Organizatora odpowiedzi w terminie 30 dni od daty otrzymania wiadomości, żądania bądź skargi nie oznacza uznania roszczenia Podróżnego przedstawionego w przesłanym zgłoszeniu.
+<li>Nieudzielenie przez Organizatora odpowiedzi w terminie 30 dni od daty otrzymania wiadomości, żądania bądź skargi nie oznacza uznania roszczenia Podróżnego przedstawionego w przesłanym zgłoszeniu.
 </li>
-<li>Organizator informuje, że podmiotem uprawnionym do prowadzenia postępowania w sprawie pozasądowego rozwiązywania sporów konsumenckich, któremu podlega jest Inspekcja Handlowa - Wojewódzkiego Inspektoratu Inspekcji Handlowej w Warszawie (ul. Sienkiewicza 3, kod pocztowy 00-015), adres poczty elektronicznej (ih_warszawa@wiih.org.pl). Informacje dotyczące pozasądowego rozwiązywania sporów konsumenckich za pomocą platformy utworzonej przez Komisję Europejską znajdują się pod adresem: https://ec.europa.eu/consumers/odr/main/index.cfm? event=main.home2.show&amp;lng=PL. Podróżny jest uprawniony do złożenia skargi za pomocą wyżej wskazanej platformy w przypadku zawarcia Umowy z wykorzystaniem strony internetowej Organizatora (online). Podróżny może również uzyskać pomoc w sprawie swoich uprawnień oraz w zakresie sporu między nim, a Organizatorem zwracając się do powiatowego (miejskiego) rzecznika konsumentów lub organizacji społecznej, do której zadań statutowych należy ochrona konsumentów (m.in. Federacja Konsumentów), lub korzystając z informacji dostępnych na stronie internetowej Prezesa Urzędu Ochrony Konkurencji i Konsumenta.
+<li>Organizator informuje, że podmiotem uprawnionym do prowadzenia postępowania w sprawie pozasądowego rozwiązywania sporów konsumenckich, któremu podlega jest Inspekcja Handlowa - Wojewódzkiego Inspektoratu Inspekcji Handlowej w Warszawie (ul. Sienkiewicza 3, kod pocztowy 00-015), adres poczty elektronicznej (ih_warszawa@wiih.org.pl). Informacje dotyczące pozasądowego rozwiązywania sporów konsumenckich za pomocą platformy utworzonej przez Komisję Europejską znajdują się pod adresem: https://ec.europa.eu/consumers/odr/main/index.cfm? event=main.home2.show&amp;lng=PL. Podróżny jest uprawniony do złożenia skargi za pomocą wyżej wskazanej platformy w przypadku zawarcia Umowy z wykorzystaniem strony internetowej Organizatora (online). Podróżny może również uzyskać pomoc w sprawie swoich uprawnień oraz w zakresie sporu między nim, a Organizatorem zwracając się do powiatowego (miejskiego) rzecznika konsumentów lub organizacji społecznej, do której zadań statutowych należy ochrona konsumentów (m.in. Federacja Konsumentów), lub korzystając z informacji dostępnych na stronie internetowej Prezesa Urzędu Ochrony Konkurencji i Konsumenta.
 </li>
-<li>Reklamacje dotyczące przelotu, opóźnień, zagubienia lub uszkodzenia bagażu w czasie przelotu podlegają przepisom: Konwencji o międzynarodowym lotnictwie cywilnym podpisanej w Chicago 07.12.1944 r. (Dz.U. z 1959 r. nr 35, poz. 212 z późn. zm.), Konwencji warszawskiej z 12.10.1929 r. (Dz. U. z 1933 r., nr 8, poz. 49) z późn. zmianami, Konwencji Montrealskiej z 28 maja 1999 r., której treść jest zatwierdzona do stosowania we Wspólnocie Europejskiej Rozporządzeniem Rady Europy (EC) nr 2027/97 i uzupełniona Rozporządzeniem (EC) nr 889/2002 oraz prawodawstwem krajów członkowskich UE, Rozporządzeniu Parlamentu Europejskiego i Rady nr 261/2004 z 11.02.2004 r. (o zasadach odszkodowań i pomocy dla pasażerów w przypadku odmowy przyjęcia na pokład, odwołania lub dużego opóźnienia lotów). Podróżny ma prawo złożyć reklamację do linii lotniczej, a w przypadku wyczerpania drogi reklamacyjnej - skargę do Urzędu Lotnictwa Cywilnego (www.ulc.goc.pl). Reklamacje dotyczące uszkodzenia lub zgubienia bagażu w trakcie przewozu lotniczego należy składać pisemnie na formularzu Property Irregularity Report (zwanego dalej „PIR”) na lotnisku lub na adres przedstawicielstwa linii lotniczych w ciągu 7 dni od odebrania uszkodzonych przedmiotów. Reklamacje wynikające z opóźnienia w dostarczeniu bagażu należy składać pisemnie na adres przedstawicielstwa linii lotniczych od 7 do 21 dni (w zależności od rodzaju linii lotniczych) od dnia przekazania bagażu pasażerowi. Formularz PIR dostępny jest na lotniskach zazwyczaj w punktach zgłaszania utraty lub uszkodzenia bagażu z ang. „Lost and found”.
+<li>Reklamacje dotyczące przelotu, opóźnień, zagubienia lub uszkodzenia bagażu w czasie przelotu podlegają przepisom: Konwencji o międzynarodowym lotnictwie cywilnym podpisanej w Chicago 07.12.1944 r. (Dz.U. z 1959 r. nr 35, poz. 212 z późn. zm.), Konwencji warszawskiej z 12.10.1929 r. (Dz. U. z 1933 r., nr 8, poz. 49) z późn. zmianami, Konwencji Montrealskiej z 28 maja 1999 r., której treść jest zatwierdzona do stosowania we Wspólnocie Europejskiej Rozporządzeniem Rady Europy (EC) nr 2027/97 i uzupełniona Rozporządzeniem (EC) nr 889/2002 oraz prawodawstwem krajów członkowskich UE, Rozporządzeniu Parlamentu Europejskiego i Rady nr 261/2004 z 11.02.2004 r. (o zasadach odszkodowań i pomocy dla pasażerów w przypadku odmowy przyjęcia na pokład, odwołania lub dużego opóźnienia lotów). Podróżny ma prawo złożyć reklamację do linii lotniczej, a w przypadku wyczerpania drogi reklamacyjnej - skargę do Urzędu Lotnictwa Cywilnego (www.ulc.goc.pl). Reklamacje dotyczące uszkodzenia lub zgubienia bagażu w trakcie przewozu lotniczego należy składać pisemnie na formularzu Property Irregularity Report (zwanego dalej „PIR”) na lotnisku lub na adres przedstawicielstwa linii lotniczych w ciągu 7 dni od odebrania uszkodzonych przedmiotów. Reklamacje wynikające z opóźnienia w dostarczeniu bagażu należy składać pisemnie na adres przedstawicielstwa linii lotniczych od 7 do 21 dni (w zależności od rodzaju linii lotniczych) od dnia przekazania bagażu pasażerowi. Formularz PIR dostępny jest na lotniskach zazwyczaj w punktach zgłaszania utraty lub uszkodzenia bagażu z ang. „Lost and found”.
 </li>
 </ol>
 <h2 id="r10"><span class="nr-r">X.</span> Obowiązki organizatora</h2>
 <ol>
-<li>Organizator ponosi odpowiedzialność za wykonanie usług turystycznych objętych Umową bez względu na to, czy usługi te mają być wykonane przez Organizatora, czy przez innych dostawców usług turystycznych.
+<li>Organizator ponosi odpowiedzialność za wykonanie usług turystycznych objętych Umową bez względu na to, czy usługi te mają być wykonane przez Organizatora, czy przez innych dostawców usług turystycznych.
 </li>
-<li>Organizator zobowiązuje się do niezwłocznego udzielania odpowiedniej pomocy Podróżnemu, który znalazł się w trudnej sytuacji, w tym w przypadku gdy niemożliwe jest zapewnienie powrotu Podróżnego do kraju zgodnie z Umową z powodu nieuniknionych i nadzwyczajnych okoliczności. Organizator ponosi koszty niezbędnego zakwaterowania Podróżnego, w miarę możliwości o kategorii równoważnej do określonej w Umowie przez okres do 3 nocy.
+<li>Organizator zobowiązuje się do niezwłocznego udzielania odpowiedniej pomocy Podróżnemu, który znalazł się w trudnej sytuacji, w tym w przypadku gdy niemożliwe jest zapewnienie powrotu Podróżnego do kraju zgodnie z Umową z powodu nieuniknionych i nadzwyczajnych okoliczności. Organizator ponosi koszty niezbędnego zakwaterowania Podróżnego, w miarę możliwości o kategorii równoważnej do określonej w Umowie przez okres do 3 nocy.
 </li>
-<li>Pomoc, o której mowa w ust. 1 powyżej , polega w szczególności na udzieleniu:
+<li>Pomoc, o której mowa w ust. 1 powyżej , polega w szczególności na udzieleniu:
 <ol type="a">
-<li>odpowiednich informacji dotyczących świadczeń zdrowotnych, władz lokalnych oraz pomocy konsularnej;</li>
-<li>pomocy w skorzystaniu ze środków porozumiewania się na odległość, w tym ze środków komunikacji elektronicznej oraz w skorzystaniu ze świadczeń zastępczych, o których mowa w art. 48 ust. 5 Ustawy.</li>
+<li>odpowiednich informacji dotyczących świadczeń zdrowotnych, władz lokalnych oraz pomocy konsularnej;</li>
+<li>pomocy w skorzystaniu ze środków porozumiewania się na odległość, w tym ze środków komunikacji elektronicznej oraz w skorzystaniu ze świadczeń zastępczych, o których mowa w art. 48 ust. 5 Ustawy.</li>
 </ol>
 </li>
-<li>Organizator może żądać od Podróżnego opłaty z tytułu udzielenia pomocy, o której mowa w ust. 1 powyżej, jeżeli trudna sytuacja powstała z wyłącznej winy umyślnej Podróżnego lub w wyniku jego rażącego niedbalstwa. Wysokość opłaty nie może przewyższać rzeczywistych kosztów poniesionych przez organizatora turystyki.
+<li>Organizator może żądać od Podróżnego opłaty z tytułu udzielenia pomocy, o której mowa w ust. 1 powyżej, jeżeli trudna sytuacja powstała z wyłącznej winy umyślnej Podróżnego lub w wyniku jego rażącego niedbalstwa. Wysokość opłaty nie może przewyższać rzeczywistych kosztów poniesionych przez organizatora turystyki.
 </li>
 </ol>
-<h2 id="r11"><span class="nr-r">XI.</span> Przepisy paszportowe, wizowe, sanitarne oraz wymagania zdrowotne</h2>
+<h2 id="r11"><span class="nr-r">XI.</span> Przepisy paszportowe, wizowe, sanitarne oraz wymagania zdrowotne</h2>
 <ol>
-<li>Podróżny wyjeżdżający poza obszar Unii Europejskiej musi posiadać ważny stały paszport. Przy wyjeździe do krajów Unii Europejskiej wymagany jest dowód osobisty lub paszport. Wymóg posiadania paszportu dotyczy także dzieci do 2 lat. Podróżnym posługującym się paszportem tymczasowym lub dyplomatycznym zaleca się przed dokonaniem rezerwacji kontakt z placówką dyplomatyczną kraju docelowego, z racji możliwych ograniczeń formalnych związanych z takim paszportem. Ogólne informacje o obowiązujących przepisach paszportowych znajdują się na stronie https://obywatel.gov.pl.
+<li>Podróżny wyjeżdżający poza obszar Unii Europejskiej musi posiadać ważny stały paszport. Przy wyjeździe do krajów Unii Europejskiej wymagany jest dowód osobisty lub paszport. Wymóg posiadania paszportu dotyczy także dzieci do 2 lat. Podróżnym posługującym się paszportem tymczasowym lub dyplomatycznym zaleca się przed dokonaniem rezerwacji kontakt z placówką dyplomatyczną kraju docelowego, z racji możliwych ograniczeń formalnych związanych z takim paszportem. Ogólne informacje o obowiązujących przepisach paszportowych znajdują się na stronie https://obywatel.gov.pl.
 </li>
-<li>Jeśli wyjazd do określonego miejsca docelowego wiąże się z koniecznością posiadania wizy, ogólne informacje na temat wymagań wizowych znajdują się w opisie imprezy. Informacje o wymaganiach wizowych podane w opisach poszczególnych imprez, odnoszą się tylko do obywateli Polski. Obywatelom innych państw zaleca się przed zakupem imprezy kontakt z właściwym konsulatem w celu sprawdzenia obowiązujących ich przepisów wizowych.
+<li>Jeśli wyjazd do określonego miejsca docelowego wiąże się z koniecznością posiadania wizy, ogólne informacje na temat wymagań wizowych znajdują się w opisie imprezy. Informacje o wymaganiach wizowych podane w opisach poszczególnych imprez, odnoszą się tylko do obywateli Polski. Obywatelom innych państw zaleca się przed zakupem imprezy kontakt z właściwym konsulatem w celu sprawdzenia obowiązujących ich przepisów wizowych.
 </li>
-<li>Wyjazd w region świata o odmiennym klimacie lub niskim standardzie warunków sanitarnohigienicznych wymaga zastosowania odpowiednio wcześniej dobranej profilaktyki. Przy wyjazdach w szczególności w region Wysp Karaibskich, do państw Ameryki Środkowej i Południowej, w rejon Bliskiego Wschodu oraz Afryki Środkowej i Azji, zalecamy zapoznanie się z aktualnymi informacjami dotyczącymi potencjalnych zagrożeń zdrowotnych i profilaktyki z tym związanej, dostępnymi na stronie Światowej Organizacji Zdrowia (WHO), Europejskiego Centrum ds. Zapobiegania i Kontroli Chorób (ECDC), a także na stronie poświęconej informacjom dotyczącym szczepień dla podróżnych oraz bezpiecznego podróżowania w ramach strony internetowej Głównego Inspektoratu Sanitarnego (www.gis.gov.pl).
+<li>Wyjazd w region świata o odmiennym klimacie lub niskim standardzie warunków sanitarnohigienicznych wymaga zastosowania odpowiednio wcześniej dobranej profilaktyki. Przy wyjazdach w szczególności w region Wysp Karaibskich, do państw Ameryki Środkowej i Południowej, w rejon Bliskiego Wschodu oraz Afryki Środkowej i Azji, zalecamy zapoznanie się z aktualnymi informacjami dotyczącymi potencjalnych zagrożeń zdrowotnych i profilaktyki z tym związanej, dostępnymi na stronie Światowej Organizacji Zdrowia (WHO), Europejskiego Centrum ds. Zapobiegania i Kontroli Chorób (ECDC), a także na stronie poświęconej informacjom dotyczącym szczepień dla podróżnych oraz bezpiecznego podróżowania w ramach strony internetowej Głównego Inspektoratu Sanitarnego (www.gis.gov.pl).
 </li>
-<li>Jeżeli istnieją przeciwwskazania lekarskie do odbycia przez Podróżnego podróży zagranicznej i udziału w Imprezie Podróżny, jest obowiązany poinformować o tym Organizatora. Jeżeli udział w Imprezie jest związany z określonymi wymaganiami zdrowotnymi, informacje o tym zamieszcza się w opisie Imprezy.
+<li>Jeżeli istnieją przeciwwskazania lekarskie do odbycia przez Podróżnego podróży zagranicznej i udziału w Imprezie Podróżny, jest obowiązany poinformować o tym Organizatora. Jeżeli udział w Imprezie jest związany z określonymi wymaganiami zdrowotnymi, informacje o tym zamieszcza się w opisie Imprezy.
 </li>
-<li>Ogólne informacje o przepisach wizowych, sanitarnych, zdrowotnych i innych przepisach wjazdowych dotyczących poszczególnych krajów docelowych znajdują na stronie https://polakzagranica.msz.gov.pl oraz w opisie poszczególnych imprez.
+<li>Ogólne informacje o przepisach wizowych, sanitarnych, zdrowotnych i innych przepisach wjazdowych dotyczących poszczególnych krajów docelowych znajdują na stronie https://polakzagranica.msz.gov.pl oraz w opisie poszczególnych imprez.
 </li>
 </ol>
-<h2 id="r12"><span class="nr-r">XII.</span> Ubezpieczenia oraz gwarancja ubezpieczeniowa</h2>
+<h2 id="r12"><span class="nr-r">XII.</span> Ubezpieczenia oraz gwarancja ubezpieczeniowa</h2>
 <ol>
-<li>Każdy Uczestnik zagranicznej imprezy turystycznej wymieniony w Umowie objęty jest obowiązkowym ubezpieczeniem kosztów leczenia (KL) i następstw nieszczęśliwych wypadków (NNW) zgodnie z Umową Ubezpieczenia zawartą przez Organizatora (Ubezpieczającego) z Compenas TU S.A. Vienna Insurance Group z siedzibą w Warszawie (Ubezpieczyciela), na podstawie Ogólnych Warunków Ubezpieczenia Ubezpieczeni W PODRÓŻY (OWU). Ubezpieczenie to obejmuje: a) Koszty leczenia (KL) - 80 000 EUR (limit CP 15% SU KL), b) Assistance - 80 000 EUR, c) NNW - 30 000 PLN, d) OC - 25 000 EUR (w tym OC sportowe), e) Bagaż prywatny (BP) - 2 000 PLN, f) Sprzęt sportowy (SS) - 1 000 PLN, g) amatorskie uprawianie sportów oraz klauzulę alkoholową.
+<li>Każdy Uczestnik zagranicznej imprezy turystycznej wymieniony w Umowie objęty jest obowiązkowym ubezpieczeniem kosztów leczenia (KL) i następstw nieszczęśliwych wypadków (NNW) zgodnie z Umową Ubezpieczenia zawartą przez Organizatora (Ubezpieczającego) z Compenas TU S.A. Vienna Insurance Group z siedzibą w Warszawie (Ubezpieczyciela), na podstawie Ogólnych Warunków Ubezpieczenia Ubezpieczeni W PODRÓŻY (OWU). Ubezpieczenie to obejmuje: a) Koszty leczenia (KL) - 80 000 EUR (limit CP 15% SU KL), b) Assistance - 80 000 EUR, c) NNW - 30 000 PLN, d) OC - 25 000 EUR (w tym OC sportowe), e) Bagaż prywatny (BP) - 2 000 PLN, f) Sprzęt sportowy (SS) - 1 000 PLN, g) amatorskie uprawianie sportów oraz klauzulę alkoholową.
 </li>
-<li>Koszt określonego w ust. 1 powyżej ubezpieczenia wliczony jest w cenę Imprezy.
+<li>Koszt określonego w ust. 1 powyżej ubezpieczenia wliczony jest w cenę Imprezy.
 </li>
-<li>Uczestnik może dodatkowo wykupić rozszerzone ubezpieczenie KL w wariancie ERGO z sumą: 1 000 000 EUR lub 4 000 000 EUR - koszt dodatkowy ustalany indywidualnie.
+<li>Uczestnik może dodatkowo wykupić rozszerzone ubezpieczenie KL w wariancie ERGO z sumą: 1 000 000 EUR lub 4 000 000 EUR - koszt dodatkowy ustalany indywidualnie.
 </li>
-<li>Szczegółowe informacje na temat zakresu ubezpieczenia znajdują się w Ogólnych Warunkach Ubezpieczenia, które przekazane zostały Państwu przed zawarciem Umowy, stanowiących załącznik nr 4 do Umowy.
+<li>Szczegółowe informacje na temat zakresu ubezpieczenia znajdują się w Ogólnych Warunkach Ubezpieczenia, które przekazane zostały Państwu przed zawarciem Umowy, stanowiących załącznik nr 4 do Umowy.
 </li>
-<li>W przypadku wystąpienia zdarzenia objętego zakresem ubezpieczenia kosztów leczenia w zakresie ubezpieczenia obowiązkowego lub w zakresie ubezpieczenia rozszerzonego należy kontaktować się z Centrum Alarmowym pod numerem telefonu: +48 22 564 06 25.
+<li>W przypadku wystąpienia zdarzenia objętego zakresem ubezpieczenia kosztów leczenia w zakresie ubezpieczenia obowiązkowego lub w zakresie ubezpieczenia rozszerzonego należy kontaktować się z Centrum Alarmowym pod numerem telefonu: +48 22 564 06 25.
 </li>
-<li>Organizator ma prawo do zmiany oferowanego ubezpieczenia. W takim przypadku Organizator jest zobowiązany poinformować Podróżnego o tej zmianie, podając nazwę nowego ubezpieczyciela i nowe warunki ubezpieczenia.
+<li>Organizator ma prawo do zmiany oferowanego ubezpieczenia. W takim przypadku Organizator jest zobowiązany poinformować Podróżnego o tej zmianie, podając nazwę nowego ubezpieczyciela i nowe warunki ubezpieczenia.
 </li>
-<li>Podróżny oraz Uczestnicy mogę dodatkowo zdecydować się na wykupienie Ubezpieczenia kosztów rezygnacji usług turystycznych lub przerwania usług turystycznych (opcja dodatkowo płatna).
+<li>Podróżny oraz Uczestnicy mogę dodatkowo zdecydować się na wykupienie Ubezpieczenia kosztów rezygnacji usług turystycznych lub przerwania usług turystycznych (opcja dodatkowo płatna).
 </li>
-<li>Koszt określonego w ust. 7 powyżej ubezpieczenia nie jest wliczony w cenę Imprezy, stanowi dodatkowy koszt, a aktualna wysokość kosztów ubezpieczenia wskazywana jest w Umowie.
+<li>Koszt określonego w ust. 7 powyżej ubezpieczenia nie jest wliczony w cenę Imprezy, stanowi dodatkowy koszt, a aktualna wysokość kosztów ubezpieczenia wskazywana jest w Umowie.
 </li>
-<li>Szczegółowe informacje na temat zakresu ubezpieczenia znajdują się w Ogólnych Warunkach Ubezpieczenia Kosztów Rezygnacji dostępnych u Organizatora. W przypadku wykupienia w/w ubezpieczenia Ogólne Warunki Ubezpieczenia Kosztów Rezygnacji przekazywane są Podróżnemu przed zawarciem Umowy, jak również stanowią załącznik nr 5 do Umowy.
+<li>Szczegółowe informacje na temat zakresu ubezpieczenia znajdują się w Ogólnych Warunkach Ubezpieczenia Kosztów Rezygnacji dostępnych u Organizatora. W przypadku wykupienia w/w ubezpieczenia Ogólne Warunki Ubezpieczenia Kosztów Rezygnacji przekazywane są Podróżnemu przed zawarciem Umowy, jak również stanowią załącznik nr 5 do Umowy.
 </li>
 <li>Organizator oświadcza, że:
 <ul>
-<li>posiada wymagane Ustawą zabezpieczenie finansowe ustanowione na wypadek niewypłacalności w postaci gwarancji ubezpieczeniowej udzielonej przez Compensa TU S.A Vienna Insurance Group z siedzibą w Warszawie, Aleje Jerozolimskie 162, 02-342 Warszawa, dla której Sąd Rejonowy dla m.st. Warszawy w Warszawie XII Wydział Gospodarczy Krajowego Rejestru Sądowego prowadzi akta rejestrowe pod numerem KRS 0000006691, NIP 5260214686, REGON 00621695900000, kontakt: tel. +48 22 469 69 69, mail: kontakt@wiener.pl;</li>
-<li>dokonuje terminowo i w należnej wysokości wpłat do Turystycznego Funduszu Gwarancyjnego i Turystycznego Funduszu Pomocowego.</li>
+<li>posiada wymagane Ustawą zabezpieczenie finansowe ustanowione na wypadek niewypłacalności w postaci gwarancji ubezpieczeniowej udzielonej przez Compensa TU S.A Vienna Insurance Group z siedzibą w Warszawie, Aleje Jerozolimskie 162, 02-342 Warszawa, dla której Sąd Rejonowy dla m.st. Warszawy w Warszawie XII Wydział Gospodarczy Krajowego Rejestru Sądowego prowadzi akta rejestrowe pod numerem KRS 0000006691, NIP 5260214686, REGON 00621695900000, kontakt: tel. +48 22 469 69 69, mail: kontakt@wiener.pl;</li>
+<li>dokonuje terminowo i w należnej wysokości wpłat do Turystycznego Funduszu Gwarancyjnego i Turystycznego Funduszu Pomocowego.</li>
 </ul>
 </li>
-<li>Górną granicą odpowiedzialności ubezpieczyciela/gwaranta z tytułu niniejszej gwarancji jest aktualna kwota Gwarancji Ubezpieczeniowej dostępna na www.deaftravelmartins.com, stanowiąca załącznik nr 6 do Umowy.
+<li>Górną granicą odpowiedzialności ubezpieczyciela/gwaranta z tytułu niniejszej gwarancji jest aktualna kwota Gwarancji Ubezpieczeniowej dostępna na www.deaftravelmartins.com, stanowiąca załącznik nr 6 do Umowy.
 </li>
-<li>W przypadku niewypłacalności Organizatora, szczegółowych informacji udziela Podróżnemu: a) w zakresie pokrycia kosztów kontynuacji imprezy lub kosztów powrotu do kraju: Urząd Marszałkowski Województwa Mazowieckiego w Warszawie, ul. Jagiellońska 26, 03-719 Warszawa, tel. Kontaktowy: +48 22 59 79 541/501, adres e mail: dkpid@mazovia.pl lub najbliższa placówka konsularna RP; b) w zakresie zwrotu całości lub części wpłat wniesionych tytułem zapłaty za imprezę: podmiot udzielający zabezpieczenia finansowego (wskazany w ust.7 powyżej). W zgłoszeniu należy podać imię i nazwisko oraz adres do korespondencji oraz dołączyć kopię umowy i dowodu zapłaty za imprezę, oświadczenie Podróżnego o niewykonaniu przez Organizatora umowy oraz wskazać nr rachunku bankowego lub innego sposobu wypłaty z zabezpieczenia.
+<li>W przypadku niewypłacalności Organizatora, szczegółowych informacji udziela Podróżnemu: a) w zakresie pokrycia kosztów kontynuacji imprezy lub kosztów powrotu do kraju: Urząd Marszałkowski Województwa Mazowieckiego w Warszawie, ul. Jagiellońska 26, 03-719 Warszawa, tel. Kontaktowy: +48 22 59 79 541/501, adres e mail: dkpid@mazovia.pl lub najbliższa placówka konsularna RP; b) w zakresie zwrotu całości lub części wpłat wniesionych tytułem zapłaty za imprezę: podmiot udzielający zabezpieczenia finansowego (wskazany w ust.7 powyżej). W zgłoszeniu należy podać imię i nazwisko oraz adres do korespondencji oraz dołączyć kopię umowy i dowodu zapłaty za imprezę, oświadczenie Podróżnego o niewykonaniu przez Organizatora umowy oraz wskazać nr rachunku bankowego lub innego sposobu wypłaty z zabezpieczenia.
 </li>
 </ol>
 <h2 id="r13"><span class="nr-r">XIII.</span> Ochrona danych osobowych</h2>
 <ol>
-<li>Dane osobowe Podróżnych i Uczestników niezbędne są do realizacji umowy i przetwarzane są przez Organizatora zgodnie z następującymi przepisami dotyczącymi ochrony danych osobowych:
+<li>Dane osobowe Podróżnych i Uczestników niezbędne są do realizacji umowy i przetwarzane są przez Organizatora zgodnie z następującymi przepisami dotyczącymi ochrony danych osobowych:
 <ul>
-<li>ustawa z dnia 29.08.1997 r. o ochronie danych osobowych (Dz.U. z 2016 r. poz. 922) (ustawa utraciła moc z dniem 25.05.2018 r. z wyjątkiem art. 1, art. 2, art. 3 ust. 1, art. 4-7, art. 14-22, art. 23-28, art. 31 oraz rozdziałów 4,5 i 7)</li>
-<li>ustawa z dnia 10.05.2018 r. o ochronie danych osobowych (Dz.U. z 2018 r. poz. 1000)</li>
-<li>rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27.04.2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.Urz.UE.L Nr 119, str. 1) - zwanego inaczej „RODO”.</li>
+<li>ustawa z dnia 29.08.1997 r. o ochronie danych osobowych (Dz.U. z 2016 r. poz. 922) (ustawa utraciła moc z dniem 25.05.2018 r. z wyjątkiem art. 1, art. 2, art. 3 ust. 1, art. 4-7, art. 14-22, art. 23-28, art. 31 oraz rozdziałów 4,5 i 7)</li>
+<li>ustawa z dnia 10.05.2018 r. o ochronie danych osobowych (Dz.U. z 2018 r. poz. 1000)</li>
+<li>rozporządzenie Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27.04.2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych) (Dz.Urz.UE.L Nr 119, str. 1) - zwanego inaczej „RODO”.</li>
 </ul>
 </li>
-<li>Administratorem danych osobowych Podróżnych i Uczestników jest Marcin Hołownia prowadzący działalność gospodarczą pod firmą DEAF TRAVEL MARTIN’S - Marcin Hołownia z siedzibą w Warszawie, Aleja Jana Pawła II 27, 00-867 Warszawa, NIP: 5451682375, REGON: 383013046, wpisany do Centralnej Ewidencji Organizatorów Turystyki i Przedsiębiorców Ułatwiających Nabywanie Powiązanych Usług Turystycznych pod numerem 3021.
+<li>Administratorem danych osobowych Podróżnych i Uczestników jest Marcin Hołownia prowadzący działalność gospodarczą pod firmą DEAF TRAVEL MARTIN’S - Marcin Hołownia z siedzibą w Warszawie, Aleja Jana Pawła II 27, 00-867 Warszawa, NIP: 5451682375, REGON: 383013046, wpisany do Centralnej Ewidencji Organizatorów Turystyki i Przedsiębiorców Ułatwiających Nabywanie Powiązanych Usług Turystycznych pod numerem 3021.
 </li>
-<li>W sprawach dotyczących przetwarzania danych osobowych należy kontaktować się z Administratorem pisemnie, za pomocą poczty tradycyjnej na adres: Aleja Jana Pawła II 27, 00-867 Warszawa lub drogą e-mailową pod adresem: biuro@deaftravelmartins.com. Wnioski zostaną rozpatrzone bez zbędnej zwłoki, nie później jednak niż w ciągu miesiąca po ich otrzymaniu. Termin ten może ulec przedłużeniu z uwagi na skomplikowany charakter żądania lub liczbę żądań, o kolejne dwa miesiące, o czym Administrator poinformuje pisemnie lub mailowo. Do momentu realizacji wniosku może się jednak zdarzyć, że Podróżny/Uczestnik otrzyma od Administratora informacje związane z przetwarzaniem danych, o których zaniechanie został złożony wniosek.
+<li>W sprawach dotyczących przetwarzania danych osobowych należy kontaktować się z Administratorem pisemnie, za pomocą poczty tradycyjnej na adres: Aleja Jana Pawła II 27, 00-867 Warszawa lub drogą e-mailową pod adresem: biuro@deaftravelmartins.com. Wnioski zostaną rozpatrzone bez zbędnej zwłoki, nie później jednak niż w ciągu miesiąca po ich otrzymaniu. Termin ten może ulec przedłużeniu z uwagi na skomplikowany charakter żądania lub liczbę żądań, o kolejne dwa miesiące, o czym Administrator poinformuje pisemnie lub mailowo. Do momentu realizacji wniosku może się jednak zdarzyć, że Podróżny/Uczestnik otrzyma od Administratora informacje związane z przetwarzaniem danych, o których zaniechanie został złożony wniosek.
 </li>
-<li>Dane osobowe Podróżnych i Uczestników będą przetwarzane w celu: a) realizacji umowy o udział w imprezie turystycznej (na podstawie art. 6 ust.1lit. b RODO) b) marketingu własnych produktów - w przypadku wyrażenia takiej zgody przez Podróżnego (na podstawie art. 6 ust.1lit. a RODO) c) obsługi reklamacji, zażaleń, bądź skarg dotyczących zawartej umowy (na podstawie art. 6 ust. 1 lit. b RODO, a w zakresie w jakim podane zostały dane fakultatywne w celu ułatwienia kontaktu na podstawie wyrażonej zgody - art. 6 ust. 1 lit. a RODO) d) ewentualnego ustalenia lub dochodzenia roszczeń lub obrony przed roszczeniami - na podstawie art. 6 ust. 1 lit f. RODO, jako tzw. prawnie uzasadniony interes Administratora.
+<li>Dane osobowe Podróżnych i Uczestników będą przetwarzane w celu: a) realizacji umowy o udział w imprezie turystycznej (na podstawie art. 6 ust.1lit. b RODO) b) marketingu własnych produktów - w przypadku wyrażenia takiej zgody przez Podróżnego (na podstawie art. 6 ust.1lit. a RODO) c) obsługi reklamacji, zażaleń, bądź skarg dotyczących zawartej umowy (na podstawie art. 6 ust. 1 lit. b RODO, a w zakresie w jakim podane zostały dane fakultatywne w celu ułatwienia kontaktu na podstawie wyrażonej zgody - art. 6 ust. 1 lit. a RODO) d) ewentualnego ustalenia lub dochodzenia roszczeń lub obrony przed roszczeniami - na podstawie art. 6 ust. 1 lit f. RODO, jako tzw. prawnie uzasadniony interes Administratora.
 </li>
-<li>Organizator przetwarza następujące kategorie danych osobowych niezbędne do zawarcia i realizacji umowy: imiona i nazwiska, adres, nr telefonu, adres e-mail, data urodzenia, pesel, dane dotyczące dokumentów tożsamości - dowodu osobistego lub paszportu, obywatelstwo a także dane dotyczące stanu zdrowia w przypadku zamówienia specjalnych usług.
+<li>Organizator przetwarza następujące kategorie danych osobowych niezbędne do zawarcia i realizacji umowy: imiona i nazwiska, adres, nr telefonu, adres e-mail, data urodzenia, pesel, dane dotyczące dokumentów tożsamości - dowodu osobistego lub paszportu, obywatelstwo a także dane dotyczące stanu zdrowia w przypadku zamówienia specjalnych usług.
 </li>
-<li>W celu realizacji usługi dane osobowe są przekazywane podmiotom - kontrahentom współpracującym z Administratorem, dostarczającym składowe zarezerwowanej imprezy turystycznej, takim jak: hotele, linie lotnicze, piloci, przewodnicy, firmy transportowe, lokalni kontrahenci zapewniający organizację programu zwiedzania w miejscu wakacyjnym, elektroniczne systemy rezerwacji za pomocą których rezerwowane są poszczególne usługi. W związku z tym, dane osobowe mogą być przez Administratora przekazywane poza Europejski Obszar Gospodarczy, gdzie co do zasady, nie stosuje się przepisów europejskich. Oznacza to, że ochrona danych osobowych obywateli Unii Europejskiej może być niewystarczająca. W odniesieniu do części z tych państw Komisja Europejska nie stwierdziła odpowiedniego poziomu ochrony danych osobowych, jednak przekazanie danych do państwa trzeciego jest niezbędne w celu wykonania umowy. Dane osobowe nie będą przekazywane do krajów spoza Europejskiego Obszaru Gospodarczego w przypadku, gdy dane przetwarzane będą wyłącznie w celach marketingowych.
+<li>W celu realizacji usługi dane osobowe są przekazywane podmiotom - kontrahentom współpracującym z Administratorem, dostarczającym składowe zarezerwowanej imprezy turystycznej, takim jak: hotele, linie lotnicze, piloci, przewodnicy, firmy transportowe, lokalni kontrahenci zapewniający organizację programu zwiedzania w miejscu wakacyjnym, elektroniczne systemy rezerwacji za pomocą których rezerwowane są poszczególne usługi. W związku z tym, dane osobowe mogą być przez Administratora przekazywane poza Europejski Obszar Gospodarczy, gdzie co do zasady, nie stosuje się przepisów europejskich. Oznacza to, że ochrona danych osobowych obywateli Unii Europejskiej może być niewystarczająca. W odniesieniu do części z tych państw Komisja Europejska nie stwierdziła odpowiedniego poziomu ochrony danych osobowych, jednak przekazanie danych do państwa trzeciego jest niezbędne w celu wykonania umowy. Dane osobowe nie będą przekazywane do krajów spoza Europejskiego Obszaru Gospodarczego w przypadku, gdy dane przetwarzane będą wyłącznie w celach marketingowych.
 </li>
-<li>Ponadto dostęp do danych osobowych Podróżnych i Uczestników mogą mieć następujący odbiorcy danych: upoważnieni pracownicy Administratora; usługodawcy, którym w drodze umowy powierzono przetwarzanie danych osobowych na potrzeby realizacji usług świadczonych dla Administratora, w szczególności takie podmioty jak podmioty świadczące usługi IT oraz ich upoważnieni pracownicy - w zakresie niezbędnym dla prawidłowego wykonania tych usług; podmioty uprawnione do otrzymania danych osobowych na podstawie przepisów prawa; dostawcy usług zaopatrujący Administratora w rozwiązania techniczne oraz organizacyjne, umożliwiające realizację współpracy oraz zarządzanie organizacją Administratora (w szczególności firmy kurierskie oraz pocztowe); dostawcy usług prawnych i doradczych oraz wspierających Administratora w dochodzeniu należnych roszczeń (w szczególności kancelarie prawne, podatkowe oraz firmy windykacyjne).
+<li>Ponadto dostęp do danych osobowych Podróżnych i Uczestników mogą mieć następujący odbiorcy danych: upoważnieni pracownicy Administratora; usługodawcy, którym w drodze umowy powierzono przetwarzanie danych osobowych na potrzeby realizacji usług świadczonych dla Administratora, w szczególności takie podmioty jak podmioty świadczące usługi IT oraz ich upoważnieni pracownicy - w zakresie niezbędnym dla prawidłowego wykonania tych usług; podmioty uprawnione do otrzymania danych osobowych na podstawie przepisów prawa; dostawcy usług zaopatrujący Administratora w rozwiązania techniczne oraz organizacyjne, umożliwiające realizację współpracy oraz zarządzanie organizacją Administratora (w szczególności firmy kurierskie oraz pocztowe); dostawcy usług prawnych i doradczych oraz wspierających Administratora w dochodzeniu należnych roszczeń (w szczególności kancelarie prawne, podatkowe oraz firmy windykacyjne).
 </li>
-<li>Okres przetwarzania danych osobowych Podróżnych i Uczestników do celów podanych w ust. 3 a i c: czas realizacji umowy oraz 5 lat od daty zakończenia imprezy/usługi. Okres przetwarzania danych osobowych Podróżnych i Uczestników do celów podanych w ust. 3.b: do momentu wycofania zgody. Okres przetwarzania danych osobowych dla celów wskazanych w ust. 3 d: przez okres przedawnienia, zgodnie z przepisami kodeksu cywilnego.
+<li>Okres przetwarzania danych osobowych Podróżnych i Uczestników do celów podanych w ust. 3 a i c: czas realizacji umowy oraz 5 lat od daty zakończenia imprezy/usługi. Okres przetwarzania danych osobowych Podróżnych i Uczestników do celów podanych w ust. 3.b: do momentu wycofania zgody. Okres przetwarzania danych osobowych dla celów wskazanych w ust. 3 d: przez okres przedawnienia, zgodnie z przepisami kodeksu cywilnego.
 </li>
-<li>Przekazanie danych osobowych odbywa się na zasadzie dobrowolności, jednakże przetwarzanie danych jest konieczne w celu realizacji zawartej między nami umowy.
+<li>Przekazanie danych osobowych odbywa się na zasadzie dobrowolności, jednakże przetwarzanie danych jest konieczne w celu realizacji zawartej między nami umowy.
 </li>
-<li>Każdemu Podróżnemu i Uczestnikowi przysługują następujące prawa: a) żądania dostępu do swoich danych osobowych oraz ich sprostowania, b) ograniczenia przetwarzania danych osobowych w sytuacji i na zasadach wskazanych w art. 18 RODO lub do ich usunięcia zgodnie z art. 17 RODO. c) wniesienia w dowolnym momencie sprzeciwu wobec przetwarzania danych osobowych z przyczyn związanych ze szczególną sytuacją, o którym mowa w art. 21 ust. 1 RODO d) wniesienia skargi do organu nadzorczego zajmującego się ochroną danych osobowych. e) wycofania zgody na przetwarzanie danych osobowych, o której mowa w ust. 4 b, f) prawa do przeniesienia danych osobowych zgodnie z art. 20 RODO.
+<li>Każdemu Podróżnemu i Uczestnikowi przysługują następujące prawa: a) żądania dostępu do swoich danych osobowych oraz ich sprostowania, b) ograniczenia przetwarzania danych osobowych w sytuacji i na zasadach wskazanych w art. 18 RODO lub do ich usunięcia zgodnie z art. 17 RODO. c) wniesienia w dowolnym momencie sprzeciwu wobec przetwarzania danych osobowych z przyczyn związanych ze szczególną sytuacją, o którym mowa w art. 21 ust. 1 RODO d) wniesienia skargi do organu nadzorczego zajmującego się ochroną danych osobowych. e) wycofania zgody na przetwarzanie danych osobowych, o której mowa w ust. 4 b, f) prawa do przeniesienia danych osobowych zgodnie z art. 20 RODO.
 </li>
-<li>Organizator zastrzega, że jeżeli żądania osoby, której dane dotyczą, są ewidentnie nieuzasadnione lub nadmierne, w szczególności ze względu na swój ustawiczny charakter, może pobrać opłatę na zasadach określonych w art. 12 ust. 5a RODO. Administrator zastrzega również, że może pobrać opłatę za dostarczenie kopii przetwarzanych danych zgodnie z zapisami art. 15 ust. 3 RODO.
+<li>Organizator zastrzega, że jeżeli żądania osoby, której dane dotyczą, są ewidentnie nieuzasadnione lub nadmierne, w szczególności ze względu na swój ustawiczny charakter, może pobrać opłatę na zasadach określonych w art. 12 ust. 5a RODO. Administrator zastrzega również, że może pobrać opłatę za dostarczenie kopii przetwarzanych danych zgodnie z zapisami art. 15 ust. 3 RODO.
 </li>
-<li>Podróżny zawierający Umowę na rzecz osoby trzeciej przejmuje odpowiedzialność za poinformowanie jej o zasadach przetwarzania danych przez Organizatora, zawartych w niniejszym rozdziale.
+<li>Podróżny zawierający Umowę na rzecz osoby trzeciej przejmuje odpowiedzialność za poinformowanie jej o zasadach przetwarzania danych przez Organizatora, zawartych w niniejszym rozdziale.
 </li>
 </ol>
 <h2 id="r14"><span class="nr-r">XIV.</span> Postanowienia końcowe</h2>
 <ol>
-<li>W sprawach nie uregulowanych niniejszym Regulaminem, zastosowanie mają przepisy ustawy z dnia 24 listopada 2017 roku o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2017 roku Nr poz. 2361), kodeksu cywilnego oraz rozporządzeń Unii Europejskiej dotyczących konsumentów usług turystycznych. Podróżny może zapoznać się z treścią Ustawy, w tym przepisów powołanych w niniejszym Regulaminie, na stronie Organizatora www.deaftravelmartins.com bądź pod adresem: www.sejm.gov.pl
+<li>W sprawach nie uregulowanych niniejszym Regulaminem, zastosowanie mają przepisy ustawy z dnia 24 listopada 2017 roku o imprezach turystycznych i powiązanych usługach turystycznych (Dz. U. z 2017 roku Nr poz. 2361), kodeksu cywilnego oraz rozporządzeń Unii Europejskiej dotyczących konsumentów usług turystycznych. Podróżny może zapoznać się z treścią Ustawy, w tym przepisów powołanych w niniejszym Regulaminie, na stronie Organizatora www.deaftravelmartins.com bądź pod adresem: www.sejm.gov.pl
 </li>
-<li>Nieważność pojedynczych postanowień niniejszego Regulaminu nie narusza ważności całej umowy.
+<li>Nieważność pojedynczych postanowień niniejszego Regulaminu nie narusza ważności całej umowy.
 </li>
 </ol>
  </div>
 </section>
 <section class="szare">
  <div class="wrap">
-  <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Dokumenty organizatora</h2><p>Gwarancja ubezpieczeniowa organizatora turystyki, o której mowa w regulaminie: certyfikat na bieżący i na kolejny okres.</p></div>
+  <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Dokumenty organizatora</h2><p>Gwarancja ubezpieczeniowa organizatora turystyki, o której mowa w regulaminie: certyfikat na bieżący i na kolejny okres.</p></div>
   <div class="kafle">
-   <a class="dok" href="../dokumenty/certyfikat-gwarancji-compensa-2026-2027.pdf" target="_blank" rel="noopener"><span class="ik">PDF</span><span><h3>Certyfikat gwarancji ubezpieczeniowej 2026/2027</h3><p>Compensa TU S.A. Vienna Insurance Group, gwarancja nr COR752165 ważna od 01.02.2026 r. do 31.01.2027 r., suma 379 404 zł (90 000 EUR).</p><span class="pob">Otwórz PDF</span></span></a>
-   <a class="dok" href="../dokumenty/certyfikat-gwarancji-ubezpieczeniowej-compensa.pdf" target="_blank" rel="noopener"><span class="ik">PDF</span><span><h3>Certyfikat gwarancji ubezpieczeniowej 2027/2028</h3><p>Compensa TU S.A. Vienna Insurance Group, gwarancja nr COR851923 ważna od 01.02.2027 r. do 31.01.2028 r., suma 90 000 EUR.</p><span class="pob">Otwórz PDF</span></span></a>
-   <a class="dok" href="https://ewidencja.ufg.pl" rel="noopener" target="_blank"><span class="ik">UFG</span><span><h3>Sprawdź w ewidencji</h3><p>Aktualne dane organizatorów turystyki publikuje Ubezpieczeniowy Fundusz Gwarancyjny: ewidencja.ufg.pl (wpis nr 3021).</p><span class="pob">ewidencja.ufg.pl</span></span></a>
+   <a class="dok" href="../dokumenty/certyfikat-gwarancji-compensa-2026-2027.pdf" target="_blank" rel="noopener"><span class="ik">PDF</span><span><h3>Certyfikat gwarancji ubezpieczeniowej 2026/2027</h3><p>Compensa TU S.A. Vienna Insurance Group, gwarancja nr COR752165 ważna od 01.02.2026 r. do 31.01.2027 r., suma 379 404 zł (90 000 EUR).</p><span class="pob">Otwórz PDF</span></span></a>
+   <a class="dok" href="../dokumenty/certyfikat-gwarancji-ubezpieczeniowej-compensa.pdf" target="_blank" rel="noopener"><span class="ik">PDF</span><span><h3>Certyfikat gwarancji ubezpieczeniowej 2027/2028</h3><p>Compensa TU S.A. Vienna Insurance Group, gwarancja nr COR851923 ważna od 01.02.2027 r. do 31.01.2028 r., suma 90 000 EUR.</p><span class="pob">Otwórz PDF</span></span></a>
+   <a class="dok" href="https://ewidencja.ufg.pl" rel="noopener" target="_blank"><span class="ik">UFG</span><span><h3>Sprawdź w ewidencji</h3><p>Aktualne dane organizatorów turystyki publikuje Ubezpieczeniowy Fundusz Gwarancyjny: ewidencja.ufg.pl (wpis nr 3021).</p><span class="pob">ewidencja.ufg.pl</span></span></a>
   </div>
  </div>
 </section>
@@ -1001,15 +1010,11 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="kol">
    <div>
     <img class="logo-stopka" src="../img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
-    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
-    <p>al. Jana Pawła II 27<br>00-867 Warszawa</p>
-    <p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p>
-    <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
-    <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
+    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
    </div>
    <div>
     <h3>Podróże</h3>
-    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
+    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
    </div>
    <div>
     <h3>Usługi</h3>
@@ -1017,8 +1022,14 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
+    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
    </div>
+  </div>
+  <div class="stopka-pas">
+   <div class="sp-adres"><p>al. Jana Pawła II 27<br>00-867 Warszawa</p></div>
+   <div class="sp-kontakt"><p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p></div>
+   <div class="sp-soc"><ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul></div>
+   <div class="sp-espt"><p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p></div>
   </div>
   <div class="dol">
    <span>© 2026 DEAF TRAVEL MARTIN’S · NIP 545-168-23-75<br><small>Zdjęcie Navagio: dronepicr, CC BY 2.0</small></span>
@@ -1026,7 +1037,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  </div>
 </footer>
 
-<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
+<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
 <div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
 <script>
 (function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();

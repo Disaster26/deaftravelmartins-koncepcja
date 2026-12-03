@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
-<title>Biuro podróży dla Głuchych i Słabosłyszących | DEAF TRAVEL MARTIN'S</title>
+<title>Biuro podróży dla Głuchych i Słabosłyszących | DEAF TRAVEL MARTIN'S</title>
 <meta name="description" content="Wycieczki własne z tłumaczem PJM i wakacje na zamówienie u touroperatorów. Pierwsze w Polsce biuro podróży dla osób Głuchych i Słabosłyszących, Warszawa.">
 <meta name="theme-color" content="#1B1357">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -580,6 +580,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 @media (max-width:980px){.zam{grid-template-columns:minmax(0,1fr)}}
 .dwa>*,.trzy>*,.pole{min-width:0}
 .pole input,.pole select,.pole textarea{max-width:100%;min-width:0}
+
+/* stopka: pas kontaktowy pod kolumnami */
+.stopka-pas{display:grid;grid-template-columns:auto auto auto 1fr;gap:20px 48px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.stopka-pas p{margin:0}
+.stopka-pas .sp-espt{justify-self:end}
+.stopka-pas .soc{margin:0}
+@media (max-width:1000px){.stopka-pas{grid-template-columns:1fr 1fr}.stopka-pas .sp-espt{justify-self:start}}
+@media (max-width:560px){.stopka-pas{grid-template-columns:1fr}}
+.intro p+p{margin-top:12px}
 /* tlumaczenia PJM */
 .dla-kogo{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .dla-kogo li{background:var(--szary);color:var(--granat);font-weight:700;font-size:.92rem;border-radius:999px;padding:8px 14px}
@@ -603,7 +612,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "TravelAgency", "name": "DEAF TRAVEL MARTIN'S", "description": "Biuro podróży dla osób Głuchych i Słabosłyszących. Organizator turystyki, rejestr nr 3021.", "address": {"@type": "PostalAddress", "streetAddress": "al. Jana Pawła II 27", "postalCode": "00-867", "addressLocality": "Warszawa", "addressCountry": "PL"}, "telephone": "+48690394201", "email": "biuro@deaftravelmartins.com", "founder": {"@type": "Person", "name": "Marcin Hołownia"}, "sameAs": ["https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS", "https://www.instagram.com/deaftravelmartins/", "https://www.youtube.com/@DEAFTRAVELMARTINS"], "logo": "https://deaftravelmartins.com/img/logo-dtm-sygnet.png", "availableLanguage": ["pl", "Polish Sign Language"]}</script>
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 
 <header class="top">
  <div class="wrap">
@@ -612,7 +621,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    <span>DEAF TRAVEL<br>MARTIN’S</span>
   </a>
   <ul class="menu" id="menu">
-   <li><a href="wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="parkingi/">Parkingi</a></li><li><a href="transport/">Transport</a></li><li><a href="wynajem-aut/">Wynajem aut</a></li><li><a href="wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="o-firmie/">O firmie</a></li><li><a href="o-mnie/">O mnie</a></li><li><a href="regulamin/">Regulamin</a></li></ul></li><li><a href="opinie/">Opinie</a></li><li><a href="kontakt/">Kontakt</a></li>
+   <li><a href="wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="tlumaczenia-pjm/">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="parkingi/">Parkingi</a></li><li><a href="transport/">Transport</a></li><li><a href="wynajem-aut/">Wynajem aut</a></li><li><a href="wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="o-firmie/">O firmie</a></li><li><a href="o-mnie/">O mnie</a></li><li><a href="regulamin/">Regulamin</a></li></ul></li><li><a href="opinie/">Opinie</a></li><li><a href="kontakt/">Kontakt</a></li>
   </ul>
   <div class="dost" role="group" aria-label="Ustawienia czytelności">
    <button type="button" id="b-duzy" aria-pressed="false" title="Większy tekst">A+</button>
@@ -631,23 +640,23 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <svg class="orbita-h" viewBox="0 0 1000 560" aria-hidden="true"><path d="M90 380 C40 250 260 70 560 40 C820 14 980 110 930 230" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/><path d="M880 300 C800 380 640 450 470 480" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/></svg>
  <div class="wrap">
   <div>
-   <h1>Biuro podróży dla Głuchych i Słabosłyszących</h1>
-   <p class="lead">Wycieczki własne z tłumaczem PJM przez całą podróż i wakacje u touroperatorów dobrane pod Ciebie. Wszystko, co ważne, zobaczysz tu w języku migowym i przeczytasz.</p>
+   <h1>Biuro podróży dla Głuchych i Słabosłyszących</h1>
+   <p class="lead">Wycieczki własne z tłumaczem PJM przez całą podróż i wakacje u touroperatorów dobrane pod Ciebie. Wszystko, co ważne, zobaczysz tu w języku migowym i przeczytasz.</p>
    <div class="cta">
     <a class="btn btn-czerw" href="wycieczki-wlasne/">Zobacz wycieczki własne</a>
-    <a class="btn btn-obrys" href="wakacje-na-zamowienie/">Wakacje na zamówienie</a>
+    <a class="btn btn-obrys" href="wakacje-na-zamowienie/">Wakacje na zamówienie</a>
    </div>
    <ul class="fakty">
-    <li>Tłumacz PJM 24/7 przy wycieczkach własnych</li>
-    <li>Organizator turystyki, rejestr nr 3021</li>
+    <li>Tłumacz PJM 24/7 przy wycieczkach własnych</li>
+    <li>Organizator turystyki, rejestr nr 3021</li>
    </ul>
   </div>
   <div class="pjm-hero pjm-ramka">
    <button class="pjm" type="button" aria-label="Odtwórz powitanie w PJM">
     <img src="img/marcin-pjm2-800.webp" srcset="img/marcin-pjm2-480.webp 480w, img/marcin-pjm2-800.webp 800w" sizes="(max-width: 900px) 90vw, 320px" width="800" height="600" alt="Marcin Hołownia, właściciel biura">
     <span class="gra" aria-hidden="true"></span>
-    <span class="napis"><b>Powitanie w PJM</b><small>Marcin Hołownia · film z napisami</small></span>
-    <span class="info">Tu odtworzy się Pana film powitalny w PJM, z napisami po polsku. Film ładuje się dopiero po kliknięciu, więc strona dalej działa szybko.</span>
+    <span class="napis"><b>Powitanie w PJM</b><small>Marcin Hołownia · film z napisami</small></span>
+    <span class="info">Tu odtworzy się Pana film powitalny w PJM, z napisami po polsku. Film ładuje się dopiero po kliknięciu, więc strona dalej działa szybko.</span>
    </button>
   </div>
  </div>
@@ -657,8 +666,8 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap">
   <div class="zauf">
    <h2>Dlaczego warto nam zaufać?</h2>
-   <ul><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Bezpieczeństwo</b><small>Zarejestrowany organizator turystyki</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12m0-6.5V4.5a1.5 1.5 0 0 1 3 0V12m0-6a1.5 1.5 0 0 1 3 0v7m0-4.5a1.5 1.5 0 0 1 3 0V15c0 3.5-2.8 6-6.3 6H13c-2.2 0-3.5-.9-4.8-2.6L5 14a1.5 1.5 0 0 1 2.3-1.9L8 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Obsługa w PJM</b><small>Podróżowanie bez barier</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><b>Cały świat</b><small>Międzynarodowi partnerzy</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5L4 11l1.5-1.5 7 .5 3.5-3.5c1-1 2.8-1.6 3.4-1s0 2.4-1 3.4L15 12.4l.5 7L14 21l-2.5-6.5-3 3 .3 2.2L7.6 21l-1.3-2.8L3.5 17l1.3-1.2 2.2.3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><b>Wycieczki własne</b><small>Autorskie programy podróży</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19.5c.6-3.3 2.7-5.3 5.5-5.3s4.9 2 5.5 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.8 14.4c2.5 0 4.2 1.7 4.7 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><b>Indywidualna obsługa</b><small>Oferty dopasowane do Ciebie</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><b>Zaufanie</b><small>Wsparcie na każdym etapie podróży</small></li></ul>
-   <p class="wiecej"><a class="btn btn-granat" href="o-firmie/">Więcej o firmie</a></p>
+   <ul><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Bezpieczeństwo</b><small>Zarejestrowany organizator turystyki</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 13V6.5a1.5 1.5 0 0 1 3 0V12m0-6.5V4.5a1.5 1.5 0 0 1 3 0V12m0-6a1.5 1.5 0 0 1 3 0v7m0-4.5a1.5 1.5 0 0 1 3 0V15c0 3.5-2.8 6-6.3 6H13c-2.2 0-3.5-.9-4.8-2.6L5 14a1.5 1.5 0 0 1 2.3-1.9L8 13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Obsługa w PJM</b><small>Podróżowanie bez barier</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></span><b>Cały świat</b><small>Międzynarodowi partnerzy</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 13.5L4 11l1.5-1.5 7 .5 3.5-3.5c1-1 2.8-1.6 3.4-1s0 2.4-1 3.4L15 12.4l.5 7L14 21l-2.5-6.5-3 3 .3 2.2L7.6 21l-1.3-2.8L3.5 17l1.3-1.2 2.2.3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span><b>Wycieczki własne</b><small>Autorskie programy podróży</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 19.5c.6-3.3 2.7-5.3 5.5-5.3s4.9 2 5.5 5.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16.5" cy="9.5" r="2.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.8 14.4c2.5 0 4.2 1.7 4.7 4.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><b>Indywidualna obsługa</b><small>Oferty dopasowane do Ciebie</small></li><li><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><b>Zaufanie</b><small>Wsparcie na każdym etapie podróży</small></li></ul>
+   <p class="wiecej"><a class="btn btn-granat" href="o-firmie/">Więcej o firmie</a></p>
   </div>
  </div>
 </section>
@@ -667,25 +676,25 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap">
   <div class="intro">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
-   <h2>Dwie drogi do tej samej podróży</h2>
-   <p>Pojechać ze mną i grupą, w której wszyscy migają, albo opisać wymarzone wczasy, a ja wyszukam je u touroperatorów. Obie drogi są na jednej stronie, a pomoc w PJM jest przy każdej.</p>
+   <h2>Dwie drogi do tej samej podróży</h2>
+   <p>Pojechać ze mną i grupą, w której wszyscy migają, albo opisać wymarzone wczasy, a ja wyszukam je u touroperatorów. Obie drogi są na jednej stronie, a pomoc w PJM jest przy każdej.</p>
   </div>
   <div class="drogi">
    <a class="droga" href="wycieczki-wlasne/">
     <img src="img/wakacje-960.webp" srcset="img/wakacje-640.webp 640w, img/wakacje-960.webp 960w, img/wakacje-1400.webp 1400w" sizes="(max-width: 860px) 100vw, 50vw" width="1400" height="933" alt="Grupa znajomych na dachu samochodu nad morzem" loading="lazy">
     <span class="tresc">
      <h3>Wycieczki własne</h3>
-     <p>Wyjazdy, które sam organizuję i prowadzę, z tłumaczem PJM od wyjazdu do powrotu.</p>
-     <ul><li>program dzień po dniu, terminy i ceny</li><li>film w PJM do każdej wycieczki</li><li>zgłoszenie i rezerwacja przez formularz</li></ul>
+     <p>Wyjazdy, które sam organizuję i prowadzę, z tłumaczem PJM od wyjazdu do powrotu.</p>
+     <ul><li>program dzień po dniu, terminy i ceny</li><li>film w PJM do każdej wycieczki</li><li>zgłoszenie i rezerwacja przez formularz</li></ul>
      <span class="btn btn-jasny">Przeglądaj wycieczki</span>
     </span>
    </a>
    <a class="droga" href="wakacje-na-zamowienie/">
     <img src="img/navagio-960.webp" srcset="img/navagio-960.webp 960w, img/navagio-1440.webp 1440w" sizes="(max-width: 860px) 100vw, 50vw" width="1440" height="960" alt="Zatoka z jachtami u wybrzeży Grecji" loading="lazy" style="object-position:55% 60%">
     <span class="tresc">
-     <h3>Wakacje na zamówienie</h3>
-     <p>Wczasy, last minute i wycieczki objazdowe czołowych touroperatorów, dobrane do Twoich potrzeb.</p>
-     <ul><li>kierunek, termin, budżet w jednym formularzu</li><li>ofertę przygotowuję osobiście</li><li>potwierdzenie zapytania od razu na e-mail</li></ul>
+     <h3>Wakacje na zamówienie</h3>
+     <p>Wczasy, last minute i wycieczki objazdowe czołowych touroperatorów, dobrane do Twoich potrzeb.</p>
+     <ul><li>kierunek, termin, budżet w jednym formularzu</li><li>ofertę przygotowuję osobiście</li><li>potwierdzenie zapytania od razu na e-mail</li></ul>
      <span class="btn btn-jasny">Wypełnij zapytanie</span>
     </span>
    </a>
@@ -697,18 +706,18 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap">
   <div class="intro">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
-   <h2>Wycieczki własne z tłumaczem PJM</h2>
-   <p>Każdą wycieczkę dodaje Pan sam w panelu: zdjęcia, program, terminy, ceny, liczbę miejsc i film w PJM. Nowa oferta od razu pojawia się tutaj i ma własną podstronę z programem, terminami i formularzem zgłoszenia.</p>
+   <h2>Wycieczki własne z tłumaczem PJM</h2>
+   <p>Każdą wycieczkę dodaje Pan sam w panelu: zdjęcia, program, terminy, ceny, liczbę miejsc i film w PJM. Nowa oferta od razu pojawia się tutaj i ma własną podstronę z programem, terminami i formularzem zgłoszenia.</p>
   </div>
   <div class="nawig"><button type="button" data-kier="-1" aria-label="Poprzednie wycieczki">&#8249;</button><button type="button" data-kier="1" aria-label="Następne wycieczki">&#8250;</button></div>
   <div class="pasek" id="pasek">
-   <article class="karta"><div class="fot fot-brak"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><b>JAPONIA</b><small>nowa oferta w grudniu</small><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-przygotowanie">W przygotowaniu <small>- wkrótce w sprzedaży</small></span><h3>Japonia</h3><p>Nowa wycieczka własna z tłumaczem PJM. Program, termin i cenę opublikuję w grudniu.</p><dl><dt>Długość</dt><dd>wkrótce</dd><dt>Termin</dt><dd>nowa oferta w grudniu</dd><dt>Cena</dt><dd>wkrótce</dd><dt>Wolne miejsca</dt><dd>sprzedaż wkrótce</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/japonia/#powiadom">Powiadom mnie o starcie</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-dostepna">Dostępna <small>- rezerwacja otwarta</small></span><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Długość</dt><dd>8 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/grecja/">Program i terminy</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-ostatnie">Ostatnie wolne miejsca</span><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Długość</dt><dd>5 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>np. 2 z 16</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/austria-hallstatt/">Zgłoś się, zostały ostatnie</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/hamburg-640.webp" width="640" height="360" alt="Kanał w Hamburgu o zachodzie słońca" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-przygotowanie">W przygotowaniu <small>- wkrótce w sprzedaży</small></span><h3>Hamburg</h3><p>Portowe miasto, Speicherstadt i kanały. Dobry pomysł na kilka dni.</p><dl><dt>Długość</dt><dd>4 dni</dd><dt>Termin</dt><dd>planowany, z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>sprzedaż wkrótce</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/hamburg/#powiadom">Powiadom mnie o starcie</a></div></article>
-   <article class="karta"><div class="fot"><img src="img/lodowce-640.webp" width="640" height="360" alt="Ponton z turystami przy górze lodowej" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-wyprzedana">Wyprzedana <small>- lista rezerwowa</small></span><h3>Północ i lodowce</h3><p>Rejs między lodowcami dla tych, którzy chcą zobaczyć coś zupełnie innego.</p><dl><dt>Długość</dt><dd>7 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>brak, lista rezerwowa</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/polnoc-i-lodowce/#rezerwowa">Zapisz na listę rezerwową</a></div></article>
+   <article class="karta"><div class="fot fot-brak"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><b>JAPONIA</b><small>nowa oferta w grudniu</small><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-przygotowanie">W przygotowaniu <small>- wkrótce w sprzedaży</small></span><h3>Japonia</h3><p>Nowa wycieczka własna z tłumaczem PJM. Program, termin i cenę opublikuję w grudniu.</p><dl><dt>Długość</dt><dd>wkrótce</dd><dt>Termin</dt><dd>nowa oferta w grudniu</dd><dt>Cena</dt><dd>wkrótce</dd><dt>Wolne miejsca</dt><dd>sprzedaż wkrótce</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/japonia/#powiadom">Powiadom mnie o starcie</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/grecja-640.webp" width="640" height="426" alt="Białe domy na zboczu greckiej wyspy" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-dostepna">Dostępna <small>- rezerwacja otwarta</small></span><h3>Grecja</h3><p>Wyspy, stare miasteczka i morze. Program z czasem na zwiedzanie i odpoczynek.</p><dl><dt>Długość</dt><dd>8 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>liczone automatycznie</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/grecja/">Program i terminy</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/hallstatt-640.webp" width="640" height="366" alt="Hallstatt nad jeziorem w Alpach" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-ostatnie">Ostatnie wolne miejsca</span><h3>Austria, Hallstatt</h3><p>Alpejskie jeziora i miasteczka jak z pocztówki, rejs i górskie widoki.</p><dl><dt>Długość</dt><dd>5 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>np. 2 z 16</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/austria-hallstatt/">Zgłoś się, zostały ostatnie</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/hamburg-640.webp" width="640" height="360" alt="Kanał w Hamburgu o zachodzie słońca" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-przygotowanie">W przygotowaniu <small>- wkrótce w sprzedaży</small></span><h3>Hamburg</h3><p>Portowe miasto, Speicherstadt i kanały. Dobry pomysł na kilka dni.</p><dl><dt>Długość</dt><dd>4 dni</dd><dt>Termin</dt><dd>planowany, z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>sprzedaż wkrótce</dd></dl><a class="btn btn-czerw" href="wycieczki-wlasne/hamburg/#powiadom">Powiadom mnie o starcie</a></div></article>
+   <article class="karta"><div class="fot"><img src="img/lodowce-640.webp" width="640" height="360" alt="Ponton z turystami przy górze lodowej" loading="lazy"><span class="znacznik">z tłumaczem PJM</span></div><div class="opis"><span class="status st-wyprzedana">Wyprzedana <small>- lista rezerwowa</small></span><h3>Północ i lodowce</h3><p>Rejs między lodowcami dla tych, którzy chcą zobaczyć coś zupełnie innego.</p><dl><dt>Długość</dt><dd>7 dni</dd><dt>Termin</dt><dd>z panelu</dd><dt>Cena</dt><dd>z panelu</dd><dt>Wolne miejsca</dt><dd>brak, lista rezerwowa</dd></dl><a class="btn btn-granat" href="wycieczki-wlasne/polnoc-i-lodowce/#rezerwowa">Zapisz na listę rezerwową</a></div></article>
   </div>
-  <p class="adn"><b>Japonia</b> to Pana zapowiedź na grudzień. Pozostałe karty to przykłady na zdjęciach z obecnej strony, pokazujące statusy ofert; zastąpią je kolejne Pana wycieczki. Nazwy, programy, terminy i ceny wpisuje Pan w panelu, a karty układają się same. <a href="wycieczki-wlasne/">Wszystkie wycieczki własne &#8250;</a></p>
+  <p class="adn"><b>Japonia</b> to Pana zapowiedź na grudzień. Pozostałe karty to przykłady na zdjęciach z obecnej strony, pokazujące statusy ofert; zastąpią je kolejne Pana wycieczki. Nazwy, programy, terminy i ceny wpisuje Pan w panelu, a karty układają się same. <a href="wycieczki-wlasne/">Wszystkie wycieczki własne &#8250;</a></p>
  </div>
 </section>
 
@@ -716,19 +725,19 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap zam">
   <div class="zam-opis">
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
-   <h2>Wakacje na zamówienie</h2>
-   <p>Napisz, dokąd i kiedy chcesz jechać, z kim i za ile. Przejrzę oferty touroperatorów i przygotuję dla Ciebie propozycje, z wyjaśnieniem w PJM, jeśli tego potrzebujesz.</p>
+   <h2>Wakacje na zamówienie</h2>
+   <p>Napisz, dokąd i kiedy chcesz jechać, z kim i za ile. Przejrzę oferty touroperatorów i przygotuję dla Ciebie propozycje, z wyjaśnieniem w PJM, jeśli tego potrzebujesz.</p>
    <ul class="kroki-mx">
     <li>wypełniasz formularz</li>
-    <li>od razu dostajesz potwierdzenie na e-mail</li>
-    <li>przygotowuję ofertę i odpisuję wybraną drogą</li>
+    <li>od razu dostajesz potwierdzenie na e-mail</li>
+    <li>przygotowuję ofertę i odpisuję wybraną drogą</li>
    </ul>
   </div>
   <form class="formularz zam-form" id="zapytanie" novalidate>
-   <h3>Zapytanie o wakacje</h3>
+   <h3>Zapytanie o wakacje</h3>
    <div class="dwa">
     <div class="pole"><label for="w-gdzie">Kierunek</label><input id="w-gdzie" placeholder="np. Grecja, Egipt, bez znaczenia"></div>
-    <div class="pole"><label for="w-lot">Lotnisko wylotu</label><select id="w-lot"><option>Warszawa Chopin</option><option>Warszawa Modlin</option><option>Katowice</option><option>Kraków</option><option>Gdańsk</option><option>Wrocław</option><option>Poznań</option><option>Rzeszów</option><option>Łódź</option><option>bez znaczenia</option></select></div>
+    <div class="pole"><label for="w-lot">Lotnisko wylotu</label><select id="w-lot"><option>Warszawa Chopin</option><option>Warszawa Modlin</option><option>Katowice</option><option>Kraków</option><option>Gdańsk</option><option>Wrocław</option><option>Poznań</option><option>Rzeszów</option><option>Łódź</option><option>bez znaczenia</option></select></div>
    </div>
    <div class="trzy">
     <div class="pole"><label for="w-od">Wylot od</label><input id="w-od" type="date"></div>
@@ -742,20 +751,20 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div class="wiek" id="wiek" hidden></div>
    <div class="dwa">
-    <div class="pole"><label for="w-std">Standard hotelu</label><select id="w-std"><option>bez znaczenia</option><option>3 gwiazdki</option><option>4 gwiazdki</option><option>5 gwiazdek</option></select></div>
-    <div class="pole"><label for="w-wyz">Wyżywienie</label><select id="w-wyz"><option>bez znaczenia</option><option>bez wyżywienia</option><option>śniadania</option><option>śniadania i obiadokolacje</option><option>pełne wyżywienie</option><option>all inclusive</option></select></div>
+    <div class="pole"><label for="w-std">Standard hotelu</label><select id="w-std"><option>bez znaczenia</option><option>3 gwiazdki</option><option>4 gwiazdki</option><option>5 gwiazdek</option></select></div>
+    <div class="pole"><label for="w-wyz">Wyżywienie</label><select id="w-wyz"><option>bez znaczenia</option><option>bez wyżywienia</option><option>śniadania</option><option>śniadania i obiadokolacje</option><option>pełne wyżywienie</option><option>all inclusive</option></select></div>
    </div>
    <div class="pole"><label for="w-ocz">Dodatkowe oczekiwania</label><textarea id="w-ocz" rows="3" placeholder="np. blisko plaży, pokój rodzinny, tłumacz PJM na miejscu"></textarea></div>
    <div class="dwa">
-    <div class="pole"><label for="w-imie">Imię i nazwisko</label><input id="w-imie" autocomplete="name"></div>
+    <div class="pole"><label for="w-imie">Imię i nazwisko</label><input id="w-imie" autocomplete="name"></div>
     <div class="pole"><label for="w-mail">E-mail</label><input id="w-mail" type="email" autocomplete="email"></div>
    </div>
    <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend>
-    <label><input type="radio" name="k3" checked> e-mail</label><label><input type="radio" name="k3"> WhatsApp</label><label><input type="radio" name="k3"> wideorozmowa w PJM</label>
+    <label><input type="radio" name="k3" checked> e-mail</label><label><input type="radio" name="k3"> WhatsApp</label><label><input type="radio" name="k3"> wideorozmowa w PJM</label>
    </fieldset>
-   <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="polityka-prywatnosci/">polityce prywatności</a>.</span></label>
+   <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="polityka-prywatnosci/">polityce prywatności</a>.</span></label>
    <button class="btn btn-czerw" type="submit">Wyślij zapytanie</button>
-   <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie zapytanie trafi na adres biuro.deaftravelmartins@gmail.com, a klient od razu dostanie automatyczne potwierdzenie przyjęcia zapytania.</p>
+   <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie zapytanie trafi na adres biuro.deaftravelmartins@gmail.com, a klient od razu dostanie automatyczne potwierdzenie przyjęcia zapytania.</p>
   </form>
  </div>
 </section>
@@ -764,22 +773,22 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap dostepnosc">
   <div>
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
-   <h2>Strona do oglądania, nie do słuchania</h2>
-   <p style="color:var(--tekst2);font-size:1.1rem;margin-top:16px">Osoba Głucha ma tu znaleźć wszystko bez dzwonienia i bez zgadywania. Dlatego każda ważna informacja jest i w PJM, i tekstem.</p>
+   <h2>Strona do oglądania, nie do słuchania</h2>
+   <p style="color:var(--tekst2);font-size:1.1rem;margin-top:16px">Osoba Głucha ma tu znaleźć wszystko bez dzwonienia i bez zgadywania. Dlatego każda ważna informacja jest i w PJM, i tekstem.</p>
    <ul class="cechy">
-    <li><b>Filmy w PJM z napisami</b><span>Powitanie, opis każdej wycieczki i opinie uczestników. Film ładuje się po kliknięciu, strona dalej jest szybka.</span></li>
-    <li><b>Kontakt bez telefonu</b><span>E-mail, WhatsApp i wideorozmowa w PJM. W formularzu klient sam wybiera, jak ma dostać odpowiedź.</span></li>
-    <li><b>Duży kontrast i większy tekst</b><span>Kolory spełniają wymagania WCAG, a przyciski A+ i Kontrast na górze strony działają od razu.</span></li>
-    <li><b>Prosty język i jasny układ</b><span>Krótkie zdania, wyraźne nagłówki, cała strona do obsłużenia klawiaturą.</span></li>
+    <li><b>Filmy w PJM z napisami</b><span>Powitanie, opis każdej wycieczki i opinie uczestników. Film ładuje się po kliknięciu, strona dalej jest szybka.</span></li>
+    <li><b>Kontakt bez telefonu</b><span>E-mail, WhatsApp i wideorozmowa w PJM. W formularzu klient sam wybiera, jak ma dostać odpowiedź.</span></li>
+    <li><b>Duży kontrast i większy tekst</b><span>Kolory spełniają wymagania WCAG, a przyciski A+ i Kontrast na górze strony działają od razu.</span></li>
+    <li><b>Prosty język i jasny układ</b><span>Krótkie zdania, wyraźne nagłówki, cała strona do obsłużenia klawiaturą.</span></li>
    </ul>
   </div>
   <div class="pjm-ramka">
    <button class="pjm yt" type="button" data-yt="diFy8SrV1Zc" aria-label="Odtwórz film: Opinie uczestników w PJM">
  <img src="img/filmy/opinie-uczestnikow-pjm-1280.webp" srcset="img/filmy/opinie-uczestnikow-pjm-640.webp 640w, img/filmy/opinie-uczestnikow-pjm-1280.webp 1280w" sizes="(max-width: 900px) 92vw, 50vw" width="1280" height="720" alt="" loading="lazy">
  <span class="gra" aria-hidden="true"></span>
- <span class="napis"><b>Opinie uczestników w PJM</b><small>film z napisami, nasi podróżni</small></span>
+ <span class="napis"><b>Opinie uczestników w PJM</b><small>film z napisami, nasi podróżni</small></span>
 </button>
-   <p class="google-op"><a class="btn btn-granat" href="opinie/">Zobacz opinie</a><a class="btn btn-obrys-g" href="https://g.page/r/CSYwWQus63HwEAE/review" target="_blank" rel="noopener">Opinie w Google</a></p>
+   <p class="google-op"><a class="btn btn-granat" href="opinie/">Zobacz opinie</a><a class="btn btn-obrys-g" href="https://g.page/r/CSYwWQus63HwEAE/review" target="_blank" rel="noopener">Opinie w Google</a></p>
   </div>
  </div>
 </section>
@@ -788,15 +797,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap">
   <div class="intro">
    <h2>Wszystko wokół podróży</h2>
-   <p>Poza wycieczkami pomagam też z dojazdem, parkingiem i tłumaczeniem. Każda usługa ma własną podstronę z formularzem zapytania.</p>
+   <p>Poza wycieczkami pomagam też z dojazdem, parkingiem i tłumaczeniem. Każda usługa ma własną podstronę z formularzem zapytania.</p>
   </div>
   <div class="uslugi">
-   <a class="usluga" href="parkingi/"><img src="img/parking-545.webp" width="545" height="340" alt="Parking przy lotnisku" loading="lazy"><div><h3>Parkingi</h3><p>Parkingi przy lotniskach w Polsce i Niemczech, z dowozem na terminal.</p></div></a>
-   <a class="usluga" href="transport/"><img src="img/transport-640.webp" width="640" height="426" alt="Pasażer w samochodzie" loading="lazy"><div><h3>Transport</h3><p>Bus z kierowcą dla grup od 8 osób: lotnisko, event, wyjazd firmowy.</p></div></a>
-   <a class="usluga" href="wynajem-aut/"><img src="img/auta-640.webp" width="640" height="427" alt="Kierowca w samochodzie" loading="lazy"><div><h3>Wynajem aut</h3><p>Nowe, ekonomiczne auta na wyjazd. Prowadzisz sam.</p></div></a>
-   <a class="usluga" href="wynajem-lokali/"><img src="img/lokale-640.webp" width="640" height="426" alt="Spotkanie w sali konferencyjnej" loading="lazy"><div><h3>Wynajem lokali</h3><p>Sale na szkolenie, rekrutację i spotkanie w centrum Warszawy.</p></div></a>
+   <a class="usluga" href="parkingi/"><img src="img/parking-545.webp" width="545" height="340" alt="Parking przy lotnisku" loading="lazy"><div><h3>Parkingi</h3><p>Parkingi przy lotniskach w Polsce i Niemczech, z dowozem na terminal.</p></div></a>
+   <a class="usluga" href="transport/"><img src="img/transport-640.webp" width="640" height="426" alt="Pasażer w samochodzie" loading="lazy"><div><h3>Transport</h3><p>Bus z kierowcą dla grup od 8 osób: lotnisko, event, wyjazd firmowy.</p></div></a>
+   <a class="usluga" href="wynajem-aut/"><img src="img/auta-640.webp" width="640" height="427" alt="Kierowca w samochodzie" loading="lazy"><div><h3>Wynajem aut</h3><p>Nowe, ekonomiczne auta na wyjazd. Prowadzisz sam.</p></div></a>
+   <a class="usluga" href="wynajem-lokali/"><img src="img/lokale-640.webp" width="640" height="426" alt="Spotkanie w sali konferencyjnej" loading="lazy"><div><h3>Wynajem lokali</h3><p>Sale na szkolenie, rekrutację i spotkanie w centrum Warszawy.</p></div></a>
   </div>
-  <p class="inne">A także: <a href="tlumaczenia-pjm/">tłumaczenia PJM</a>, bilety lotnicze i autokarowe, rezerwacje hoteli i transfery lotniskowe. <a href="o-firmie/">Więcej o firmie</a></p>
+  <p class="inne">A także: <a href="tlumaczenia-pjm/">tłumaczenia PJM</a>, bilety lotnicze i autokarowe, rezerwacje hoteli i transfery lotniskowe. <a href="o-firmie/">Więcej o firmie</a></p>
  </div>
 </section>
 
@@ -808,9 +817,9 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   </div>
   <div>
    <h2>Podróżuję tak samo jak Państwo</h2>
-   <p style="margin-top:18px">Nazywam się Marcin Hołownia. Od drugiego roku życia jestem osobą niedosłyszącą i biegle posługuję się polskim językiem migowym. Jestem dyplomowanym kierownikiem i pilotem wycieczek oraz rezydentem turystycznym.</p>
-   <p>Założyłem pierwszą w Polsce agencję turystyczną dla osób Głuchych i Słabosłyszących. Działam oficjalnie jako organizator turystyki, wpisany do Rejestru Organizatorów Turystyki i Pośredników pod numerem 3021. Odwiedziłem około 118 państw na całym świecie i ciągle dopisuję kolejne.</p>
-   <p class="cytat">„Świat jest pełen niezwykłych miejsc. Odkrywajmy go razem - bez barier!”</p>
+   <p style="margin-top:18px">Nazywam się Marcin Hołownia. Od drugiego roku życia jestem osobą niedosłyszącą i biegle posługuję się polskim językiem migowym. Jestem dyplomowanym kierownikiem i pilotem wycieczek oraz rezydentem turystycznym.</p>
+   <p>Założyłem pierwszą w Polsce agencję turystyczną dla osób Głuchych i Słabosłyszących. Działam oficjalnie jako organizator turystyki, wpisany do Rejestru Organizatorów Turystyki i Pośredników pod numerem 3021. Odwiedziłem około 118 państw na całym świecie i ciągle dopisuję kolejne.</p>
+   <p class="cytat">„Świat jest pełen niezwykłych miejsc. Odkrywajmy go razem - bez barier!”</p>
   </div>
  </div>
 </section>
@@ -819,29 +828,29 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="wrap kontakt">
   <div>
    <h2>Napisz, odpiszę</h2>
-   <p style="color:var(--tekst2);font-size:1.1rem;margin-top:16px">Najszybciej przez WhatsApp albo e-mail. Na wideorozmowie porozmawiamy w PJM.</p>
+   <p style="color:var(--tekst2);font-size:1.1rem;margin-top:16px">Najszybciej przez WhatsApp albo e-mail. Na wideorozmowie porozmawiamy w PJM.</p>
    <ul class="kanaly">
-    <li><a href="https://wa.me/48690394201"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 13 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 9c.5 3 3 6 7 7l1.3-1.6-2-1-1 .8c-1.2-.5-2.3-1.6-2.8-2.8l.8-1-1-2z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+48 690 394 201 · wiadomości i wideo</small></span></a></li>
+    <li><a href="https://wa.me/48690394201"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 3a10 10 0 0 0-8.7 15l-1.3 5 5.1-1.3A10 10 0 1 0 13 3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9.5 9c.5 3 3 6 7 7l1.3-1.6-2-1-1 .8c-1.2-.5-2.3-1.6-2.8-2.8l.8-1-1-2z" fill="currentColor"/></svg><span><b>WhatsApp</b><small>+48 690 394 201 · wiadomości i wideo</small></span></a></li>
     <li><a href="mailto:biuro@deaftravelmartins.com"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6" width="20" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 8l9 6 9-6" fill="none" stroke="currentColor" stroke-width="2"/></svg><span><b>E-mail</b><small>biuro@deaftravelmartins.com</small></span></a></li>
-    <li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.5 21v-7h2.3l.3-2.6h-2.6V9.8c0-.8.3-1.2 1.3-1.2h1.4V6.3c-.3 0-1.1-.1-2-.1-2 0-3.2 1.2-3.2 3.3v1.9H9.8V14H12v7" fill="currentColor"/></svg><span><b>Facebook</b><small>nowe wyjazdy i relacje z podróży</small></span></a></li>
-    <li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="8" r="1.2" fill="currentColor"/></svg><span><b>Instagram</b><small>zdjęcia i filmy z wyjazdów</small></span></a></li>
-    <li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6.5" width="20" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10v6l5-3z" fill="currentColor"/></svg><span><b>YouTube</b><small>filmy w PJM i relacje z wyjazdów</small></span></a></li>
+    <li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><circle cx="13" cy="13" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14.5 21v-7h2.3l.3-2.6h-2.6V9.8c0-.8.3-1.2 1.3-1.2h1.4V6.3c-.3 0-1.1-.1-2-.1-2 0-3.2 1.2-3.2 3.3v1.9H9.8V14H12v7" fill="currentColor"/></svg><span><b>Facebook</b><small>nowe wyjazdy i relacje z podróży</small></span></a></li>
+    <li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="4" y="4" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="13" cy="13" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="8" r="1.2" fill="currentColor"/></svg><span><b>Instagram</b><small>zdjęcia i filmy z wyjazdów</small></span></a></li>
+    <li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="3" y="6.5" width="20" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M11 10v6l5-3z" fill="currentColor"/></svg><span><b>YouTube</b><small>filmy w PJM i relacje z wyjazdów</small></span></a></li>
    </ul>
-   <p class="adres">Obsługę klientów prowadzimy online.<br>Adres rejestrowy i korespondencyjny: al. Jana Pawła II 27, 00-867 Warszawa</p>
+   <p class="adres">Obsługę klientów prowadzimy online.<br>Adres rejestrowy i korespondencyjny: al. Jana Pawła II 27, 00-867 Warszawa</p>
   </div>
   <form class="formularz" id="kontaktf" novalidate>
-   <h3>Zapytanie o wyjazd</h3>
-   <p class="m">Szukasz czegoś konkretnego? Napisz, gdzie i kiedy chcesz jechać.</p>
+   <h3>Zapytanie o wyjazd</h3>
+   <p class="m">Szukasz czegoś konkretnego? Napisz, gdzie i kiedy chcesz jechać.</p>
    <div class="dwa">
     <div class="pole"><label for="k-imie">Imię</label><input id="k-imie" autocomplete="given-name"></div>
     <div class="pole"><label for="k-mail">E-mail</label><input id="k-mail" type="email" autocomplete="email"></div>
    </div>
    <div class="pole"><label for="k-tresc">Wiadomość</label><textarea id="k-tresc" rows="4"></textarea></div>
    <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend>
-    <label><input type="radio" name="k2" checked> e-mail</label><label><input type="radio" name="k2"> WhatsApp</label><label><input type="radio" name="k2"> wideorozmowa w PJM</label>
+    <label><input type="radio" name="k2" checked> e-mail</label><label><input type="radio" name="k2"> WhatsApp</label><label><input type="radio" name="k2"> wideorozmowa w PJM</label>
    </fieldset>
    <button class="btn btn-czerw" type="submit">Wyślij</button>
-   <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
+   <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
   </form>
  </div>
 </section>
@@ -852,15 +861,11 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="kol">
    <div>
     <img class="logo-stopka" src="img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
-    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
-    <p>al. Jana Pawła II 27<br>00-867 Warszawa</p>
-    <p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p>
-    <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
-    <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
+    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
    </div>
    <div>
     <h3>Podróże</h3>
-    <ul><li><a href="wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="opinie/">Opinie</a></li><li><a href="aktualnosci/">Aktualności</a></li></ul>
+    <ul><li><a href="wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="opinie/">Opinie</a></li><li><a href="aktualnosci/">Aktualności</a></li></ul>
    </div>
    <div>
     <h3>Usługi</h3>
@@ -868,8 +873,14 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="o-firmie/">O firmie</a></li><li><a href="o-mnie/">O mnie</a></li><li><a href="faq/">FAQ</a></li><li><a href="regulamin/">Regulamin</a></li><li><a href="polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="kontakt/">Kontakt</a></li></ul>
+    <ul><li><a href="o-firmie/">O firmie</a></li><li><a href="o-mnie/">O mnie</a></li><li><a href="faq/">FAQ</a></li><li><a href="regulamin/">Regulamin</a></li><li><a href="polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="kontakt/">Kontakt</a></li></ul>
    </div>
+  </div>
+  <div class="stopka-pas">
+   <div class="sp-adres"><p>al. Jana Pawła II 27<br>00-867 Warszawa</p></div>
+   <div class="sp-kontakt"><p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p></div>
+   <div class="sp-soc"><ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul></div>
+   <div class="sp-espt"><p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p></div>
   </div>
   <div class="dol">
    <span>© 2026 DEAF TRAVEL MARTIN’S · NIP 545-168-23-75<br><small>Zdjęcie Navagio: dronepicr, CC BY 2.0</small></span>
@@ -877,7 +888,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  </div>
 </footer>
 
-<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
+<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
 <div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
 <script>
 (function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();

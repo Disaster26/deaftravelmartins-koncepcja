@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow" data-podglad>
-<title>Tłumaczenia PJM dla firm, urzędów i instytucji, Warszawa | DEAF TRAVEL MARTIN'S</title>
+<title>Tłumaczenia PJM dla firm, urzędów i instytucji, Warszawa | DEAF TRAVEL MARTIN'S</title>
 <meta name="description" content="Profesjonalne tłumaczenia Polskiego Języka Migowego (PJM) dla klientów indywidualnych, firm, urzędów, instytucji publicznych i organizacji pozarządowych. Stacjonarnie i online.">
 <meta name="theme-color" content="#1B1357">
 <link rel="icon" href="../favicon.png" type="image/png">
@@ -580,6 +580,15 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 @media (max-width:980px){.zam{grid-template-columns:minmax(0,1fr)}}
 .dwa>*,.trzy>*,.pole{min-width:0}
 .pole input,.pole select,.pole textarea{max-width:100%;min-width:0}
+
+/* stopka: pas kontaktowy pod kolumnami */
+.stopka-pas{display:grid;grid-template-columns:auto auto auto 1fr;gap:20px 48px;align-items:center;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.14)}
+.stopka-pas p{margin:0}
+.stopka-pas .sp-espt{justify-self:end}
+.stopka-pas .soc{margin:0}
+@media (max-width:1000px){.stopka-pas{grid-template-columns:1fr 1fr}.stopka-pas .sp-espt{justify-self:start}}
+@media (max-width:560px){.stopka-pas{grid-template-columns:1fr}}
+.intro p+p{margin-top:12px}
 /* tlumaczenia PJM */
 .dla-kogo{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0;padding:0;list-style:none}
 .dla-kogo li{background:var(--szary);color:var(--granat);font-weight:700;font-size:.92rem;border-radius:999px;padding:8px 14px}
@@ -602,7 +611,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 </style>
 </head>
 <body>
-<a class="skip" href="#tresc">Przejdź do treści</a>
+<a class="skip" href="#tresc">Przejdź do treści</a>
 
 <header class="top">
  <div class="wrap">
@@ -611,7 +620,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    <span>DEAF TRAVEL<br>MARTIN’S</span>
   </a>
   <ul class="menu" id="menu">
-   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/" aria-current="page">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../regulamin/">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
+   <li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="../tlumaczenia-pjm/" aria-current="page">Tłumaczenia PJM</a></li><li class="ma-pod"><a href="../#uslugi">Usługi<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../parkingi/">Parkingi</a></li><li><a href="../transport/">Transport</a></li><li><a href="../wynajem-aut/">Wynajem aut</a></li><li><a href="../wynajem-lokali/">Wynajem lokali</a></li></ul></li><li><a href="#" class="ubezp" title="Przekierowanie na stronę ubezpieczeń">Ubezpieczenia&nbsp;&#8599;</a></li><li class="ma-pod"><a href="../o-firmie/">O firmie<span class="strz" aria-hidden="true">&#9662;</span></a><ul class="pod"><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../regulamin/">Regulamin</a></li></ul></li><li><a href="../opinie/">Opinie</a></li><li><a href="../kontakt/">Kontakt</a></li>
   </ul>
   <div class="dost" role="group" aria-label="Ustawienia czytelności">
    <button type="button" id="b-duzy" aria-pressed="false" title="Większy tekst">A+</button>
@@ -628,69 +637,69 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div>
    <nav class="okruchy" aria-label="Jesteś tutaj"><a href="../">Strona główna</a><span aria-hidden="true">›</span><b>Tłumaczenia PJM</b></nav>
    <h1>Profesjonalne tłumaczenia Polskiego Języka Migowego (PJM)</h1>
-   <p class="lead">Komunikacja bez barier - zrozumienie, dostępność i profesjonalizm.</p>
-   <div class="cta"><a class="btn btn-czerw" href="#zapytaj">Zapytaj o usługę</a><a class="btn btn-obrys" href="https://wa.me/48690394201">Napisz na WhatsApp</a></div>
+   <p class="lead">Komunikacja bez barier - zrozumienie, dostępność i profesjonalizm.</p>
+   <div class="cta"><a class="btn btn-czerw" href="#zapytaj">Zapytaj o usługę</a><a class="btn btn-obrys" href="https://wa.me/48690394201">Napisz na WhatsApp</a></div>
   </div>
   <div class="fot"><div class="pjm-ramka"><button class="pjm" type="button" aria-label="Odtwórz film w PJM: Tłumaczenia PJM - przedstawienie">
  <img src="../img/marcin-pjm2-1200.webp" width="1200" height="900" alt="" loading="lazy" style="aspect-ratio:4/3">
  <span class="gra" aria-hidden="true"></span>
- <span class="napis"><b>Tłumaczenia PJM - przedstawienie</b><small>Marcin Hołownia · film z napisami</small></span>
- <span class="info">Tu odtworzy się film w PJM, w którym przedstawia Pan swoje usługi tłumaczeniowe.</span>
+ <span class="napis"><b>Tłumaczenia PJM - przedstawienie</b><small>Marcin Hołownia · film z napisami</small></span>
+ <span class="info">Tu odtworzy się film w PJM, w którym przedstawia Pan swoje usługi tłumaczeniowe.</span>
 </button></div></div>
  </div>
 </section>
 <section>
  <div class="wrap dwie">
-  <div class="tekst"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Komunikacja bez barier</h2>
-   <p>Od drugiego roku życia jestem osobą niedosłyszącą i biegle posługuję się Polskim Językiem Migowym (PJM). Korzystam z aparatów słuchowych, a moje osobiste i zawodowe doświadczenia pozwalają mi rozumieć potrzeby komunikacyjne zarówno osób Głuchych i słabosłyszących, jak i słyszących.</p>
-   <p>Posiadam wieloletnie doświadczenie w tłumaczeniu spotkań, rozmów oraz wydarzeń o różnorodnej tematyce.</p>
-   <p>Moim celem jest zapewnienie sprawnej, komfortowej i dostępnej komunikacji, z zachowaniem profesjonalizmu, poufności oraz indywidualnego podejścia do każdego klienta.</p>
+  <div class="tekst"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Komunikacja bez barier</h2>
+   <p>Od drugiego roku życia jestem osobą niedosłyszącą i biegle posługuję się Polskim Językiem Migowym (PJM). Korzystam z aparatów słuchowych, a moje osobiste i zawodowe doświadczenia pozwalają mi rozumieć potrzeby komunikacyjne zarówno osób Głuchych i słabosłyszących, jak i słyszących.</p>
+   <p>Posiadam wieloletnie doświadczenie w tłumaczeniu spotkań, rozmów oraz wydarzeń o różnorodnej tematyce.</p>
+   <p>Moim celem jest zapewnienie sprawnej, komfortowej i dostępnej komunikacji, z zachowaniem profesjonalizmu, poufności oraz indywidualnego podejścia do każdego klienta.</p>
   </div>
-  <div class="tekst"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Dla kogo</h2>
-   <p>Swoje usługi kieruję do klientów indywidualnych, przedsiębiorstw, instytucji publicznych, organizacji pozarządowych oraz organizatorów wydarzeń.</p>
-   <ul class="dla-kogo"><li>klienci indywidualni</li><li>przedsiębiorstwa</li><li>urzędy i instytucje publiczne</li><li>organizacje pozarządowe</li><li>organizatorzy wydarzeń</li></ul>
-   <p style="margin-top:20px">Tłumaczenia realizuję stacjonarnie oraz online. Działam przede wszystkim na terenie Warszawy i województwa mazowieckiego, a po wcześniejszym uzgodnieniu również na terenie całej Polski.</p>
+  <div class="tekst"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Dla kogo</h2>
+   <p>Swoje usługi kieruję do klientów indywidualnych, przedsiębiorstw, instytucji publicznych, organizacji pozarządowych oraz organizatorów wydarzeń.</p>
+   <ul class="dla-kogo"><li>klienci indywidualni</li><li>przedsiębiorstwa</li><li>urzędy i instytucje publiczne</li><li>organizacje pozarządowe</li><li>organizatorzy wydarzeń</li></ul>
+   <p style="margin-top:20px">Tłumaczenia realizuję stacjonarnie oraz online. Działam przede wszystkim na terenie Warszawy i województwa mazowieckiego, a po wcześniejszym uzgodnieniu również na terenie całej Polski.</p>
   </div>
  </div>
 </section>
 <section class="szare">
  <div class="wrap">
   <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Zakres usług tłumaczeniowych</h2></div>
-  <ul class="lista-o zakres"><li>Spotkania w urzędach i instytucjach publicznych.</li><li>Spotkania w bankach i kancelariach notarialnych.</li><li>Spotkania z adwokatami i radcami prawnymi.</li><li>Wizyty lekarskie i konsultacje medyczne.</li><li>Spotkania biznesowe i negocjacje.</li><li>Konferencje, kongresy i szkolenia.</li><li>Warsztaty, prezentacje i spotkania firmowe.</li><li>Rozmowy kwalifikacyjne.</li><li>Wydarzenia kulturalne, sportowe i turystyczne.</li><li>Spotkania rodzinne i sprawy prywatne.</li><li>Tłumaczenia podczas wyjazdów krajowych i zagranicznych.</li><li>Tłumaczenia online przez WhatsApp lub Google Meet.</li></ul>
+  <ul class="lista-o zakres"><li>Spotkania w urzędach i instytucjach publicznych.</li><li>Spotkania w bankach i kancelariach notarialnych.</li><li>Spotkania z adwokatami i radcami prawnymi.</li><li>Wizyty lekarskie i konsultacje medyczne.</li><li>Spotkania biznesowe i negocjacje.</li><li>Konferencje, kongresy i szkolenia.</li><li>Warsztaty, prezentacje i spotkania firmowe.</li><li>Rozmowy kwalifikacyjne.</li><li>Wydarzenia kulturalne, sportowe i turystyczne.</li><li>Spotkania rodzinne i sprawy prywatne.</li><li>Tłumaczenia podczas wyjazdów krajowych i zagranicznych.</li><li>Tłumaczenia online przez WhatsApp lub Google Meet.</li></ul>
  </div>
 </section>
 <section>
  <div class="wrap">
-  <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Dlaczego warto skorzystać z moich usług?</h2></div>
+  <div class="intro"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Dlaczego warto skorzystać z moich usług?</h2></div>
   <div class="kafle rowne">
-   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M9 14l-1.5 7 4.5-2.4 4.5 2.4-1.5-7"/><path d="M10 9l1.4 1.4L14.2 7.6"/></svg></span><h3>Doświadczenie</h3><p>Wieloletnie doświadczenie w tłumaczeniu spotkań, rozmów oraz wydarzeń o różnorodnej tematyce.</p></div>
-   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Poufność i zaufanie</h3><p>Poszanowanie prywatności oraz poufności przekazywanych informacji.</p></div>
-   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.2l2.5 2.5 5-5"/></svg></span><h3>Profesjonalizm i jakość</h3><p>Rzetelne i staranne tłumaczenie dostosowane do charakteru spotkania.</p></div>
-   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 11.5l3.5-4 3 1.2 3-1.7 3 1 3.5-.8 3 4.3"/><path d="M5.5 12.5l4.8 4.8a1.3 1.3 0 0 0 1.9-1.9M12.2 15.4l1.4 1.4a1.3 1.3 0 0 0 1.9-1.9l-1.4-1.4M15.1 14.5a1.3 1.3 0 0 0 1.9-1.9L12.5 8.1 10 9.9a1.5 1.5 0 0 1-2-2.2"/></svg></span><h3>Indywidualne podejście</h3><p>Usługi dopasowane do potrzeb klienta i sytuacji komunikacyjnej.</p></div>
-   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="13" rx="2.2"/><path d="M3.5 9.5h17M15 14h2.5"/><path d="M6 6l9-2.5 1 2.5"/></svg></span><h3>Przejrzyste warunki cenowe</h3><p>Indywidualna wycena i jasne warunki współpracy przed realizacją zlecenia.</p></div>
-   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="12.5" height="11" rx="2"/><path d="M15.5 10.5l5-3v9l-5-3z"/></svg></span><h3>Stacjonarnie i online</h3><p>Tłumaczenia osobiste na terenie Polski oraz zdalne wideorozmowy w PJM.</p></div>
+   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M9 14l-1.5 7 4.5-2.4 4.5 2.4-1.5-7"/><path d="M10 9l1.4 1.4L14.2 7.6"/></svg></span><h3>Doświadczenie</h3><p>Wieloletnie doświadczenie w tłumaczeniu spotkań, rozmów oraz wydarzeń o różnorodnej tematyce.</p></div>
+   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Poufność i zaufanie</h3><p>Poszanowanie prywatności oraz poufności przekazywanych informacji.</p></div>
+   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8.3 12.2l2.5 2.5 5-5"/></svg></span><h3>Profesjonalizm i jakość</h3><p>Rzetelne i staranne tłumaczenie dostosowane do charakteru spotkania.</p></div>
+   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 11.5l3.5-4 3 1.2 3-1.7 3 1 3.5-.8 3 4.3"/><path d="M5.5 12.5l4.8 4.8a1.3 1.3 0 0 0 1.9-1.9M12.2 15.4l1.4 1.4a1.3 1.3 0 0 0 1.9-1.9l-1.4-1.4M15.1 14.5a1.3 1.3 0 0 0 1.9-1.9L12.5 8.1 10 9.9a1.5 1.5 0 0 1-2-2.2"/></svg></span><h3>Indywidualne podejście</h3><p>Usługi dopasowane do potrzeb klienta i sytuacji komunikacyjnej.</p></div>
+   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="13" rx="2.2"/><path d="M3.5 9.5h17M15 14h2.5"/><path d="M6 6l9-2.5 1 2.5"/></svg></span><h3>Przejrzyste warunki cenowe</h3><p>Indywidualna wycena i jasne warunki współpracy przed realizacją zlecenia.</p></div>
+   <div class="kafel"><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6.5" width="12.5" height="11" rx="2"/><path d="M15.5 10.5l5-3v9l-5-3z"/></svg></span><h3>Stacjonarnie i online</h3><p>Tłumaczenia osobiste na terenie Polski oraz zdalne wideorozmowy w PJM.</p></div>
   </div>
-  <p class="haslo-k">Zapraszam do współpracy - wspólnie przełamujmy bariery komunikacyjne!</p>
+  <p class="haslo-k">Zapraszam do współpracy - wspólnie przełamujmy bariery komunikacyjne!</p>
  </div>
 </section>
 <section id="zapytaj" class="szare">
  <div class="wrap dwie">
-  <div class="tekst"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Zapytaj o szczegóły</h2><p>Napisz, czego potrzebujesz. Odpowiem e-mailem, na WhatsAppie albo umówimy wideorozmowę w PJM. Nie trzeba dzwonić.</p>
+  <div class="tekst"><svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg><h2>Zapytaj o szczegóły</h2><p>Napisz, czego potrzebujesz. Odpowiem e-mailem, na WhatsAppie albo umówimy wideorozmowę w PJM. Nie trzeba dzwonić.</p>
    <ul class="lista-o"><li>WhatsApp: <a href="https://wa.me/48690394201">+48 690 394 201</a></li><li>E-mail: <a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></li></ul>
   </div>
   <form class="formularz" id="tl" novalidate>
  <h3>Zamów tłumaczenie</h3>
- <p class="m">Podaj datę, miejsce i rodzaj spotkania. Wycenę przygotuję przed zleceniem.</p>
+ <p class="m">Podaj datę, miejsce i rodzaj spotkania. Wycenę przygotuję przed zleceniem.</p>
  <div class="dwa">
-  <div class="pole"><label for="tl-imie">Imię i nazwisko</label><input id="tl-imie" autocomplete="name"></div>
+  <div class="pole"><label for="tl-imie">Imię i nazwisko</label><input id="tl-imie" autocomplete="name"></div>
   <div class="pole"><label for="tl-mail">E-mail</label><input id="tl-mail" type="email" autocomplete="email"></div>
  </div>
- <div class="dwa"><div class="pole"><label for="tl-firma">Firma lub instytucja (opcjonalnie)</label><input id="tl-firma" autocomplete="organization"></div><div class="pole"><label for="tl-forma">Forma tłumaczenia</label><select id="tl-forma"><option>stacjonarnie</option><option>online (WhatsApp lub Google Meet)</option></select></div></div><div class="dwa"><div class="pole"><label for="tl-data">Data i godzina</label><input id="tl-data" type="datetime-local"></div><div class="pole"><label for="tl-miejsce">Miejsce</label><input id="tl-miejsce" placeholder="np. Warszawa, urząd dzielnicy"></div></div>
+ <div class="dwa"><div class="pole"><label for="tl-firma">Firma lub instytucja (opcjonalnie)</label><input id="tl-firma" autocomplete="organization"></div><div class="pole"><label for="tl-forma">Forma tłumaczenia</label><select id="tl-forma"><option>stacjonarnie</option><option>online (WhatsApp lub Google Meet)</option></select></div></div><div class="dwa"><div class="pole"><label for="tl-data">Data i godzina</label><input id="tl-data" type="datetime-local"></div><div class="pole"><label for="tl-miejsce">Miejsce</label><input id="tl-miejsce" placeholder="np. Warszawa, urząd dzielnicy"></div></div>
  <div class="pole"><label for="tl-tresc">Wiadomość</label><textarea id="tl-tresc" rows="4" placeholder="np. spotkanie w banku, ok. 1 godziny"></textarea></div>
- <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend><label><input type="radio" name="tl-k" checked> e-mail</label><label><input type="radio" name="tl-k"> WhatsApp</label><label><input type="radio" name="tl-k"> wideorozmowa w PJM</label></fieldset>
- <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="../polityka-prywatnosci/">polityce prywatności</a>.</span></label>
+ <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend><label><input type="radio" name="tl-k" checked> e-mail</label><label><input type="radio" name="tl-k"> WhatsApp</label><label><input type="radio" name="tl-k"> wideorozmowa w PJM</label></fieldset>
+ <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="../polityka-prywatnosci/">polityce prywatności</a>.</span></label>
  <button class="btn btn-czerw" type="submit">Wyślij zamówienie</button>
- <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
+ <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
 </form>
  </div>
 </section>
@@ -701,15 +710,11 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
   <div class="kol">
    <div>
     <img class="logo-stopka" src="../img/logo-dtm-biale-360.png" width="360" height="397" alt="DEAF TRAVEL MARTIN’S" loading="lazy">
-    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
-    <p>al. Jana Pawła II 27<br>00-867 Warszawa</p>
-    <p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p>
-    <p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
-    <ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul>
+    <p>Biuro podróży dostępne dla wszystkich - osób Głuchych, słabosłyszących oraz słyszących. Zarejestrowany organizator turystyki, wpis nr 3021.</p>
    </div>
    <div>
     <h3>Podróże</h3>
-    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
+    <ul><li><a href="../wycieczki-wlasne/">Wycieczki własne</a></li><li><a href="../wakacje-na-zamowienie/">Wakacje na zamówienie</a></li><li><a href="#" class="ubezp">Ubezpieczenia</a></li><li><a href="../opinie/">Opinie</a></li><li><a href="../aktualnosci/">Aktualności</a></li></ul>
    </div>
    <div>
     <h3>Usługi</h3>
@@ -717,8 +722,14 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
+    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
    </div>
+  </div>
+  <div class="stopka-pas">
+   <div class="sp-adres"><p>al. Jana Pawła II 27<br>00-867 Warszawa</p></div>
+   <div class="sp-kontakt"><p><a href="https://wa.me/48690394201">WhatsApp +48 690 394 201</a><br><a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p></div>
+   <div class="sp-soc"><ul class="soc"><li><a href="https://www.facebook.com/BiuroPodrozyDEAFTRAVELMARTINS" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.4 1.5-1.4h1.5V4.5c-.3 0-1.2-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.4H8.2v3h2.5V21" fill="currentColor"/></svg></a></li><li><a href="https://www.instagram.com/deaftravelmartins/" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="16.6" cy="7.4" r="1.1" fill="currentColor"/></svg></a></li><li><a href="https://www.youtube.com/@DEAFTRAVELMARTINS" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 9.5v5l4.3-2.5z" fill="currentColor"/></svg></a></li></ul></div>
+   <div class="sp-espt"><p class="espt-stopka"><a href="https://espt.pl/" target="_blank" rel="noopener"><img src="../img/espt-logo.webp" width="295" height="300" alt="Logo ESPT" loading="lazy"><span><b>Członek ESPT</b><small>Europejskie Stowarzyszenie Przedsiębiorców Turystycznych</small></span></a></p></div>
   </div>
   <div class="dol">
    <span>© 2026 DEAF TRAVEL MARTIN’S · NIP 545-168-23-75<br><small>Zdjęcie Navagio: dronepicr, CC BY 2.0</small></span>
@@ -726,7 +737,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  </div>
 </footer>
 
-<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
+<div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
 <div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
 <script>
 (function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();
