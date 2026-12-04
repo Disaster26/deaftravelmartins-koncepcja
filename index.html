@@ -209,6 +209,7 @@ section{padding:clamp(64px,8vw,110px) 0;overflow-x:clip}
 .cechy li{padding:18px 0;border-bottom:1px solid var(--linia)}
 .cechy b{display:block;font:700 1.08rem/1.3 Montserrat,sans-serif;color:var(--granat);margin-bottom:4px}
 .cechy span{color:var(--tekst2)}
+.haslo-d{margin:18px 0 0;font:700 .95rem/1.4 Montserrat,sans-serif;color:var(--czerwien-t);letter-spacing:.02em}
 @media (max-width:900px){.dostepnosc{grid-template-columns:1fr;gap:40px}}
 
 /* usługi */
@@ -469,6 +470,22 @@ html.kontrast .partnerzy li{border-color:#000}
 .artykul .lead2{font:700 1.2rem/1.45 Montserrat,sans-serif;color:var(--granat);margin-top:0}
 .artykul .podpis-wpisu{margin-top:30px;font-weight:700;color:var(--granat)}
 .artykul .podpis-wpisu small{display:block;font-weight:400;color:var(--tekst2)}
+.artykul .lista-o{margin-top:12px}
+.artykul .cytat-w{font:700 1.25rem/1.4 Montserrat,sans-serif;color:var(--czerwien-t);margin:22px 0 4px}
+.artykul .adn-arch{font-size:.9rem;font-style:italic;margin-top:18px}
+.ph.akt h1{font-size:clamp(1.6rem,3.3vw,2.55rem);max-width:30ch}
+.galeria-w{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:16px}
+.galeria-w a{display:block;border-radius:10px;overflow:hidden;background:var(--szary)}
+.galeria-w img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .25s}
+.galeria-w a:hover img{transform:scale(1.03)}
+.lb{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;overflow:visible}
+.lb::backdrop{background:rgba(10,8,30,.92)}
+.lb img{display:block;width:auto;height:auto;border-radius:8px}
+.lb-nr{color:#fff;text-align:center;margin:8px 0 0;font-weight:700}
+.lb button{position:fixed;background:rgba(255,255,255,.14);color:#fff;border:0;border-radius:50%;width:48px;height:48px;font-size:2rem;line-height:1;cursor:pointer}
+.lb button:hover,.lb button:focus-visible{background:var(--czerwien-t)}
+.lb-x{top:14px;right:14px}.lb-p{left:10px;top:50%;transform:translateY(-50%)}.lb-n{right:10px;top:50%;transform:translateY(-50%)}
+@media (prefers-reduced-motion:reduce){.galeria-w img{transition:none}}
 .info-org{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin:18px 0 0;font-size:.98rem}
 .info-org dt{color:var(--tekst2)}
 .info-org dd{margin:0;font-weight:600;color:var(--granat)}
@@ -820,14 +837,17 @@ html.kontrast .omnie .karta-mh p,html.kontrast .km-siatka small{color:#000}
  <div class="wrap dostepnosc">
   <div>
    <svg class="luk" viewBox="0 0 120 26" aria-hidden="true"><path d="M3 22 C30 2 90 2 117 18" fill="none" stroke="#EE0D0D" stroke-width="3" stroke-linecap="round"/></svg>
-   <h2>Strona do oglądania, nie do słuchania</h2>
-   <p style="color:var(--tekst2);font-size:1.1rem;margin-top:16px">Osoba Głucha ma tu znaleźć wszystko bez dzwonienia i bez zgadywania. Dlatego każda ważna informacja jest i w PJM, i tekstem.</p>
-   <ul class="cechy">
-    <li><b>Filmy w PJM z napisami</b><span>Powitanie, opis każdej wycieczki i opinie uczestników. Film ładuje się po kliknięciu, strona dalej jest szybka.</span></li>
-    <li><b>Kontakt bez telefonu</b><span>E-mail, WhatsApp i wideorozmowa w PJM. W formularzu klient sam wybiera, jak ma dostać odpowiedź.</span></li>
-    <li><b>Duży kontrast i większy tekst</b><span>Kolory spełniają wymagania WCAG, a przyciski A+ i Kontrast na górze strony działają od razu.</span></li>
-    <li><b>Prosty język i jasny układ</b><span>Krótkie zdania, wyraźne nagłówki, cała strona do obsłużenia klawiaturą.</span></li>
-   </ul>
+    <h2>Turystyka bez barier komunikacyjnych</h2>
+    <p style="color:var(--tekst2);font-size:1.1rem;margin-top:16px">DEAF TRAVEL MARTIN’S to nowoczesne biuro podróży otwarte dla wszystkich – osób Głuchych, słabosłyszących oraz słyszących.</p>
+    <p style="color:var(--tekst2);font-size:1.1rem;margin:10px 0 0">Zapewniamy dostępność informacji, profesjonalną obsługę oraz możliwość komunikacji w Polskim Języku Migowym (PJM).</p>
+    <ul class="cechy" style="margin-top:22px">
+     <li><b>Filmy w PJM z napisami</b><span>Materiały informacyjne, prezentacje wycieczek oraz opinie uczestników w Polskim Języku Migowym z napisami w języku polskim.</span></li>
+     <li><b>Kontakt bez barier komunikacyjnych</b><span>Kontakt przez e-mail, SMS, WhatsApp oraz wideorozmowy w PJM za pośrednictwem WhatsAppa lub Google Meet. Każdy klient może wybrać dogodną dla siebie formę komunikacji.</span></li>
+     <li><b>Dostępność cyfrowa</b><span>Czytelny tekst, odpowiedni kontrast kolorystyczny oraz możliwość powiększenia czcionki, zwiększające komfort korzystania ze strony internetowej.</span></li>
+     <li><b>Przejrzysta i intuicyjna obsługa</b><span>Prosty język, wyraźne nagłówki, czytelne informacje oraz łatwy dostęp do ofert, formularzy i rezerwacji.</span></li>
+     <li><b>Indywidualne podejście do każdego klienta</b><span>Uwzględniamy potrzeby i preferencje naszych klientów, dbając o komfort komunikacji, profesjonalną obsługę oraz bezpieczeństwo podróży.</span></li>
+    </ul>
+    <p class="haslo-d">Bez barier | Komfort | Dostępność | Profesjonalizm</p>
   </div>
   <div class="pjm-ramka">
    <button class="pjm yt" type="button" data-yt="diFy8SrV1Zc" aria-label="Odtwórz film: Opinie uczestników w PJM">
