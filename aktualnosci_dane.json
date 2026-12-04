@@ -79,7 +79,8 @@
   "watek": "1a23e93e4f34a4e5",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "podroz-do-kijowa-wspanialy-weekend-na-ukrainie",
@@ -350,7 +351,8 @@
   "watek": "1a23e9902a922ed9",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "o-turystyce-w-miedzynarodowym-towarzystwie-dtm",
@@ -417,7 +419,8 @@
   "watek": "1a23e9bda7e0c073",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "niezapomniane-chwile-we-lwowie",
@@ -602,7 +605,8 @@
   "watek": "1a23e9f0f70e05da",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "pamietne-wczasy-seniorow-w-dubaju",
@@ -1081,7 +1085,8 @@
   "watek": "1a23ea71f6b7a7d7",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "nip-nabywcy-na-paragonie-zmiana-przepisow",
@@ -1122,7 +1127,8 @@
   "watek": "1a23eaa85f691b27",
   "okladka": [
    450
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "sylwester-w-gorach-w-soli-k-rajczy-30-12-2019-03-01-2020",
@@ -1347,7 +1353,8 @@
   "watek": "1a23eadd4785dc35",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "visit-cyprus-2026",
@@ -1395,7 +1402,8 @@
   "okladka": [
    640,
    1280
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "arabian-travel-market-dubai-2026",
@@ -1472,7 +1480,8 @@
   "watek": "1a23eb3dfd096cf0",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "spotkanie-pzg-lodz-2026",
@@ -1542,8 +1551,10 @@
   ],
   "watek": "1a23eb8df9da49d7",
   "okladka": [
-   640
-  ]
+   640,
+   1280
+  ],
+  "okladka_nr": 2
  },
  {
   "slug": "certyfikat-uznania-city-seasons-towers-dubaj",
@@ -1593,7 +1604,8 @@
   "watek": "1a23eb0a5fda68c0",
   "okladka": [
    640
-  ]
+  ],
+  "okladka_nr": 1
  },
  {
   "slug": "study-tour-szczecin-dostepny-2026",
@@ -1762,6 +1774,7 @@
   "okladka": [
    640,
    1280
-  ]
+  ],
+  "okladka_nr": 11
  }
 ]
