@@ -596,6 +596,35 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 .lista-o.zakres li{break-inside:avoid;margin-bottom:12px}
 @media (max-width:760px){.lista-o.zakres{columns:1}}
 
+/* baner cookies z ustawieniami */
+.cookies{display:block;max-width:520px;padding:18px 18px 14px}
+.cookies .ck-t{font:700 1.05rem/1.3 Montserrat,sans-serif;color:var(--granat);margin:0 0 6px}
+.cookies p{margin:0 0 12px;line-height:1.5}
+.cookies .ck-btn{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cookies .ck-btn button,.cookies #ck-zapisz{width:100%;border-radius:999px}
+.cookies #ck-odrzuc{background:#fff;color:var(--granat);border:2px solid var(--granat)}
+.cookies .ck-link{display:block;width:100%;margin:10px 0 0;background:none;color:var(--granat);border:0;text-decoration:underline;text-underline-offset:3px}
+.cookies .ck-panel{border-top:1px solid #e4e2ef;margin-top:12px;padding-top:12px}
+.cookies .ck-panel label{display:flex;gap:10px;align-items:flex-start;margin:0 0 10px;font-size:.88rem;line-height:1.45}
+.cookies .ck-panel input{width:18px;height:18px;margin-top:2px;accent-color:var(--granat);flex:none}
+.cookies .ck-linki{margin:10px 0 0;font-size:.82rem;text-align:center}
+.cookies .ck-linki a{color:var(--tekst2)}
+@media (max-width:420px){.cookies .ck-btn{grid-template-columns:1fr}}
+footer .ck-otworz{background:none;border:0;padding:0;color:inherit;font:inherit;cursor:pointer;text-align:left}
+footer .ck-otworz:hover{text-decoration:underline}
+.zgody{margin:4px 0 16px}
+.zgody .zgoda{margin-bottom:8px}
+.zgoda-info{font-size:.8rem;color:var(--tekst2);margin:0 0 12px 28px;line-height:1.45}
+.zgoda-tyt{font:700 .9rem/1.3 Montserrat,sans-serif;color:var(--granat);margin:14px 0 8px;padding-top:12px;border-top:1px solid #e4e2ef}
+.prawne h3{font-size:1.08rem;margin:22px 0 8px}
+.prawne .adm{color:var(--tekst2)}
+.tab-ck{overflow-x:auto;margin:14px 0 6px}
+.tab-ck table{border-collapse:collapse;width:100%;min-width:640px;font-size:.88rem}
+.tab-ck th,.tab-ck td{border:1px solid #e4e2ef;padding:9px 10px;text-align:left;vertical-align:top}
+.tab-ck th{background:#f3f2f9;color:var(--granat);font-family:Montserrat,sans-serif}
+.prawa-a{margin-top:44px;padding-top:30px;border-top:2px solid #e4e2ef}
+
+
 </style>
 <style>
 .wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
@@ -674,7 +703,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  <div class="trzy"><div class="pole"><label for="tr-data">Data</label><input id="tr-data" type="date"></div><div class="pole"><label for="tr-osoby">Liczba osób</label><input id="tr-osoby" inputmode="numeric" placeholder="np. 12"></div><div class="pole"><label for="tr-trasa">Trasa</label><input id="tr-trasa" placeholder="np. Warszawa - Modlin"></div></div>
  <div class="pole"><label for="tr-tresc">Wiadomość</label><textarea id="tr-tresc" rows="4" placeholder="np. wyjazd firmowy, powrót tego samego dnia"></textarea></div>
  <fieldset class="kontakt-wybor"><legend>Jak mam się odezwać?</legend><label><input type="radio" name="tr-k" checked> e-mail</label><label><input type="radio" name="tr-k"> WhatsApp</label><label><input type="radio" name="tr-k"> wideorozmowa w PJM</label></fieldset>
- <label class="zgoda"><input type="checkbox" required> <span>Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na zapytanie. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Szczegóły w <a href="../polityka-prywatnosci/">polityce prywatności</a>.</span></label>
+ <div class="zgody"><label class="zgoda"><input type="checkbox" required> <span>Potwierdzam zapoznanie się z <a href="../polityka-prywatnosci/">Polityką prywatności</a> i informacją o przetwarzaniu danych osobowych.</span></label><p class="zgoda-info">Potwierdzenie zapoznania się z informacją, a nie zgoda na przetwarzanie danych w celu realizacji umowy. Administratorem danych jest DEAF TRAVEL MARTIN’S Marcin Hołownia. Dane z formularza służą do odpowiedzi na zapytanie i obsługi zgłoszenia (art. 6 ust. 1 lit. b RODO).</p><p class="zgoda-tyt">Zgody dodatkowe - dobrowolne</p><label class="zgoda"><input type="checkbox" name="zgoda_email"> <span>Wyrażam zgodę na otrzymywanie informacji handlowych, ofert turystycznych i promocji DEAF TRAVEL MARTIN’S drogą e-mailową.</span></label><label class="zgoda"><input type="checkbox" name="zgoda_whatsapp"> <span>Wyrażam zgodę na otrzymywanie informacji handlowych i ofert za pośrednictwem WhatsAppa.</span></label><p class="zgoda-info">Zgody marketingowe można wycofać w dowolnym momencie.</p></div>
  <button class="btn btn-czerw" type="submit">Wyślij zapytanie</button>
  <p class="wyslano" role="status">To podgląd, formularz niczego nie wysyła. Na docelowej stronie wiadomość trafi na adres biuro.deaftravelmartins@gmail.com, a nadawca dostanie potwierdzenie e-mailem.</p>
 </form>
@@ -699,7 +728,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
    </div>
    <div>
     <h3>Informacje</h3>
-    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności</a></li><li><a href="../kontakt/">Kontakt</a></li></ul>
+    <ul><li><a href="../o-firmie/">O firmie</a></li><li><a href="../o-mnie/">O mnie</a></li><li><a href="../faq/">FAQ</a></li><li><a href="../regulamin/">Regulamin</a></li><li><a href="../polityka-prywatnosci/">Polityka prywatności i ochrona danych osobowych (RODO)</a></li><li><a href="../polityka-prywatnosci/#prawa-autorskie">Prawa autorskie</a></li><li><button type="button" class="ck-otworz">Ustawienia cookies</button></li><li><a href="../kontakt/">Kontakt</a></li></ul>
    </div>
   </div>
   <div class="stopka-pas">
@@ -715,14 +744,35 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
 </footer>
 
 <div class="toast" id="toast" role="status" hidden>Tu będzie przekierowanie na Pana stronę ubezpieczeniową (Unilink). Link przekaże Pan w trakcie realizacji.</div>
-<div class="cookies" id="cookies" hidden><span>Strona używa niezbędnych plików cookies.</span><button type="button" id="cookies-ok">Rozumiem</button></div>
+<div class="cookies" id="cookies" role="dialog" aria-labelledby="ck-t" hidden>
+ <p class="ck-t" id="ck-t">Szanujemy Twoją prywatność</p>
+ <p>Strona używa tylko niezbędnych plików cookies i pamięci przeglądarki (m.in. ustawienia dostępności). Za Twoją zgodą wczytamy też filmy z YouTube, w tym filmy w PJM. Nie używamy plików cookies statystycznych ani marketingowych.</p>
+ <div class="ck-btn"><button type="button" id="ck-odrzuc">Odrzuć opcjonalne</button><button type="button" id="ck-akcept">Akceptuj wszystkie</button></div>
+ <button type="button" class="ck-link" id="ck-ust" aria-expanded="false" aria-controls="ck-panel">Dostosuj ustawienia</button>
+ <div class="ck-panel" id="ck-panel" hidden>
+  <label><input type="checkbox" checked disabled> <span><b>Niezbędne</b> - działanie strony, zapamiętanie wyboru cookies i ustawień dostępności. Zawsze włączone.</span></label>
+  <label><input type="checkbox" id="ck-media"> <span><b>Multimedia zewnętrzne (YouTube)</b> - odtwarzanie filmów osadzonych na stronie. Film wczytuje się dopiero po kliknięciu.</span></label>
+  <button type="button" id="ck-zapisz">Zapisz wybór</button>
+ </div>
+ <p class="ck-linki"><a class="ck-pol" href="#">Polityka prywatności</a> | <a class="ck-pol" data-k="#cookies" href="#">Wykaz plików cookies</a></p>
+</div>
 <script>
-(function(){try{if(!localStorage.getItem('dtm-c'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();
+(function(){try{if(!localStorage.getItem('dtm-zgody'))document.getElementById('cookies').hidden=false}catch(e){document.getElementById('cookies').hidden=false}})();
 </script>
 <script>
 (function(){
  var d=document,h=d.documentElement;
- d.getElementById('cookies-ok').onclick=function(){d.getElementById('cookies').hidden=true;try{localStorage.setItem('dtm-c','1')}catch(e){}};
+ var ck=d.getElementById('cookies'),ckp=d.getElementById('ck-panel'),cku=d.getElementById('ck-ust'),ckm=d.getElementById('ck-media'),zg={},czeka=null;
+ try{zg=JSON.parse(localStorage.getItem('dtm-zgody')||'{}')}catch(e){}
+ var lp=d.querySelector('footer a[href$="polityka-prywatnosci/"]');
+ d.querySelectorAll('.ck-pol').forEach(function(a){if(lp)a.href=lp.href+(a.dataset.k||'')});
+ function ckZapisz(media){zg={media:!!media,data:new Date().toISOString().slice(0,10)};try{localStorage.setItem('dtm-zgody',JSON.stringify(zg))}catch(e){}ck.hidden=true;ckp.hidden=true;cku.setAttribute('aria-expanded','false');if(media&&czeka){var c=czeka;czeka=null;c.click()}}
+ function ckOtworz(panel){ckm.checked=!!zg.media;ck.hidden=false;if(panel){ckp.hidden=false;cku.setAttribute('aria-expanded','true');ckm.focus()}}
+ d.getElementById('ck-odrzuc').onclick=function(){ckZapisz(false)};
+ d.getElementById('ck-akcept').onclick=function(){ckZapisz(true)};
+ d.getElementById('ck-zapisz').onclick=function(){ckZapisz(ckm.checked)};
+ cku.onclick=function(){var o=ckp.hidden;ckp.hidden=!o;cku.setAttribute('aria-expanded',o)};
+ d.querySelectorAll('.ck-otworz').forEach(function(b){b.onclick=function(){ckOtworz(true)}});
  function przel(id,kl){var b=d.getElementById(id);try{if(localStorage.getItem('dtm-'+kl)){h.classList.add(kl);b.setAttribute('aria-pressed','true')}}catch(e){}
   b.onclick=function(){var on=h.classList.toggle(kl);b.setAttribute('aria-pressed',on);try{on?localStorage.setItem('dtm-'+kl,'1'):localStorage.removeItem('dtm-'+kl)}catch(e){}}}
  przel('b-duzy','duzy');przel('b-kontrast','kontrast');
@@ -730,7 +780,7 @@ html.kontrast .rodzaj,html.kontrast .proces li{border-color:#000}
  bg.onclick=function(){var o=m.classList.toggle('otw');bg.setAttribute('aria-expanded',o)};
  m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('otw');bg.setAttribute('aria-expanded','false')})});
  d.querySelectorAll('.pjm:not(.yt)').forEach(function(p){p.onclick=function(){p.classList.toggle('gra-on')}});
- d.querySelectorAll('.pjm.yt').forEach(function(p){p.onclick=function(){var w=d.createElement('div'),f=d.createElement('iframe');w.className='yt-ramka';f.src='https://www.youtube-nocookie.com/embed/'+p.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=p.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.appendChild(f);p.replaceWith(w);f.focus()}});
+ d.querySelectorAll('.pjm.yt').forEach(function(p){p.onclick=function(){if(!zg.media){czeka=p;ckOtworz(true);return}var w=d.createElement('div'),f=d.createElement('iframe');w.className='yt-ramka';f.src='https://www.youtube-nocookie.com/embed/'+p.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=p.getAttribute('aria-label');f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;w.appendChild(f);p.replaceWith(w);f.focus()}});
  d.querySelectorAll('form.formularz').forEach(function(f){f.onsubmit=function(e){e.preventDefault();var w=f.querySelector('.wyslano');if(w)w.style.display='block'}});
  var to=d.getElementById('toast'),tt;
  d.querySelectorAll('.ubezp').forEach(function(a){a.onclick=function(e){e.preventDefault();m.classList.remove('otw');to.hidden=false;clearTimeout(tt);tt=setTimeout(function(){to.hidden=true},4500)}});
