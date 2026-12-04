@@ -625,6 +625,24 @@ footer .ck-otworz:hover{text-decoration:underline}
 .prawa-a{margin-top:44px;padding-top:30px;border-top:2px solid #e4e2ef}
 
 
+/* O mnie: karta pod zdjęciem (wg projektu klienta 04.12) */
+.omnie.gora{align-items:start}
+.kol-mh{display:flex;flex-direction:column;gap:22px}
+.karta-mh{background:#fff;border:1px solid var(--linia);border-radius:18px;padding:22px 20px;text-align:center;box-shadow:0 8px 28px rgba(18,12,61,.06)}
+.omnie .karta-mh p{margin:0}
+.omnie .karta-mh .km-imie{font:700 1.3rem/1.3 Montserrat,sans-serif;color:var(--granat)}
+.omnie .karta-mh .km-rola{font-size:.98rem;color:var(--granat);margin-top:6px;font-weight:600}
+.omnie .karta-mh .km-tagi{font-size:.86rem;margin-top:6px}
+.km-siatka{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px;margin:18px 0;padding:18px 0;border-top:1px solid var(--linia);border-bottom:1px solid var(--linia)}
+.km-siatka div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.km-siatka .ik{width:30px;height:30px;color:var(--czerwien-t,#C02727);background:none;margin:0}
+.km-siatka .ik svg{width:26px;height:26px}
+.km-siatka b{font:700 1.08rem/1.25 Montserrat,sans-serif;color:var(--granat)}
+.km-siatka small{font-size:.82rem;color:var(--tekst2)}
+.omnie .karta-mh .km-motto{font-style:italic;font-size:.92rem}
+html.kontrast .omnie .karta-mh p,html.kontrast .km-siatka small{color:#000}
+
+
 </style>
 <style>
 .wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}

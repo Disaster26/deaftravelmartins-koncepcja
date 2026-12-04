@@ -625,6 +625,24 @@ footer .ck-otworz:hover{text-decoration:underline}
 .prawa-a{margin-top:44px;padding-top:30px;border-top:2px solid #e4e2ef}
 
 
+/* O mnie: karta pod zdjęciem (wg projektu klienta 04.12) */
+.omnie.gora{align-items:start}
+.kol-mh{display:flex;flex-direction:column;gap:22px}
+.karta-mh{background:#fff;border:1px solid var(--linia);border-radius:18px;padding:22px 20px;text-align:center;box-shadow:0 8px 28px rgba(18,12,61,.06)}
+.omnie .karta-mh p{margin:0}
+.omnie .karta-mh .km-imie{font:700 1.3rem/1.3 Montserrat,sans-serif;color:var(--granat)}
+.omnie .karta-mh .km-rola{font-size:.98rem;color:var(--granat);margin-top:6px;font-weight:600}
+.omnie .karta-mh .km-tagi{font-size:.86rem;margin-top:6px}
+.km-siatka{display:grid;grid-template-columns:1fr 1fr;gap:18px 12px;margin:18px 0;padding:18px 0;border-top:1px solid var(--linia);border-bottom:1px solid var(--linia)}
+.km-siatka div{display:flex;flex-direction:column;align-items:center;gap:4px}
+.km-siatka .ik{width:30px;height:30px;color:var(--czerwien-t,#C02727);background:none;margin:0}
+.km-siatka .ik svg{width:26px;height:26px}
+.km-siatka b{font:700 1.08rem/1.25 Montserrat,sans-serif;color:var(--granat)}
+.km-siatka small{font-size:.82rem;color:var(--tekst2)}
+.omnie .karta-mh .km-motto{font-style:italic;font-size:.92rem}
+html.kontrast .omnie .karta-mh p,html.kontrast .km-siatka small{color:#000}
+
+
 </style>
 <style>
 .wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
@@ -753,21 +771,44 @@ footer .ck-otworz:hover{text-decoration:underline}
  </div>
 </section>
 <section class="szare">
- <div class="wrap omnie">
+ <div class="wrap omnie gora">
+  <div class="kol-mh">
   <div class="fot"><img src="../img/marcin-stolek-900.webp" srcset="../img/marcin-stolek-600.webp 600w, ../img/marcin-stolek-900.webp 900w, ../img/marcin-stolek-1200.webp 1200w" sizes="(max-width: 900px) 90vw, 45vw" width="1200" height="1800" alt="Marcin Hołownia, pilot wycieczek i organizator turystyki" loading="lazy"></div>
+  <div class="karta-mh">
+   <p class="km-imie">Marcin Hołownia, Executive MBA</p>
+   <p class="km-rola">CEO &amp; Founder | DEAF TRAVEL MARTIN’S</p>
+   <p class="km-tagi">Przedsiębiorca • Ekspert ds. turystyki • Podróżnik</p>
+   <div class="km-siatka">
+    <div><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="M9 14l-1.5 7 4.5-2.4 4.5 2.4-1.5-7"/><path d="M10 9l1.4 1.4L14.2 7.6"/></svg></span><b>Executive MBA</b><small>Ukończone studia</small></div>
+    <div><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="3" width="15" height="18" rx="2"/><path d="M8 7.5h8M8 11h8"/><circle cx="12" cy="16" r="2.2"/></svg></span><b>DBA</b><small>Studia w toku</small></div>
+    <div><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.6 3.6 5.4 3.6 8.5s-1.1 5.9-3.6 8.5c-2.5-2.6-3.6-5.4-3.6-8.5S9.5 6.1 12 3.5z"/></svg></span><b>~118 państw</b><small>Doświadczenie podróżnicze</small></div>
+    <div><span class="ik"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7.5" width="17" height="12.5" rx="2"/><path d="M9 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5v2M3.5 12.5h17"/></svg></span><b>ESPT</b><small>Członkostwo branżowe</small></div>
+   </div>
+   <p class="km-motto">Pasja do podróżowania. Wiedza biznesowa. Profesjonalizm. Turystyka bez barier.</p>
+  </div>
+  </div>
   <div class="tekst">
-   <h2>Prywatnie</h2>
-   <p style="margin-top:18px">Poza działalnością zawodową interesuję się motoryzacją, sportem, nowymi technologiami oraz rozwojem osobistym.</p>
+   <h2>Wykształcenie i rozwój zawodowy</h2>
+   <p style="margin-top:18px">Nieustannie inwestuję w rozwój swoich kompetencji biznesowych, menedżerskich i zawodowych.</p>
+   <p>Ukończyłem studia Executive Master of Business Administration (Executive MBA), rozwijając wiedzę w zakresie zarządzania przedsiębiorstwem, strategii biznesowej, przywództwa, finansów oraz budowania relacji biznesowych.</p>
+   <p>Obecnie kontynuuję edukację na studiach Doctor of Business Administration (DBA), pogłębiając swoje kompetencje w zakresie zarządzania strategicznego, przedsiębiorczości, innowacji oraz rozwoju organizacji.</p>
+   <p>Zdobywaną wiedzę staram się wykorzystywać w praktyce, rozwijając DEAF TRAVEL MARTIN’S, budując międzynarodowe partnerstwa biznesowe oraz tworząc nowoczesne rozwiązania w obszarze turystyki dostępnej.</p>
+   <p>Wierzę, że połączenie wiedzy biznesowej, doświadczenia zawodowego i pasji do podróżowania stanowi fundament odpowiedzialnego i profesjonalnego zarządzania przedsiębiorstwem.</p>
+   <h2 style="margin-top:36px">Prywatnie - moje pasje i zainteresowania</h2>
+   <p style="margin-top:18px">Poza działalnością zawodową interesuję się przedsiębiorczością, rozwojem biznesu, zarządzaniem, nowymi technologiami, motoryzacją oraz sportem.</p>
+   <p>Szczególnie interesują mnie innowacje biznesowe, rozwój przedsiębiorstw, współpraca międzynarodowa oraz budowanie trwałych relacji biznesowych.</p>
    <p>W wolnym czasie chętnie podróżuję samochodem, odkrywam nowe miejsca, aktywnie spędzam czas oraz spotykam się z przyjaciółmi.</p>
-   <p>Lubię podejmować nowe wyzwania, zdobywać doświadczenia i nieustannie się rozwijać.</p>
+   <p>Lubię podejmować nowe wyzwania, zdobywać doświadczenia, poszerzać swoją wiedzę i nieustannie się rozwijać.</p>
+   <p>Cenię niezależność, ambicję, profesjonalizm, konsekwencję w działaniu oraz otwartość na nowe możliwości.</p>
    <h3>Zapraszam do wspólnego odkrywania świata</h3>
    <p>Niezależnie od tego, czy marzysz o wypoczynku nad morzem, egzotycznej wyprawie, zwiedzaniu fascynujących miast czy poznawaniu odległych kultur - z przyjemnością pomogę Ci w realizacji Twoich podróżniczych marzeń.</p>
+   <p>Zapraszam również do współpracy biznesowej przedsiębiorców, instytucje, organizacje oraz partnerów turystycznych z Polski i zagranicy.</p>
    <p class="cytat">Świat jest pełen niezwykłych miejsc. Odkrywajmy go razem - bez barier!</p>
-   <div class="podpis-mh"><b>Marcin Hołownia</b><span style="color:var(--tekst2)">Założyciel i właściciel DEAF TRAVEL MARTIN’S</span>
-    <ul><li>CEO &amp; Founder</li><li>Ekspert ds. turystyki</li><li>Organizator turystyki</li><li>Pilot wycieczek</li><li>Tłumacz Polskiego Języka Migowego (PJM)</li><li>Podróżnik i przedsiębiorca</li></ul>
+   <div class="podpis-mh"><b>Marcin Hołownia, Executive MBA</b><span style="color:var(--tekst2)">Założyciel i właściciel DEAF TRAVEL MARTIN’S</span>
+    <ul><li>CEO &amp; Founder</li><li>Absolwent Executive MBA</li><li>Student Doctor of Business Administration (DBA)</li><li>Przedsiębiorca</li><li>Ekspert ds. turystyki</li><li>Organizator turystyki</li><li>Agent turystyczny</li><li>Agent ubezpieczeniowy</li><li>Pilot wycieczek</li><li>Tłumacz Polskiego Języka Migowego (PJM)</li><li>Podróżnik - około 118 odwiedzonych państw</li><li>Członek Europejskiego Stowarzyszenia Przedsiębiorców Turystycznych (ESPT)</li></ul>
     <p style="margin-top:12px">E-mail: <a href="mailto:biuro@deaftravelmartins.com">biuro@deaftravelmartins.com</a></p>
    </div>
-   <p style="margin-top:18px"><b>Serdecznie zapraszam do zapoznania się z ofertą naszych wycieczek oraz do wspólnego odkrywania świata!</b></p>
+   <p style="margin-top:18px"><b>Serdecznie zapraszam do zapoznania się z ofertą naszych wycieczek, współpracy biznesowej oraz wspólnego odkrywania świata!</b></p>
    <p style="margin-top:22px"><a class="btn btn-czerw" href="../wycieczki-wlasne/">Zobacz wycieczki</a></p>
   </div>
  </div>
